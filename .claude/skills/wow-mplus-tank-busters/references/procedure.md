@@ -11,7 +11,6 @@ Use `/usr/bin/python3`, not `python3`. The script is
 
 ```
 ToolSearch  select:mcp__wcl__wcl_graphql,mcp__wcl__wcl_get_rate_limit
-ToolSearch  select:mcp__brightdata__scrape_as_html
 ```
 
 ## Rate-limit rule
@@ -208,10 +207,9 @@ players, a random player, or a ground effect, and say why.
 ## 7. Tooltips
 
 For each ALERT and WATCH ability, read
-`https://nether.wowhead.com/tooltip/spell/<ID>?dataEnv=1&locale=0` with
-`mcp__brightdata__scrape_as_html`. Use the cast ID. Note the cast time, the
-school, any debuff, and who it targets. The `buff` field describes the debuff
-or buff the spell leaves.
+`https://nether.wowhead.com/tooltip/spell/<ID>?dataEnv=1&locale=0`.
+Use the cast ID. Note the cast time, the school, any debuff, and who it
+targets. The `buff` field describes the debuff or buff the spell leaves.
 
 ## 8. Return
 

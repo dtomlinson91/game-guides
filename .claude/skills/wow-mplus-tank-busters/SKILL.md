@@ -37,8 +37,9 @@ the output.
   docstring at the top of the file
 - `scripts/debuffs.py` — the stacking-debuff analysis. Usage in its
   docstring
-- The repo `CLAUDE.md` — document conventions, citations, section order, and
-  the Warcraft Logs section
+- The repo `AGENTS.md` — research rules
+- The repo `docs/WRITING.md` — document conventions, citations and section order
+- `world-of-warcraft/AGENTS.md` — the Warcraft Logs section
 
 ## Stacking debuffs
 
@@ -182,7 +183,7 @@ When every agent has reported:
 ## Phase 5 — Write the guide
 
 Save to `world-of-warcraft/mythic-plus/season-<n>-tank-busters.md`. Follow the
-repo `CLAUDE.md` and the existing guide:
+repo `docs/WRITING.md` and the existing guide:
 
 - Opening paragraph: season, patch, spec, key range, sample size. Define
   "raw" there, because every table uses it.
@@ -199,5 +200,5 @@ repo `CLAUDE.md` and the existing guide:
 - One Sources entry per dungeon for the log codes, and one per dungeon for
   the tooltips.
 
-Then add the guide to the World of Warcraft record in the repo `CLAUDE.md`,
+Then add the guide to `world-of-warcraft/mythic-plus/SOURCES.md`,
 with the runs, what failed, and any new trap.

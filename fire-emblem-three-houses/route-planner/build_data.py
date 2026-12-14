@@ -6,8 +6,8 @@ Run from the repository root:
 
 LESSON_RAW is https://fireemblemwiki.org/wiki/Lesson?action=raw saved to a file.
 SKILL_LEVELS_HTML is https://serenesforest.net/three-houses/characters/skill-levels/
-saved to a file. Fetch both through Bright Data. Everything else is read from
-beginner-guide.md, so re-run this after any change to the guide's tables.
+saved to a file. Everything else is read from beginner-guide.md, so re-run this
+after any change to the guide's tables.
 """
 import re, json, html, sys
 G='fire-emblem-three-houses/beginner-guide.md'

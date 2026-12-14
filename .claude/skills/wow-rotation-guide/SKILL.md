@@ -22,7 +22,9 @@ Load these before starting. They hold the queries and the traps.
 - `references/wcl-cookbook.md` — every WCL query, the parsing, the gotchas
 - `references/analysis-traps.md` — the six ways this analysis produces wrong
   numbers, and how to avoid each
-- The repo `CLAUDE.md` — document conventions and section order
+- The repo `AGENTS.md` and `world-of-warcraft/AGENTS.md` — research rules and
+  sources
+- The repo `docs/WRITING.md` — document conventions and section order
 
 ## Phase 1 — Intake
 
@@ -140,7 +142,7 @@ Run these while extraction is still going. They do not depend on it.
 | **Apex talent** and what it changes | Wowhead spec talent page, Icy Veins |
 | Written priority lists, as commentary | Icy Veins, Wowhead guide, Method, Maxroll |
 | Tier set and what it changes | Wowhead set spell page and its changelog |
-| Player-level detail | Reddit, via the `reddit-search` skill |
+| Player-level detail | Reddit |
 
 ### Talents in the guide
 
@@ -165,9 +167,7 @@ gate a button:
 > "buttons you will not press" section. Eight such abilities turned up in one run.
 
 > [!CAUTION]
-> Use `mcp__brightdata__scrape_as_html` for page content. `WebFetch` and `curl`
-> are denied by a hook for non-allowlisted hosts. Save each scrape to a file and
-> grep it — guide pages run past 200 KB.
+> Guide pages run past 200 KB. Save each page to a file and grep it.
 
 ## Phase 5 — Analyse
 
@@ -196,11 +196,11 @@ Spawn skeptics to refute each claim, with a **hard cap on the fan-out**.
 Save to `world-of-warcraft/rotations/<spec>-<content>-rotation.md`, for example
 `ret-paladin-mplus-rotation.md`.
 
-Follow the repo `CLAUDE.md` for document conventions and section order. In
+Follow the repo `docs/WRITING.md` for document conventions and section order. In
 short: order sections by how often the reader returns to them, and put one-time
 setup at the end.
 
-Then **record the guide** in the Class Rotations section of `CLAUDE.md` with
+Then **record the guide** in `world-of-warcraft/rotations/SOURCES.md` with
 the sources that produced it and any source that failed.
 
 ## Sample size rule

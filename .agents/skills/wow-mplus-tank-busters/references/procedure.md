@@ -5,9 +5,12 @@ name, its encounter ID, the work directory, the tank class and spec, and the
 key range. Everything below uses those names in angle brackets.
 
 Use `/usr/bin/python3`, not `python3`. The script is
-`.claude/skills/wow-mplus-tank-busters/scripts/analyse.py` in the repository.
+`.agents/skills/wow-mplus-tank-busters/scripts/analyse.py` in the repository.
 
 ## 0. Load tools
+
+In Claude Code, load the deferred tools of the `wcl` MCP server. Another agent
+has the same tools, possibly with another prefix.
 
 ```
 ToolSearch  select:mcp__wcl__wcl_graphql,mcp__wcl__wcl_get_rate_limit

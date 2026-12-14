@@ -85,8 +85,8 @@ and flag every debuff where a realistic pull reaches the casters needed.
 
 ## Phase 1 — Intake
 
-Ask with `AskUserQuestion`, in one round. Skip a question the user already
-answered.
+Ask with the question tool of your agent (`AskUserQuestion` in Claude Code), in
+one round. Skip a question the user already answered.
 
 | Question | Options |
 | --- | --- |
@@ -112,7 +112,7 @@ answered.
    Pick the Mythic+ zone with `frozen: false`. Ignore any `(PTR)` zone. Each
    encounter is one dungeon.
 
-2. Check the budget with `mcp__wcl__wcl_get_rate_limit`. A full season costs
+2. Check the budget with `wcl_get_rate_limit` of the `wcl` MCP server. A full season costs
    about 2,000 to 4,000 points over 8 dungeons. If another consumer has spent
    most of the hour, ask the user to pause it or wait for the reset.
 
@@ -121,7 +121,8 @@ answered.
 
 ## Phase 3 — One agent per dungeon
 
-Launch one background `general-purpose` agent per dungeon, all in one message.
+Launch one background subagent per dungeon, all in one message. In Claude Code,
+use the `general-purpose` type.
 Each follows `references/procedure.md`. Use this prompt, filled in:
 
 ```
@@ -131,10 +132,10 @@ Mythic+ dungeon **<Dungeon>** (Warcraft Logs encounter ID <ID>, zone <ZONE>,
 <B>.
 
 Follow this procedure exactly. Read it first:
-<repo>/.claude/skills/wow-mplus-tank-busters/references/procedure.md
+<repo>/.agents/skills/wow-mplus-tank-busters/references/procedure.md
 Also read references/traps.md in the same skill.
 
-The script is <repo>/.claude/skills/wow-mplus-tank-busters/scripts/analyse.py.
+The script is <repo>/.agents/skills/wow-mplus-tank-busters/scripts/analyse.py.
 Do not change it. If it fails on your data, report the error.
 <For a non-Guardian spec: pass --majors <ids> to every analyse.py call.>
 
@@ -152,8 +153,8 @@ Bash (1216529) in your table". A known answer catches a broken run early.
 
 > [!TIP]
 > An agent that hits the rate limit returns `PAUSED_RATE_LIMIT`. Wait for the
-> reset, then resume that agent with `SendMessage` to its agent ID. A resumed
-> agent keeps its files and its context.
+> reset, then resume that agent (in Claude Code, with `SendMessage` to its agent
+> ID). A resumed agent keeps its files and its context.
 
 ## Phase 4 — Combine
 

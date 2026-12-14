@@ -5,7 +5,9 @@ through the `wcl` MCP server. The website cannot be scraped.
 
 ## Setup
 
-Load the schemas first. They are deferred, so a direct call fails.
+In Claude Code, load the schemas first. They are deferred, so a direct call
+fails. Another agent has the same tools of the `wcl` MCP server, possibly with
+another prefix.
 
 ```
 ToolSearch  select:mcp__wcl__wcl_graphql,mcp__wcl__wcl_get_events,mcp__wcl__wcl_get_player_info,mcp__wcl__wcl_get_fights,mcp__wcl__wcl_get_table,mcp__wcl__wcl_get_rate_limit

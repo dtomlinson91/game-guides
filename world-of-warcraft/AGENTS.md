@@ -7,13 +7,13 @@ every guide, because a rotation can change completely between seasons. As of
 
 > [!IMPORTANT]
 > **To build or update a class rotation guide, use the `wow-rotation-guide`
-> skill** in `.claude/skills/wow-rotation-guide/`. It holds the interactive
+> skill** in `.agents/skills/wow-rotation-guide/`. It holds the interactive
 > intake, the full Warcraft Logs query cookbook, and the six analysis traps that
 > produce confident wrong numbers. Do not rebuild that method from scratch.
 
 > [!IMPORTANT]
 > **To find the trash and boss abilities that need a tank defensive, use the
-> `wow-mplus-tank-busters` skill** in `.claude/skills/wow-mplus-tank-busters/`.
+> `wow-mplus-tank-busters` skill** in `.agents/skills/wow-mplus-tank-busters/`.
 > It holds the per-dungeon procedure, the analysis scripts and thirteen traps.
 > Run it again for each new season. Its "Stacking debuffs" rule applies to
 > every tank-death analysis too: read the `Debuffs` events on the tank and

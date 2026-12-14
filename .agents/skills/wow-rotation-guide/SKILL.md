@@ -35,13 +35,15 @@ If the class or spec is missing, ask that first, alone. Do not guess from a
 character name or a past conversation.
 
 > [!NOTE]
+> In Claude Code, the question tool is `AskUserQuestion`. In another agent, use
+> its own question tool, or ask in the chat.
 > `AskUserQuestion` takes at most 4 questions per call, each with 2 to 4
 > options. It adds an "Other" choice itself, so never write one. Two rounds
 > cover everything below.
 
 ### Round 1
 
-Ask these four together with `AskUserQuestion`. None depends on the others.
+Ask these four together. None depends on the others.
 
 | Question | Options |
 | --- | --- |

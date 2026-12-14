@@ -1,0 +1,4 @@
+[mcp_servers.wcl]
+command = "/Users/dtomlinson/.local/share/mise/shims/node"
+args = ["/Users/dtomlinson/git-repos/wcl-mcp-server/dist/index.js"]
+env_vars = ["WCL_CLIENT_ID", "WCL_CLIENT_SECRET"]

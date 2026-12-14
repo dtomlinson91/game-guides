@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "wcl": {
-      "command": "/Users/dtomlinson/.nvm/versions/node/v24.15.0/bin/node",
+      "command": "/Users/dtomlinson/.local/share/mise/shims/node",
       "args": [
         "/Users/dtomlinson/git-repos/wcl-mcp-server/dist/index.js"
       ],

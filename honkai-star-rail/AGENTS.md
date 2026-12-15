@@ -15,7 +15,7 @@ that shows its working over one that only states a conclusion.
 | `prydwen.gg/star-rail/` | Full kit text, trace and Eidolon values, written reviews, relic and Light Cone rankings, real usage statistics and average cycle counts per team |
 | `hsr.keqingmains.com` | Community theorycraft. Ability values by level, playstyle breakdowns, explicit anti-synergy notes |
 | `game8.co`, `mobalytics.gg` | Quick build summaries. Useful as a cross-check, thinner on mechanics |
-| `homdgcat.wiki` | Raw datamined kit numbers, including unreleased content |
+| ~~`homdgcat.wiki`~~ | **Gone.** The domain expired after a HoYoverse lawsuit, and returned an expired-domain page on 2026-12-15. It held raw datamined kit numbers, including unreleased content |
 | Official patch notes | Balance changes and new mechanics |
 
 > [!TIP]

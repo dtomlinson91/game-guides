@@ -1,0 +1,138 @@
+# Zenless Zone Zero
+
+Guides live in `zenless-zone-zero/`. The game changes with every patch, so
+always research a subject rather than answering from memory. Damage values,
+tier placements, and recommended teams go stale within a version or two.
+
+On 2026-12-15 the live version is 3.4, released on 2026-12-02. Game8 expects
+version 3.5 on 2027-01-22. Each version has two banner phases.
+
+## Research sources
+
+The list below is a starting point, not an exclusive one. Prefer two
+independent sources for any number that goes into a guide, and prefer a source
+that shows its working over one that only states a conclusion. All of these
+were checked on 2026-12-15.
+
+| Source | Good for |
+| --- | --- |
+| `prydwen.gg/zenless/` | Full kit text, Mindscape values, written reviews, W-Engine and Drive Disc rankings with calculated percentages, usage rates, and ranked teams with average scores in Shiyu Defense and Deadly Assault. Agent pages are at `/zenless/characters/<name>` |
+| `icy-veins.com/zenless-zone-zero/` | An independent cross-check for builds and teams. The agent database was current to 3.4 |
+| `game8.co/games/Zenless-Zone-Zero` | Quick build summaries, mode guides, reset schedules and version dates. Useful as a cross-check, thinner on mechanics. Returned a full page through ZenRows. The Star Rail pages returned an empty body through Bright Data |
+| `mobalytics.gg/zzz` | Build guides by one author, updated each release. Its community team pages are often a year old |
+| `zenless-zone-zero.fandom.com` | Exact game text: Mindscape effects, and system pages such as `W-Engine` and `Specialty`. Read it as `/wiki/<Page>?action=raw` |
+| Official patch notes | Balance changes and new mechanics, on HoYoLAB and `zenless.hoyoverse.com` |
+
+There is no live datamine source for this game. Do not search for these again:
+
+- **KQM** has no Zenless Zone Zero site. `zzz.keqingmains.com` does not
+  resolve, and a search returns only Genshin Impact guides.
+- **HomDGCat** is gone. `homdgcat.wiki` returned an expired-domain page on
+  2026-12-15, after a HoYoverse lawsuit. This also applies to Star Rail.
+- **Hakushin**: `hakush.in` and `zzz.hakush.in` do not resolve.
+
+For an unreleased Agent, use Prydwen (it lists some with a `3.X` tag) and the
+leaks subreddit. Treat both as provisional.
+
+## Source traps
+
+> [!WARNING]
+> The date at the top of a Prydwen agent page is not the date of its review.
+> Each page has an "Update tracker" with separate dates for the review, the
+> build and the teams. The Miyabi page showed 02/December/2026, but its review
+> dated from Patch 1.5, its build from 2.1 and its teams from 2.5. Its review
+> said Frostburn adds 20% Anomaly Buildup, and its own kit text said 14%.
+> Read the tracker first. Trust the kit text over the review text.
+
+- **Prydwen team lists lose their members in a plaintext scrape.** The agents
+  are portraits, so plaintext shows each team's rank, appearance rate and
+  scores, but no names. A markdown or HTML scrape may hold the names in the
+  image alt text. This was not tested.
+- **A plain Fandom page returns an empty body.** Add `?action=raw`. The raw
+  page holds the Mindscape text, but the skill values sit in templates and do
+  not show.
+- **Agent names differ between sites.** Prydwen uses short names (`Miyabi`,
+  `Lycaon`, `Anby: Soldier 0`). Icy Veins and Fandom use full names
+  (`Hoshimi Miyabi`, `Von Lycaon`, `Soldier 0 - Anby`). A Fandom page title is
+  the full name. Search for both forms.
+- **Crossover Agents share names with Star Rail.** Robin arrived in 3.4
+  through the Star Rail collaboration, and Kafka follows in the same
+  collaboration. A source or subreddit named only
+  "Kafka" is usually about the Star Rail character. Check which game it means.
+
+## Reddit sources
+
+Reddit carries the player-level detail that guide sites omit: rotation habits,
+what actually goes wrong in a fight, and account-specific advice.
+
+| Subreddit | Members | Use |
+| --- | --- | --- |
+| `r/ZenlessZoneZero` | 490k | The unofficial main subreddit. Broad and noisy. The build-check threads sampled had 3 to 14 comments |
+| `r/ZZZ_Official` | 330k | Its description reads as HoYoverse's own. The build-check threads sampled had 3 to 45 comments |
+| `r/ZZZ_Discussion` | 51k | Prefers text posts, so it may suit mechanical questions better than the two above |
+| `r/ZZZ_Advice` | 3.9k | Account, pull and build advice for new and returning players |
+| `r/Zenlesszonezeroleaks_` | 177k | Kits before release. The name ends in an underscore. Treat anything from here as provisional |
+
+No subreddit matches `r/StarRailStation` for statistics and analysis. A
+community search for "zzz theorycraft" returned none.
+
+**Per-character subreddits** exist for many Agents. The naming is less
+consistent than in Star Rail, so search rather than guess a URL. Four
+patterns were seen:
+
+- `r/<Name>Mains`: `r/ZhaoMains`, `r/SeedMains`, `r/PromeiaMains`
+- `r/<Name>Mains_ZZZ`: `r/AliceMains_ZZZ`, `r/KafkaMains_ZZZ`
+- `r/<Name>MainsZZZ`: `r/PhoenixMainsZZZ`, `r/KafkaMainsZZZ`
+- `r/<Name>_Mains_ZZZ`: `r/Hugie_Mains_ZZZ`
+
+Kafka has two subreddits, `r/KafkaMains_ZZZ` (6.8k) and `r/KafkaMainsZZZ`
+(3.4k). A Kafka subreddit without a ZZZ tag in its name is probably about
+Star Rail. This was not checked.
+
+> [!TIP]
+> To find a subreddit, scrape a Redlib community search:
+> `https://redlib.zanity.net/search?q=<name>+zzz&type=communities`. It returns
+> up to 10 subreddits with member counts and descriptions. This route is not
+> in the `reddit-search` skill.
+
+> [!NOTE]
+> Character subreddits are often thin. Say so in the guide rather than
+> implying the advice came from players when it came from a guide site.
+
+## Terminology
+
+Terms that appear across every guide and are worth using consistently.
+
+- **Agent**: a playable character.
+- **Attribute**: the element. Game8 lists Physical, Fire, Ice, Electric,
+  Ether, Wind and Lumiflux. Some Agents have a variant. Miyabi's Frost counts
+  as Ice for Ice DMG bonuses, but it has its own Anomaly gauge.
+- **Specialty**: the role. Attack, Stun, Anomaly, Support, Defense, Rupture
+  and Armorer.
+- **Faction**: the group an Agent belongs to, such as Section 6. Many
+  Additional Abilities need a teammate of the same Faction or of a given
+  Specialty.
+- **Additional Ability**: a passive that turns on only when the team meets its
+  condition.
+- **Core Skill**: the passive skill, upgraded with materials. Prydwen calls it
+  the Core Passive.
+- **Mindscape Cinema**: the duplicate upgrade, `M0` to `M6`. Each level uses
+  an Agent Focus item from a duplicate. Guide numbers are normally quoted at
+  `M0` unless stated. Prydwen gives a separate average score at `M2`.
+- **W-Engine**: the weapon. Any Agent can equip any W-Engine, but its effect
+  works only when the Specialty matches. A duplicate overclocks it to the next
+  Phase, up to Phase 5, which improves the effect only. Every Agent has an
+  exclusive (signature) W-Engine of the same rank.
+- **Drive Disc**: the gear. Six slots, with 2-piece and 4-piece set bonuses.
+  Slots 4, 5 and 6 have a choice of main stat.
+- **Bangboo**: a companion unit in the squad, with its own rank and level.
+- **Daze and Stun**: Daze fills an enemy's Stun gauge. A full gauge Stuns the
+  enemy and opens a window of extra damage.
+- **Attribute Anomaly and Disorder**: hits build up an Anomaly per Attribute.
+  A full gauge triggers that Anomaly. A different Anomaly on an enemy that
+  already has one triggers Disorder.
+- **Endgame modes**: Shiyu Defense (`SD`) and Deadly Assault (`DA`). Prydwen
+  ranks Agents on these two. Game8 says both reset every other Friday. Other
+  modes include Hollow Zero (Withered Domain and Lost Void), the Battle Tower
+  and Threshold Simulation. A character can be strong in one mode and weak in
+  another, so always name the mode.

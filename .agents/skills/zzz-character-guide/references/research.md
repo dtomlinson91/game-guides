@@ -117,6 +117,9 @@ Search each subreddit with `sort=top` and `t=all`. Use one or two words:
 
 - Read the threads with the most comments first. A thread with 25 replies
   shows a view. A thread with 0 replies shows nothing.
+- Read the full text of each chosen thread. Do not filter a thread down to
+  regex-matched lines or a short character slice: that misses teammate Drive
+  Discs, Bangboo notes, and rotation advice written in other words.
 - Count what the replies agree on, and write the count: "8 replies put
   4,000 ATK first, and 1 preferred more AP". Do not write "players agree"
   from one reply.
@@ -210,5 +213,15 @@ agent list before you use it. Examples from canna's Remielle guide:
 | Pu-erh Electro | Puffer Electro |
 | nice extolment | Knight's Extolment |
 | Astrovoice | Astral Voice |
+| Eltrada, Eldrada, Eldreta, Eldrida, Aldred, Aldredge | Eldreda (Sunbringer) |
+| Lindwurm, Lind Wyrn, Linvern, Lin Thorne | Lindverne (Sunbringer) |
+| Drossina, Jusina, Justina, Tristina | Dracaene (Sunbringer) |
+| Witchfire | Wishfire |
+| Flygorder | Flag Order |
+| Amber Marks | Embermark |
+| midnight sun | Eternal Day |
+| Clara, Clarent | Claret |
+| Caddy Luck | Catty Luck |
+| Thorn Rose | Thorned Rose |
 
 The `SOURCES.md` section of each guide lists more names from its videos.

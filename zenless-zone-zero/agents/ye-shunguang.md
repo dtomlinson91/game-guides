@@ -417,7 +417,10 @@ block. Prydwen lists over-dependence on specific teammates as her first con,
   [[11]](#ref-11)[[12]](#ref-12). Prydwen calls Dialyn
   "an invaluable partner" [[1]](#ref-1). The
   [Dialyn guide](dialyn.md#hard-synergy-ye-shunguang) gives the same
-  interaction from Dialyn's side.
+  interaction from Dialyn's side. When a player owns both Ye Shunguang and
+  Yixuan, 7 replies in one thread give Dialyn to Ye Shunguang, because she
+  builds Sword Force too slowly without her. One reply adds that Ye Shunguang
+  wants the Stun DMG Multiplier more than the Stun window [[21]](#ref-21).
 - **Without Dialyn:** Trigger or Ju Fufu, Stun Agents with short field time
   [[1]](#ref-1). In canna's release tests, Ye Shunguang, Zhao and Astra Yao
   scored 56,800, against 61,000 with Dialyn and Zhao [[12]](#ref-12). Without
@@ -803,5 +806,7 @@ multiplier on her damage [[13]](#ref-13).
 20. <a id="ref-20"></a>[r/ZenlessZoneZero: (Help) (Kit) Ye Shunguang / Dialyn?](https://www.reddit.com/r/ZenlessZoneZero/comments/1wjwb6l/help_kit_ye_shunguang_dialyn/)
     — 2026-09-18, 3 comments. A Chain Attack window in manual mode that
     breaks her combo, and how to recover
+21. <a id="ref-21"></a>[r/DialynMainsZZZ: Which DPS should I prioritize putting Dialyn in? Yixuan or Ye Shunguang?](https://www.reddit.com/r/DialynMainsZZZ/comments/1q0yipa/which_dps_should_i_prioritize_putting_dialyn_in/)
+    — 2026-01-01, 20 comments. Which of the two Agents gets Dialyn
 
 </details>

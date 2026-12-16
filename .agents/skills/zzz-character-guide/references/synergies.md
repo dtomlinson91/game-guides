@@ -22,6 +22,13 @@ replace the partner and keep the effect?**
   that only the partner has.
 - **Not sure:** look at the ranked teams. A partner that fills one slot in
   almost every ranked team, while the other slot changes, is a hard synergy.
+- **Only a few named Agents have the mechanic.** Ye Shunguang gains points
+  from any teammate's Ether Veil, and only a few Agents have one: Sunna, Zhao,
+  Lucia and Cissia. No other Agent of the same Specialty can copy it, but the
+  partners can replace each other. Put the need in the generic table and name
+  every Agent that meets it. Then give a hard synergy block to each partner
+  whose kit adds more than the shared mechanic, or who holds a fixed slot in
+  the ranked teams.
 
 ### The Remielle example
 

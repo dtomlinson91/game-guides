@@ -50,6 +50,12 @@ Read the kit text on Prydwen (`Kit` tab), or the Fandom page with
 Do not copy the kit text. Rewrite each line so a reader who has not seen the
 kit understands it.
 
+**The kit text loses the button icons.** Prydwen and Icy Veins show "Hold
+to activate" with the button missing. Take each input from canna's creator
+captions, from Prydwen's review, or from a video transcript, and record in
+`SOURCES.md` where the inputs came from. If no source gives an input, say so
+in the skill table.
+
 ### 2. Sort every skill into three groups
 
 | Group | Meaning | Remielle example |
@@ -115,6 +121,13 @@ Remielle. Do not invent variants.
 Give the game's name for a skill once, in brackets, after its first use:
 `Hold Basic (Rainbow's End)`.
 
+**A button that changes with a state.** Some kits change what a button does
+in a state. Ye Shunguang's Special in her Enlightened Mind state is the dive,
+Soaring Light, Clean Exit or the finisher, depending on the step. Write the
+button with the skill in brackets each time: `Special (Soaring Light)`. Add a
+button map: a table with one row for each button and one column for each
+state, under the systems overview.
+
 ### 6. Write for manual Chain Attack mode
 
 Assume that the reader plays with manual Chain Attack mode on. In manual mode,
@@ -128,6 +141,11 @@ a held button stops the Chain Attack of the attack it holds.
   Attacks" subsection with a table. Dialyn is the example: her "Get Lost!" is
   a held Basic. Held through the hit, it forces a window for 90 Positive
   Reviews. Released at once, it uses the Stun's own window for 60.
+- **Check that the hold is safe.** Holding a button to stop a Chain Attack
+  works only if the held button does not start another skill. Ye Shunguang's
+  held Special in her state starts Soaring Light and spends all her points.
+  For each step where the guide tells the player to hold, check what the held
+  button does at that moment.
 - If manual mode changes nothing for the Agent, leave the subsection out.
 
 ### 7. Add the details

@@ -95,8 +95,11 @@ If a newer video exists, get it too. Do not delete the old captions.
 
 ```bash
 .agents/skills/zzz-character-guide/scripts/list-videos.sh > <scratch>/canna.tsv
-grep -i "zenless" <scratch>/canna.tsv | grep -iE "guide to <name>|every <name> team"
+grep -i "zenless" <scratch>/canna.tsv | grep -iE "guide to <name regex>|every <name regex> team"
 ```
+
+Write `<name regex>` loosely, because canna does not always spell a name the
+way Prydwen does. For Yixuan, canna writes "Yi Xuan", so use `yi ?xuan`.
 
 The script prints the ID and the title of each video, newest first. Put the
 list in your scratch folder, not in the repo.
@@ -112,10 +115,16 @@ list in your scratch folder, not in the repo.
   | --- | --- |
   | `The BEST Guide to <name>` or `The ULTIMATE Guide to <name>` | The release guide |
   | `The BEST UPDATED Guide to <name>` | A later guide, after new teammates or a buff |
-  | `I Tested EVERY <name> Team` | A test of each team, with results |
+  | `I Tested EVERY <name> Team`, `I REALLY Tested EVERY ...`, `I Tried EVERY ...` | A test of each team, with results |
 
 - Get the newest guide of either kind, and the newest team test if there is
-  one. Get an older guide only when the user asks, or to show what changed.
+  one. Get an older guide only when the user asks, to show what changed, or
+  when the newest guide refers back to it. Yixuan's 2026 guide has a short
+  kit part that refers back to her 2.0 release guide, so both were needed.
+- **A partner's video can hold the newest team tests.** canna's 3.4 Ju Fufu
+  guide had the newest Yixuan team tests. Save such a video in the captions
+  folder of the guide that uses it, and say in `SOURCES.md` that it is a
+  partner's video.
 - **"UPDATED" does not mean recent.** On 2026-12-16 the newest Miyabi guide
   was "The BEST UPDATED Guide to Miyabi", uploaded on 2025-07-14 for version
   2.1, while the game was at 3.4. Tell the user the upload date and the

@@ -65,6 +65,13 @@ leaks subreddit. Treat both as provisional.
   `Lycaon`, `Anby: Soldier 0`). Icy Veins and Fandom use full names
   (`Hoshimi Miyabi`, `Von Lycaon`, `Soldier 0 - Anby`). A Fandom page title is
   the full name. Search for both forms.
+- **Icy Veins calls Zhao a Stun Agent.** Prydwen and her kit say Defense.
+  Follow Prydwen. Check a partner's Specialty on Prydwen when a synergy
+  depends on it.
+- **Kit values on Prydwen are at Core Skill level 1.** The kit view shows the
+  Core Passive at level 1, so a value can be half the maximum: Sigrid's CRIT
+  Rate buff shows +33% against +66% at the maximum. Icy Veins, the reviews
+  and the videos use the maximum. Say which level a number is for.
 - **Crossover Agents share names with Star Rail.** Robin arrived in 3.4
   through the Star Rail collaboration, and Kafka follows in the same
   collaboration. A source or subreddit named only
@@ -90,10 +97,21 @@ community search for "zzz theorycraft" returned none.
 consistent than in Star Rail, so search rather than guess a URL. Five
 patterns were seen:
 
-- `r/<Name>Mains`: `r/ZhaoMains`, `r/SeedMains`, `r/PromeiaMains`
-- `r/<Name>_Mains`: `r/Remielle_Mains`
+- `r/<Name>Mains`: `r/ZhaoMains`, `r/SeedMains`, `r/PromeiaMains`,
+  `r/YeShunguangMains`
+- `r/<Name>_Mains`: `r/Remielle_Mains`, `r/Sigrid_Mains`, `r/YiXuan_Mains`
 - `r/<Name>Mains_ZZZ`: `r/AliceMains_ZZZ`, `r/KafkaMains_ZZZ`
-- `r/<Name>MainsZZZ`: `r/PhoenixMainsZZZ`, `r/KafkaMainsZZZ`
+- `r/<Name>MainsZZZ`: `r/PhoenixMainsZZZ`, `r/KafkaMainsZZZ`,
+  `r/DialynMainsZZZ`, `r/YeShunguangMainsZZZ`
+
+The subreddits used for the guides so far:
+
+| Agent | Subreddit | Members |
+| --- | --- | --- |
+| Sigrid | `r/Sigrid_Mains` | 24k |
+| Dialyn | `r/DialynMainsZZZ` | 16k |
+| Yixuan | `r/YiXuan_Mains` | 10k |
+| Ye Shunguang | `r/YeShunguangMains` (main), `r/YeShunguangMainsZZZ` (quieter) | 30k, 21k |
 - `r/<Name>_Mains_ZZZ`: `r/Hugie_Mains_ZZZ`
 
 An Agent revealed in leaks can also have a subreddit under the leak-era name.
@@ -155,6 +173,10 @@ Manual Chain Attack mode, also since version 1.1:
   - Sigrid's enhanced Basic (hold Basic): a player cancels the second chain
     "easier with manual chain", because she holds Basic anyway (second
     thread above).
+  - Ye Shunguang's Special in her Enlightened Mind state: holding it to stop
+    a chain starts Soaring Light, which spends all her points. **A hold is
+    safe only if the held button does not start another skill at that
+    moment.** See `agents/ye-shunguang.md`.
   - Game8 suggests auto mode for held attacks such as Lycaon's charged Basic.
 - For each Agent, research which skills are held, and whether the Stun combo
   stops, delays or cancels a Chain Attack. Search the Agent's subreddit for
@@ -176,7 +198,12 @@ Terms that appear across every guide and are worth using consistently.
 - **Additional Ability**: a passive that turns on only when the team meets its
   condition.
 - **Core Skill**: the passive skill, upgraded with materials. Prydwen calls it
-  the Core Passive.
+  the Core Passive. Its values grow with its level (see
+  [Source traps](#source-traps)).
+- **Potential**: an upgrade that version 3.4 added for some older Agents,
+  which raises their kit values. Ju Fufu got Potential upgrades in 3.4 (see
+  `agents/yixuan.md`). Prydwen pages from before 3.4 do not include them.
+  Check whether an Agent or a partner has them.
 - **Mindscape Cinema**: the duplicate upgrade, `M0` to `M6`. Each level uses
   an Agent Focus item from a duplicate. Guide numbers are normally quoted at
   `M0` unless stated. Prydwen gives a separate average score at `M2`.
@@ -187,6 +214,11 @@ Terms that appear across every guide and are worth using consistently.
 - **Drive Disc**: the gear. Six slots, with 2-piece and 4-piece set bonuses.
   Slots 4, 5 and 6 have a choice of main stat.
 - **Bangboo**: a companion unit in the squad, with its own rank and level.
+- **Ether Veil**: a field that some Agents activate, with its own name for
+  each Agent. The wiki lists four: Verdict (Ye Shunguang), Wellspring (Zhao,
+  and Lucia in her Dream state), Delusion Reprise (Sunna) and Cold-Blooded
+  (Cissia). Some kits count only a new activation, not an extension. See
+  `agents/ye-shunguang.md`.
 - **Windswept and Contamination**: Wind Anomaly buildup puts an enemy in
   Windswept. The first hit of another Attribute on a Windswept enemy triggers
   that Attribute's Contamination, which some kits buff.

@@ -47,6 +47,11 @@ start value, maximum, how to gain it, what clears it, where the screen shows
 it. Each custom state, in one line. What scales with what. Define here every
 term that the loop uses.>
 
+### <State> buttons
+
+<Only for a kit whose buttons change with a state. A button map: one row for
+each button, one column for each state, and what the button does there.>
+
 ## How to play
 
 <One paragraph: how hard the Agent is, and what the player watches.>

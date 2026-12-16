@@ -128,3 +128,209 @@ Sources that failed or were not used:
 - canna's updated guide pairs Dialyn with "the ancient one" and "the Asian
   Gong". These look like auto-caption errors for a partner name. The guide
   does not use them.
+
+## Yixuan
+
+[`zenless-zone-zero/agents/yixuan.md`](agents/yixuan.md) — how Adrenaline,
+Technique Points and her two Ultimates work, the loop, a skill table with
+inputs, three Stun combos (Prydwen's standard and Skyshade-first, canna's
+double Chain), the Chain Trigger Tech ("Tali ult cancel"), a Manual Chain
+Attacks subsection for her held Cloud-Shaper, generic synergies, three hard
+synergy blocks (Lucia, Dialyn, Ju Fufu), ranked teams, the build with the
+Sheer Force and CRIT Rate math, W-Engines and Mindscapes. **Written
+2026-12-16 for version 3.4.**
+
+Kit, review, build and ranked teams:
+
+- <https://www.prydwen.gg/zenless/characters/yixuan> — review from Patch 2.4,
+  build and teams from 2.5. The review's "How to play" gives the Chain Trigger
+  Tech and two Stun combos. Team names through the team `css_extractor`. The
+  page has no "Team #1" to "Team #4" picks: the `alts` list is the 80 names of
+  the 20 ranked teams only. W-Engine and Drive Disc names through
+  `{"alts":"img[alt]@alt"}`, which lists every portrait in page order
+- <https://www.prydwen.gg/zenless/disk-drives> — the text of every set
+- <https://www.icy-veins.com/zenless-zone-zero/yixuan-profile-skills-mindscapes>
+  — kit values at the maximum Core Skill level (+60% DMG), banner history
+  (last banner 2.6). Updated for 3.1
+- <https://www.icy-veins.com/zenless-zone-zero/dialyn-profile-skills-mindscapes>
+- <https://www.icy-veins.com/zenless-zone-zero/lucia-profile-skills-mindscapes>
+  — Darkbreaker (+900 Sheer Force at 24,000 initial Max HP)
+- <https://www.icy-veins.com/zenless-zone-zero/ju-fufu-profile-skills-mindscapes>
+  — updated 2026-12-01 for her 3.4 Potential upgrade
+- <https://www.icy-veins.com/zenless-zone-zero/pan-yinhu-profile-skills-mindscapes>
+- <https://game8.co/games/Zenless-Zone-Zero/archives/435717> — Chain Attacks
+  and manual mode, with the `css_extractor` given under Sigrid above
+
+Videos, with captions in `zenless-zone-zero/captions/yixuan/`. canna writes
+her name as "Yi Xuan", so the skill's grep for `guide to yixuan` finds
+nothing. Search for `yi ?xuan`:
+
+- <https://www.youtube.com/watch?v=Ns1Mg__9yUU> — canna, "HER DAMAGE IS
+  INSANE! The BEST UPDATED Guide to Yi Xuan", 2026-02-03, for her 2.6 rerun.
+  Auto-captions. Its kit part is short and refers back to the 2.0 guide
+- <https://www.youtube.com/watch?v=136YmJv4eeA> — canna, "IS SHE A MUST PULL?!
+  The BEST Guide to Yi Xuan", 2025-06-06, version 2.0. Auto-captions.
+  Downloaded because only this guide has the out-of-Stun loop and the
+  manual-mode Stun combo
+- <https://www.youtube.com/watch?v=pASPvxjtwhk> — canna, "I Tried EVERY Yi
+  Xuan Team in Zenless Zone Zero", 2025-05-31, 2.0 beta. Creator captions.
+  The title says "Tried", not "Tested"
+- <https://www.youtube.com/watch?v=ZJQK_EQ7x2g> — canna, "OH HER BUFF IS WILD
+  ALRIGHT! The BEST UPDATED Guide to Ju Fufu", 2026-11-30, 3.4 beta.
+  Auto-captions. A partner's video: the newest Yixuan team tests, after Ju
+  Fufu's 3.4 buff
+- <https://www.youtube.com/watch?v=IDy2O4RdZnc> — canna's updated Dialyn
+  guide, already in `captions/dialyn/`. One Yixuan team score
+
+The auto-captions write Yixuan as "Ishwin", "Ishwen", "Ewen", "Ewin",
+"Eshwen", "Ishwan", "Iswen" and "E Shwen". Other names: Dialyn as "Dialin",
+"Dylan", "Dailan" and "Dailen", Ju Fufu as "Jafufu", "Jiefufu", "Jefufu" and
+"Jofufu", Pan Yinhu as "Pinhoo", "Paninu" and "Penhu", Pulchra as "Pulcra" and
+"Pulkra", Yunkui Tales as "Yun Quay Tales", Qingming as "Chingming", Auric as
+"Oric", Auric Array as "Orcay", Ye Shunguang as "Yaong Guang", Shiyu as "Shu",
+Banyue as "Banua", Grill O'Wisp as "Gorilla Wisp", and Sigrid as "Seegrid".
+
+Reddit. `r/YiXuan_Mains` (10k members) is the main subreddit. The others,
+`r/YiXuan_Mains_` (350) and `r/YiXuanMains_` (137), are small and were not
+searched:
+
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1rg7met/how_do_i_improve_my_yixuan/>
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1sbif8h/my_yixuan_team_is_falling_behind_something/>
+  — Disc 4 (5 replies against ATK%), a Stun Agent over a second Support
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1l6s135/since_a_lot_of_people_keep_on_asking_about_their/>
+  — the best single source for stat targets and the CRIT Rate math
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1l1lozy/f2p_team_build_guide/>
+  — post only
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1mvq1jz/the_reason_to_play_astra_yao_instead_of_pan_yinhu/>
+  — the Skyshade-first Stun with Ju Fufu and Astra Yao
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1l9kvjr/how_to_cancel_talisman_ultimate/>
+  — timing of the Chain Trigger Tech
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1oyfuzz/any_tips_on_beating_the_ravager_faster/>
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1oxffcr/ji_fufu_or_dyalin/>
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1vf0u2u/m2_yixuan_kills/>
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1u5tux8/how_much_would_m0_m2_improve_my_yixuan/>
+  — post only
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1tex9e9/50k_shiyu_4_ult_stun/>
+- <https://www.reddit.com/r/YiXuan_Mains/comments/1y9yvis/fufu_buffs_and_her_recommended_team_good_for_us/>
+- <https://www.reddit.com/r/DialynMainsZZZ/comments/1w77yky/am_i_doing_something_wrong/>
+  — a Yixuan and Dialyn Stun
+- <https://www.reddit.com/r/ZZZ_Discussion/comments/1ydvukl/yi_xuan_old_duble_chain_combo_vs_new_4_ult_combo/>
+  — the 4-Ultimate Stun with Dialyn
+- <https://www.reddit.com/r/ZZZ_Discussion/comments/1wgku5t/which_agent_would_loose_the_most_amount_of_damage/>
+  — manual mode for held attacks in general. Does not mention Yixuan
+
+Sources that failed or were not used:
+
+- **No Yixuan source describes manual mode.** `manual chain` and `manual` in
+  `r/YiXuan_Mains` returned two threads, neither about her held skills. A
+  search of all of Reddit for `yixuan manual chain` found only general
+  threads. The guide applies Game8's rule to her held Cloud-Shaper and says
+  that no source tested it.
+- canna's manual-mode Stun combo (2.0 guide, at 14:01) gives its
+  requirements, but the speech does not give every step.
+- The Prydwen and Icy Veins kit text loses the button icons. The inputs come
+  from canna's creator captions in the team test, the 2.0 guide and
+  Prydwen's review.
+- canna's 2026 guide names a second-best team "Ishwen, Dialin, and Ashel".
+  "Ashel" could not be matched to an Agent. Not used.
+- One `r/YiXuan_Mains` search returned 404 RESP002. A retry worked.
+- Not read: `r/DialynMainsZZZ` "Dialyn is better than Fufu?" (41 comments) and
+  "Which DPS should I prioritize putting Dialyn in? Yixuan or Ye Shunguang?"
+  (20 comments). They may add Dialyn detail.
+- Prydwen's synergy notes and teams date from 2.5, before Ju Fufu's 3.4
+  Potential upgrade.
+
+## Ye Shunguang
+
+[`zenless-zone-zero/agents/ye-shunguang.md`](agents/ye-shunguang.md) — how
+Sword Force, Bearer, the Enlightened Mind state, Ether Veil: Verdict and
+Culmination work, a table of what each button does in the state, the loop,
+a skill table, the Short, Standard and Extended combos with a player's
+measured damage, a Manual Chain Attacks section (a Stun window that breaks
+the combo, and how to recover), generic synergies, three hard synergy blocks
+(Sunna, Dialyn, Zhao), ranked teams, the build with the 50% CRIT Rate math,
+W-Engines and Mindscapes. **Written 2026-12-16 for version 3.4.** The Dialyn
+block links to the Ye Shunguang block of the Dialyn guide.
+
+Kit, review, build and ranked teams:
+
+- <https://www.prydwen.gg/zenless/characters/ye-shunguang> — review, build
+  and teams from Patch 2.5. Its "How to play" gives the Short, Standard and
+  Extended combos with inputs. Team names through the `css_extractor`: 80
+  names for 20 teams, 4 per team, and no "Team #1" picks this time
+- <https://www.prydwen.gg/zenless/disk-drives> — White Water Ballad and the
+  2-piece sets
+- <https://zenless-zone-zero.fandom.com/wiki/Ye_Shunguang?action=raw> —
+  release date 2025-12-30, Core Skill enhancement (CRIT Rate 4.8%), Mindscape
+  text
+- <https://zenless-zone-zero.fandom.com/wiki/Ether_Veil?action=raw> and
+  `/wiki/Ether_Veil:_Cold-Blooded?action=raw` — the four Ether Veils: Ye
+  Shunguang, Sunna, Zhao and Cissia
+- Prydwen intros of Zhao (Ice Defence) and Cissia (Electric Attack), through
+  the `css_extractor` `{"intro":"div[class*=intro]"}`
+
+Partner kits and mechanics:
+
+- <https://www.icy-veins.com/zenless-zone-zero/ye-shunguang-profile-skills-mindscapes>
+  — kit at the maximum Core Skill level: Unity 30% CRIT Rate and 25% DMG
+- <https://www.icy-veins.com/zenless-zone-zero/zhao-profile-skills-mindscapes>
+  — Frostbite Points and Ether Veil: Wellspring. It calls Zhao a Stun Agent,
+  which conflicts with Prydwen's Defence
+- <https://www.icy-veins.com/zenless-zone-zero/sunna-profile-skills-mindscapes>
+- <https://www.icy-veins.com/zenless-zone-zero/lucia-profile-skills-mindscapes>
+  — Lucia activates her Veil only on entering her Dream state, and her other
+  skills extend it, which gives Ye Shunguang nothing
+- <https://game8.co/games/Zenless-Zone-Zero/archives/435717> — Chain Attacks
+  and manual mode
+
+Videos, with captions in `zenless-zone-zero/captions/ye-shunguang/`. Both
+have only auto-captions. They write Ye Shunguang as "Yasha Ghuang", "Yashang
+Huang", "Yae Sakura", "Yae Shen Gwong", "Yishin Guang" and "Yin Guang", Zhao
+as "Xiao", "Shao" and "Jiao", Dialyn as "Dylan", "Dalian" and "Dialin", Sunna
+as "Sona" and "Suna", Pulchra as "Pulkra", Astra Yao as "Ashra", Yixuan as
+"Ishwen", Velina as "Velena", Sunderlight as "Thunder Light", and Puffer
+Electro as "Pu-erh Electro":
+
+- <https://www.youtube.com/watch?v=f2sLD-Rop9o> — canna, "STILL THE BEST
+  EVER?! The BEST Updated Guide to Ye Shunguang", 2026-06-14, for the 3.0
+  rerun, creator server footage
+- <https://www.youtube.com/watch?v=IqJmZVVrDro> — canna, "I REALLY Tested
+  EVERY Ye Shunguang Team", 2025-12-26, creator beta server. The Seed team
+  reads "Seiao", probably Seed and Zhao
+- <https://www.youtube.com/watch?v=VP7AWt-FFbU> — canna, "SHE BREAKS THE
+  GAME! The BEST Guide to Ye Shunguang", the release guide. Not downloaded:
+  the updated guide replaces it
+
+Reddit. The main subreddit is `r/YeShunguangMains` (30k members).
+`r/YeShunguangMainsZZZ` (21k) is smaller and quieter. A search of both for
+`manual` or `manual chain` returned nothing. The one manual-mode thread came
+from `r/ZenlessZoneZero` with the query `shunguang manual`:
+
+- <https://www.reddit.com/r/YeShunguangMains/comments/1wkhxf5/am_i_really_this_bad/>
+  — 141 comments. The CRIT Rate cap, Steel Cushion, the 2-piece, and a long
+  debate on whether Stuns matter to her
+- <https://www.reddit.com/r/YeShunguangMains/comments/1uu6b7n/need_recommendation_on_ysg_team_build/>
+  — 90 comments. Her need for Sunna, Zhao or Dialyn
+- <https://www.reddit.com/r/YeShunguangMains/comments/1q4xeva/am_i_out_of_the_mines/>
+  — 108 comments. Disc 4 and Disc 5, ATK and CRIT DMG targets
+- <https://www.reddit.com/r/YeShunguangMains/comments/1ulf82q/how_to_properly_rotate_this_team/>
+  — 36 comments. Rotations with Dialyn and Zhao
+- <https://www.reddit.com/r/YeShunguangMains/comments/1q27gsm/just_some_combo_tests_for_ye_shunguang_take_with/>
+  — the best single source for her combos: measured damage and time of six
+  combos at M1 and M2
+- <https://www.reddit.com/r/YeShunguangMains/comments/1qtjj82/astra_vs_sunna/>
+- <https://www.reddit.com/r/YeShunguangMainsZZZ/comments/1slb4cy/65000_the_thrall_m0w1_ye_shunguang_m1w1_dialyn/>
+  — a run post with tips, no comments
+- <https://www.reddit.com/r/ZenlessZoneZero/comments/1wjwb6l/help_kit_ye_shunguang_dialyn/>
+  — the manual-mode trap in her enhanced state, and how to recover
+
+Sources that failed or were not used:
+
+- Leak-era threads in `r/YeShunguangMains` ("Ye Shungguang Kit", "How are
+  y'all building her?", "We got new support y'all") describe a beta kit with
+  "Sword Will" and "Sword Stance". Not used.
+- canna's release-test numbers come from the beta server: the signature
+  passive is +20% CRIT DMG there and +25% in the updated video.
+- Prydwen's review predates the 3.0 rerun. canna says her kit did not change.
+- No source says whether her Entry Skill opens a Chain Attack window, or which
+  held button is safe at each step of her combo in manual mode.

@@ -39,6 +39,12 @@ where they disagree.
    game.
 4. `zenless-zone-zero/SOURCES.md`: the guides that exist and their sources.
 5. The four files in `references/`.
+6. One recent guide in `zenless-zone-zero/agents/`, such as `dialyn.md` or
+   `ye-shunguang.md`, to see the depth, the table layout and the `## Sources`
+   blocks.
+
+Read each file in full. Do not combine them into one shell command or cut
+lines from them: a truncated tool result drops the rules in the middle.
 
 ## Requirements
 
@@ -164,6 +170,9 @@ path.
 
 **Read the transcript.** The header says if the captions are auto-generated.
 
+- **Read the whole `.md` transcript.** Each minute is one long line of 1,000
+  characters or more. Do not pipe the file through `cut`, and do not read only
+  a few timestamps: that drops the second half of every minute.
 - **Auto-captions get names wrong.** "Ramiel" is Remielle, "Verena" is
   Velina. Map each name with Prydwen's agent list. See the table in
   [research.md](references/research.md#auto-caption-names).
@@ -177,9 +186,12 @@ path.
 ### 5. Research Reddit
 
 Follow [research.md](references/research.md#reddit). Find the Agent's
-subreddit, search it for Drive Discs, stat targets, teams and how to play,
-and read the threads with the most comments. Write down the counts of what
-the replies agree on.
+subreddit, search it with `sort=top` or `sort=comments` and `t=all` for Drive
+Discs, stat targets, teams and how to play, and read the full text of the
+threads with the most comments. Do not filter a thread down to regex-matched
+lines or a short slice: that drops teammate Drive Discs, Bangboo notes and
+replies that use different words. Write down the counts of what the replies
+agree on.
 
 ### 6. Work out how to play
 
@@ -199,12 +211,17 @@ appears in Prydwen's ranked teams.
 
 Use [guide-template.md](references/guide-template.md) and `docs/WRITING.md`.
 
+- Keep the exact sections and headings of `guide-template.md`, including
+  `### Combos`, `### Manual Chain Attacks`, the `> [!NOTE]` block in each
+  `### Hard synergy: <Agent>`, and `<details open>` groups in `## Sources`.
 - Write for any reader, in the neutral guide voice.
-- Cite every claim with a numbered citation. For a video, the Sources entry
-  gives the timestamp link from the transcript, for example
-  `https://youtu.be/xt6GyGycaQ4?t=447`.
-- Keep the kind of evidence visible: "players report [12]", "Prydwen's
-  calculations [3]", "canna advises [7]".
+- Cite every claim with a numbered citation. For a video, use one `## Sources`
+  entry per video and list the timestamp links inside that entry, for example
+  `[combos](https://youtu.be/xt6GyGycaQ4?t=447)`. Do not make a separate
+  numbered source for each timestamp.
+- Keep the kind of evidence visible in the prose: "players report
+  `[[12]](#ref-12)`", "Prydwen's calculations `[[3]](#ref-3)`", "canna advises
+  `[[7]](#ref-7)`". Do not strip the source type down to a bare number.
 - Put every source conflict in the guide, with the side it follows.
 
 ### 9. Check the guide

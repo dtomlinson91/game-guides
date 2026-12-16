@@ -338,3 +338,114 @@ Sources that failed or were not used:
 - Prydwen's review predates the 3.0 rerun. canna says her kit did not change.
 - No source says whether her Entry Skill opens a Chain Attack window, or which
   held button is safe at each step of her combo in manual mode.
+
+## Sunbringer
+
+[`zenless-zone-zero/agents/sunbringer.md`](agents/sunbringer.md) — how her
+three bodies, Gash, Maim, Wishfire, the three marks, Embermark and Emberburst
+work, a table of what each button does, the loop, a skill table, the out-of-Stun
+combo and three Stun combos, a Manual Chain Attacks section (the held Basic
+that stops or opens a window), generic synergies, three hard synergy blocks
+(Robin, Rina, Claret), ranked teams, the build with the 200% CRIT Rate math,
+W-Engines and Mindscapes. **Written 2026-12-16 for version 3.4.**
+
+Kit, review, build and ranked teams:
+
+- <https://www.prydwen.gg/zenless/characters/sunbringer> — review, build and
+  teams from Patch 3.4. The review has a "How to play" part with a full Stun
+  combo. Team names through the `css_extractor`: 98 names, 18 for the four
+  "Team #" picks, then 80 for 20 ranked teams. The kit text is at Core Skill
+  level 1 (Eternal Day 22% CRIT Rate, 11% DEF ignore). The review gives the
+  maximum (40% and 20%)
+- <https://www.prydwen.gg/zenless/disk-drives> — Monument of the Star, Thorned
+  Rose, Bloodwing Nocturne, Bunny in Wonderland and the 2-piece sets
+
+The inputs come from Prydwen's review (hold Basic, hold Dodge, the swap key
+for the Counter Assist) and from canna's captions (Basic for the Counter
+Assist follow-up). The kit text loses the button icons.
+
+Partner kits and mechanics:
+
+- <https://www.icy-veins.com/zenless-zone-zero/robin-profile-skills-mindscapes>
+  — Robin is a Defense Agent. Backstage Concerto, Guardian Aria, her
+  Additional Ability (3,000 Decibels with an Armorer), Energy from Maim.
+  Rina, Claret, Trigger, Norma, Roxy, Ju Fufu, Koleda and Nicole come from
+  Prydwen's synergy notes and the videos only
+- <https://game8.co/games/Zenless-Zone-Zero/archives/435717> — Chain Attacks
+  and manual mode
+
+Videos, with captions in `zenless-zone-zero/captions/sunbringer/`. Both are
+from canna, recorded on the creator beta server, with only auto-captions.
+They write Eldreda as "Eltrada", "Eldrada", "Eldreta", "Eldrida", "Aldred"
+and "Aldredge", Lindverne as "Lindwurm", "Lind Wyrn", "Linvern" and "Lin
+Thorne", Dracaene as "Drossina", "Jusina", "Justina", "Tristina" and "Jane",
+Wishfire as "Witchfire", Flag Order as "Flygorder", Embermark as "Amber
+Marks", Eternal Day as "midnight sun", Gash as "cash" and "gas", Claret as
+"Clara" and "Clarent", Ju Fufu as "Trufufu", Anby as "Ambi" and "Amber",
+Soukaku as "Sokaku", Lycaon as "Lykon", Remielle as "Remiel", Velina as
+"Valina", Ye Shunguang as "Yae Shang Guang", "Yishan Guang" and "Aviation
+Guang", Yixuan as "Eishun" and "Eshwen", Orphie and Magus as "Orfi and Megus",
+Catty Luck as "Caddy Luck", Thorned Rose as "Thorn Rose", and Shiyu Defense as
+"shoe", "Chu", "Shu" and "shield defense". **Trap:** in the guide's combo
+chapter, "Lycaon's chainsaw" and "Lycaon's enhanced EX special" are
+Lindverne's EEX1, but "Lykon at P6" in the teams chapter is the real Lycaon:
+
+- <https://www.youtube.com/watch?v=Uq9NRefsnUs> — canna, "OH SHE LOOKS INSANE
+  ALRIGHT! The BEST Guide to Sunbringer", 2026-11-28, before release
+- <https://www.youtube.com/watch?v=oLCwGoztT4U> — canna, "I Tested EVERY
+  Sunbringer Team in Zenless Zone Zero. She's ABSURD!", 2026-12-02. Also the
+  Robin against Rina tests at each Mindscape and W-Engine level
+- <https://www.youtube.com/watch?v=ZJQK_EQ7x2g> — canna's Ju Fufu guide,
+  already in `captions/yixuan/`. Its Sunbringer team scores were not used
+
+Reddit. The main subreddit is `r/SunbringerMains` (19k members). Players
+write "EBA" for her enhanced Basic (Gathering Blades) and "EEX1" and "EEX2"
+for her enhanced EX Specials. The lead producer's post calls Bloodwing
+Nocturne "Crimson Wing Nocturne", a translation of its Chinese name. A search
+of `r/SunbringerMains` for `manual` found two of the threads below. A search
+of `r/ZenlessZoneZero` for `sunbringer manual` found the lead producer's
+post:
+
+- <https://www.reddit.com/r/SunbringerMains/comments/1ycr5kv/sunbringer_rotation_guide/>
+  — 26 comments. The guide itself is an image. The replies give the loop
+- <https://www.reddit.com/r/SunbringerMains/comments/1yjxlxx/stun_rotation_i_learned_on_twitter_m0w0/>
+  — 23 comments. Two Stun combos compared, and the held EX to wait for
+  Decibels
+- <https://www.reddit.com/r/SunbringerMains/comments/1yelygo/finally_got_it_early_adversity_kusarikku_guide/>
+  — a long post with the Ult-first Stun combo and the release of the held
+  Basic in manual mode
+- <https://www.reddit.com/r/SunbringerMains/comments/1ycl6a6/m0w1_sunbringerm0w1_robinm1w1_fufu_485k_da/>
+  — a Stun combo with Basic held through EEX1 and Ult 1
+- <https://www.reddit.com/r/SunbringerMains/comments/1ycsm72/building_sunbringer_is_genuinely_so_painful/>
+  — 35 comments. 6 replies give 128% CRIT Rate
+- <https://www.reddit.com/r/SunbringerMains/comments/1yal7bv/teambuild_question_megathread/>
+  — 249 comments. The best single source for the build: CRIT Rate targets,
+  the CRIT DMG conversion on the stat screen, Bloodwing Nocturne, Robin
+- <https://www.reddit.com/r/SunbringerMains/comments/1ybjf2g/is_there_something_wrong_with_my_sunbringer_low/>
+  — 21 comments. Low scores, and what fixed them
+- <https://www.reddit.com/r/SunbringerMains/comments/1yepd0k/is_this_not_kinda_really_bad/>
+  — 47 comments. Backloaded damage, Shiyu Defense waves, Claret
+- <https://www.reddit.com/r/SunbringerMains/comments/1ya062q/final_sunbringer_calcs/>
+  — the calculator's post on Robin against Rina
+- <https://www.reddit.com/r/SunbringerMains/comments/1xmqd0d/sunbringer_beta_342_calcs_v2/>
+  — beta, 2026-11-03: the nerf, the M2 value, Ju Fufu
+- <https://www.reddit.com/r/ZenlessZoneZero/comments/1ye4df9/lead_producer_zyl_posted_his_own_65000_da_run/>
+  — 128% CRIT Rate, the new Stun set, parries
+
+Sources that failed or were not used:
+
+- canna's two pull guides ("Sunbringer vs Robin vs Kafka" and "Kafka/Robin vs
+  Sunbringer vs Phoenix vs Velina vs Norma"). They answer only the pull
+  question.
+- The calculations of `kodiecalcs.pages.dev` and the runs of
+  `zzz.analytics.moe`. Both are linked from the Reddit posts. Not scraped.
+- "Sunbringer V1 Calcs and Teams" (159 comments) is from an earlier beta, so
+  it was not read. "Officially recommended teams for Sunbringer" (103
+  comments) is an image. "Make me envious of your rolls please" (39
+  comments) was not read.
+- The Icy Veins and Fandom pages of Sunbringer were not read. Prydwen's kit
+  text and review were enough.
+- No source tested whether holding Basic before Gathering Blades, with 120
+  Wishfire, starts Gathering Blades by mistake. The guide gives it as a risk
+  from the kit text.
+- No source gives the CRIT Rate target with Thorned Rose 4-piece.

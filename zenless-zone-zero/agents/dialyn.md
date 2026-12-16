@@ -273,6 +273,8 @@ dealer. The hard synergy below is an extra for a player who owns that Agent.
   [[1]](#ref-1).
 - **Without Ye Shunguang:** any Attack or Rupture damage dealer. For Sigrid,
   see the Dialyn block in the [Sigrid guide](sigrid.md#hard-synergy-dialyn).
+  The [Ye Shunguang guide](ye-shunguang.md#hard-synergy-dialyn) gives the
+  same interaction from her side.
 
 ### Poor fits
 
@@ -329,6 +331,16 @@ canna's tests, August 2026 [[6]](#ref-6):
 | Pyrois, Dialyn, Sunna | 35.4k | Just under 40k |
 | Yixuan, Dialyn, Lucia | 34.2k | 38.0k |
 | Starlight Billy, Dialyn, Lucia | 30.2k | 32.0k |
+
+**Ye Shunguang or Yixuan.** Both want Dialyn. For a player who owns both and
+Ju Fufu, 7 replies in one thread give Dialyn to Ye Shunguang and Ju Fufu to
+Yixuan: Ye Shunguang reaches her state much more slowly without Dialyn.
+Without Ju Fufu, 2 replies give Dialyn to Yixuan, who depends more on Stun
+windows [[11]](#ref-11). Before Ju Fufu's 3.4 upgrade, about 10 replies in
+another thread called Dialyn the stronger of the two Stun Agents
+[[12]](#ref-12). See the
+[Ye Shunguang](ye-shunguang.md#hard-synergy-dialyn) and
+[Yixuan](yixuan.md#hard-synergy-dialyn) guides.
 
 canna notes that the endgame of that time favoured Sigrid, and that Norma,
 Trigger or Lycaon can match or beat Dialyn in some teams. Dialyn's strength is
@@ -482,5 +494,9 @@ canna rates the signature W-Engine above M1 [[6]](#ref-6).
 10. <a id="ref-10"></a>[r/DialynMainsZZZ: Tips for m0w0 Dialyn players](https://www.reddit.com/r/DialynMainsZZZ/comments/1pi7pxn/tips_for_m0w0_dialyn_players/)
     — 2025-12-09, 37 comments. CRIT Rate against Energy Regen, Customer
     Complaint use, and Stun routes
+11. <a id="ref-11"></a>[r/DialynMainsZZZ: Which DPS should I prioritize putting Dialyn in? Yixuan or Ye Shunguang?](https://www.reddit.com/r/DialynMainsZZZ/comments/1q0yipa/which_dps_should_i_prioritize_putting_dialyn_in/)
+    — 2026-01-01, 20 comments. Which of the two Agents gets Dialyn
+12. <a id="ref-12"></a>[r/DialynMainsZZZ: Dialyn is better than Fufu?](https://www.reddit.com/r/DialynMainsZZZ/comments/1p2hj0u/dialyn_is_better_than_fufu/)
+    — 2025-11-20, 41 comments, before Ju Fufu's 3.4 upgrade
 
 </details>

@@ -408,6 +408,12 @@ Agent.
   is in 3 of Yixuan's 20 ranked teams on 2026-12-16, including her most-used
   team: rank 11 in Shiyu Defense, 3.47% [[1]](#ref-1). canna's best Yixuan
   team in February 2026 was Yixuan, Dialyn and Lucia [[9]](#ref-9).
+- **Sharing Dialyn with Ye Shunguang.** Both Agents want her. In one thread,
+  7 replies give Dialyn to Ye Shunguang and Ju Fufu to Yixuan: without
+  Dialyn, Ye Shunguang reaches her state much more slowly, while Yixuan still
+  has strong damage outside her Ultimates. For an account without Ju Fufu, 2
+  replies give Dialyn to Yixuan instead, because Yixuan depends more on Stun
+  windows [[28]](#ref-28).
 - **Without Dialyn:** Ju Fufu, or Norma. Two players found Norma better than
   Dialyn in one fight each: against a boss whose legs must be broken, and in
   a Shiyu Defense room of Fire-weak mobs [[22]](#ref-22)[[25]](#ref-25).
@@ -665,7 +671,11 @@ canna puts all her Mindscapes together at about +105% [[10]](#ref-10).
   the runner-up, from Patch 2.5 [[1]](#ref-1). Before Dialyn's release,
   replies split [[21]](#ref-21). After Ju Fufu's 3.4 buff, one reply puts her
   above Dialyn [[24]](#ref-24), and canna's best 3.4 test used both
-  [[12]](#ref-12). This guide lists both as hard synergies and does not rank
+  [[12]](#ref-12). In an older thread from before the buff, about 10 replies
+  call Dialyn the stronger Stun Agent, and 2 favour Ju Fufu for Rupture
+  Agents or for Yixuan [[29]](#ref-29). For an account that also has Ye
+  Shunguang, players give Dialyn to her and Ju Fufu to Yixuan
+  [[28]](#ref-28). This guide lists both as hard synergies and does not rank
   them.
 - **Pan Yinhu or Astra Yao.** Prydwen calls Pan Yinhu "the most natural
   partner" from Patch 2.5 [[1]](#ref-1). Players prefer Astra Yao, for her
@@ -802,5 +812,10 @@ canna puts all her Mindscapes together at about +105% [[10]](#ref-10).
 27. <a id="ref-27"></a>[r/ZZZ_Discussion: Which agent would loose the most amount of damage without Manual Chains?](https://www.reddit.com/r/ZZZ_Discussion/comments/1wgku5t/which_agent_would_loose_the_most_amount_of_damage/)
     — 2026-09-15, 134 comments. How manual mode works for held attacks. It
     does not mention Yixuan
+28. <a id="ref-28"></a>[r/DialynMainsZZZ: Which DPS should I prioritize putting Dialyn in? Yixuan or Ye Shunguang?](https://www.reddit.com/r/DialynMainsZZZ/comments/1q0yipa/which_dps_should_i_prioritize_putting_dialyn_in/)
+    — 2026-01-01, 20 comments. Which of the two Agents gets Dialyn
+29. <a id="ref-29"></a>[r/DialynMainsZZZ: Dialyn is better than Fufu?](https://www.reddit.com/r/DialynMainsZZZ/comments/1p2hj0u/dialyn_is_better_than_fufu/)
+    — 2025-11-20, 41 comments, before Ju Fufu's 3.4 upgrade. Dialyn against
+    Ju Fufu for Yixuan and Rupture teams
 
 </details>

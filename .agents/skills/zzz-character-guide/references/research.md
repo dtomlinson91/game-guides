@@ -94,6 +94,13 @@ the `reddit-search` skill for the routes.
 2. **`r/ZenlessZoneZero` and `r/ZZZ_Official`**, with the Agent's name and one
    other word.
 3. **`r/ZZZ_Discussion`**, for longer text posts.
+4. **For manual Chain Attacks, search the main subreddits too.** For both
+   Yixuan and Ye Shunguang, `manual chain` in their own subreddits found
+   nothing. The one useful thread was in `r/ZenlessZoneZero`, found with
+   `<name> manual`. Search `r/ZenlessZoneZero` and `r/ZZZ_Discussion` for
+   `<name> manual`. If no source covers the Agent, apply the general rule in
+   `zenless-zone-zero/AGENTS.md`, and say in the guide that no source tested
+   it.
 
 ### What to search for
 
@@ -141,10 +148,17 @@ None of this is on Prydwen. It is the kind of detail a guide needs.
 - **Team names.** A plaintext scrape loses the Agent names of the ranked
   teams. Use the ZenRows `css_extractor` with
   `{"alts":"div[class*=team] img[alt]@alt","rank":"div.team-header, .team-rank, .rank"}`. The `rank` list
-  gives "Team #1" to "Team #4" (Prydwen's own picks), then the Shiyu Defense
-  ranks, then the Deadly Assault ranks. The `alts` list gives the picks first,
-  with a different number of names each, then four names for each ranked
-  team: three Agents and a Bangboo. Check the count before you pair them.
+  can start with "Team #1" to "Team #4" (Prydwen's own picks), then gives the
+  Shiyu Defense ranks, then the Deadly Assault ranks. The `alts` list gives
+  the picks first, with a different number of names each, then four names for
+  each ranked team: three Agents and a Bangboo. **The picks can be absent.**
+  Yixuan's and Ye Shunguang's pages had none. If the `alts` count is 4 times
+  the number of "Rank" entries, there are no picks. Check the count before
+  you pair them.
+- **W-Engine and Drive Disc names** are images too. Use
+  `{"engines":"div[class*=engine] img[alt]@alt"}` for the W-Engines, in the
+  order of the build tab. For the set names, one worker used
+  `{"alts":"img[alt]@alt"}`, which lists every image name on the page.
 - **Attribute, Specialty and Faction** of any Agent, without the whole page:
   use the `css_extractor` `{"intro":"div[class*=intro]"}`. The result is one
   sentence, for example "Velina is an rank character with the Wind attribute
@@ -179,3 +193,22 @@ agent list before you use it. Examples from canna's Remielle guide:
 | Arya | Aria |
 | Premia | Promeia |
 | days | Daze |
+| Seagreed, Cigreed, Secret, Seegrid | Sigrid |
+| Dylane, Dilyan, Dailin, Dialin, Dylan, Dalian, Dailan | Dialyn |
+| Ishwin, Ishwen, Ewen, Ewin, Eshwen, Ishwan, Iswen | Yixuan |
+| Yasha Ghuang, Yashang Huang, Yae Sakura, Yishin Guang, Yin Guang, Ye Xuan Guang | Ye Shunguang |
+| Xiao, Shao, Jiao | Zhao |
+| Suna, Sona | Sunna |
+| Ashra, Ashao | Astra Yao |
+| Jafufu, Jiefufu, Jefufu, Jofufu | Ju Fufu |
+| Pinhoo, Paninu, Penhu | Pan Yinhu |
+| Pulcra, Pulkra | Pulchra |
+| Lyon, Lycan | Lycaon |
+| Shu, Shoe | Shiyu (Defense) |
+| decibb | Decibels |
+| Thunder Light | Sunderlight |
+| Pu-erh Electro | Puffer Electro |
+| nice extolment | Knight's Extolment |
+| Astrovoice | Astral Voice |
+
+The `SOURCES.md` section of each guide lists more names from its videos.

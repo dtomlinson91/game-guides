@@ -234,9 +234,13 @@ Sources that failed or were not used:
 - canna's 2026 guide names a second-best team "Ishwen, Dialin, and Ashel".
   "Ashel" could not be matched to an Agent. Not used.
 - One `r/YiXuan_Mains` search returned 404 RESP002. A retry worked.
-- Not read: `r/DialynMainsZZZ` "Dialyn is better than Fufu?" (41 comments) and
-  "Which DPS should I prioritize putting Dialyn in? Yixuan or Ye Shunguang?"
-  (20 comments). They may add Dialyn detail.
+- Read on 2026-12-16, after the first version of the guide:
+  <https://www.reddit.com/r/DialynMainsZZZ/comments/1q0yipa/which_dps_should_i_prioritize_putting_dialyn_in/>
+  (20 comments: 7 replies give Dialyn to Ye Shunguang and Ju Fufu to Yixuan)
+  and <https://www.reddit.com/r/DialynMainsZZZ/comments/1p2hj0u/dialyn_is_better_than_fufu/>
+  (41 comments, before Ju Fufu's 3.4 upgrade: about 10 replies call Dialyn
+  stronger). Both are now in the Yixuan guide. The first is also in the Dialyn
+  and Ye Shunguang guides, and the second in the Dialyn guide.
 - Prydwen's synergy notes and teams date from 2.5, before Ju Fufu's 3.4
   Potential upgrade.
 

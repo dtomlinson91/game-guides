@@ -1,9 +1,10 @@
 # Guide template
 
 The order follows the section order of `docs/WRITING.md`: the reader returns
-most often to how to play, so it comes first. Teams and the build are set up
-once, so they come last. The quick-reference table at the top holds the build
-numbers for a fast check.
+most often to how to play, so it comes first. The synergies come next,
+because a player in a team with a hard partner uses them while playing. Teams
+and the build are set up once, so they come last. The quick-reference table
+at the top holds the build numbers for a fast check.
 
 Replace each `<...>`. Leave out a section only when no source covers it, and
 say so in the guide.
@@ -37,6 +38,7 @@ Written for version <X.Y>, on <YYYY-MM-DD>. <The newest video used is from
 | W-Engine | <signature> > <best alternative> > <budget option> |
 | Best team | <Agent>, <Agent>, <Agent> + <Bangboo> |
 | Budget team | <Agent>, <Agent>, <Agent> |
+| Hard synergies | [<Agent>](#hard-synergy-<agent>), or "None" |
 
 ## How <Agent> works
 
@@ -78,9 +80,33 @@ term that the loop uses.>
 - <Swap timing, cancels, Stun alignment, Energy and Decibels. Each one
   cited, and conditional ones marked.>
 
-### Changes by team
+## Synergies
 
-- **<Team>:** <one or two lines on what changes>
+<One paragraph: the guide above works with any team that meets the needs
+below. The hard synergies are extras for a player who owns that Agent.>
+
+### What <Agent> needs from the team
+
+| Need | Why | Agents that meet it |
+| --- | --- | --- |
+| <a role, Specialty, Attribute or action> | <the part of the kit it feeds> | <examples> |
+
+### Hard synergy: <Agent>
+
+> [!NOTE]
+> **Only with <Agent>.** The rest of this guide works without <Agent>.
+
+- **Why it works:** <the interaction, from both kits, with numbers>
+- **How play changes:** <the change to the loop, or "No change">
+- **Evidence:** <usage in ranked teams, with the date>
+- **Without <Agent>:** <the closest replacement, and what is lost>
+
+<One block for each hard synergy, strongest first. If there is none, write
+one line that says so.>
+
+### Poor fits
+
+- **<Agent or kind of Agent>:** <why, and any condition>.
 
 ## Common mistakes
 
@@ -88,7 +114,8 @@ term that the loop uses.>
 
 ## Teams
 
-<One paragraph: what the Agent needs from a team.>
+<One sentence that links to the needs in the Synergies section. This
+section ranks complete teams.>
 
 ### Best teams
 
@@ -102,10 +129,6 @@ column.>
 ### Alternatives
 
 - **Instead of <Agent>:** <Agent>, <what is lost>.
-
-### Teammates that do not work
-
-- **<Agent>:** <why>.
 
 ## Build
 

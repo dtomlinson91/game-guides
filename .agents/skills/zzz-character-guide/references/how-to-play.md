@@ -130,10 +130,12 @@ says Remielle's enhanced Basic "isn't always worth using in stun" in Abloom or
 Vortex teams. canna says to put her whole burst in the Stun window. That is a
 conflict: name both sides in the guide, and say which one it follows.
 
-### 7. Show how the loop changes by team
+### 7. Keep the loop generic
 
-If a team changes the loop, write the change in one or two lines under the
-loop. Do not repeat the whole loop.
+Write the loop for any team that meets the Agent's generic needs. If one
+named partner changes the loop, write that change in the partner's hard
+synergy block, as [synergies.md](synergies.md) describes. Do not put it in the
+loop, and do not repeat the whole loop in the block.
 
 ### 8. List the common mistakes
 

@@ -115,6 +115,51 @@ Star Rail. This was not checked.
 > Character subreddits are often thin. Say so in the guide rather than
 > implying the advice came from players when it came from a guide site.
 
+## Chain Attacks and manual mode
+
+**Assume that every reader plays with manual Chain Attack mode on.** Every
+character guide must say how the Agent's skills behave in manual mode,
+wherever it changes what the player does.
+
+How Chain Attacks work
+([Game8](https://game8.co/games/Zenless-Zone-Zero/archives/435717)):
+
+- Fill an enemy's Daze gauge to Stun it. A heavy attack on a Stunned enemy
+  opens a Chain Attack window. Heavy attacks include the last Basic hit, a
+  Special Attack, an EX Special, a Dodge Counter, a Quick Assist, and some
+  Agent-specific moves.
+- In the window, choose one of the other two Agents. That Agent switches in
+  and uses their Chain Attack.
+- One Stun allows 1 Chain Attack on a normal enemy, 2 on an elite and 3 on a
+  boss. A Bangboo Chain Attack adds one more.
+- Since version 1.1 the player can cancel a window and stay on the current
+  Agent.
+- An Ultimate does not count as a Chain Attack
+  ([Prydwen](https://www.prydwen.gg/zenless/characters/dialyn)).
+
+Manual Chain Attack mode, also since version 1.1:
+
+- If the player holds the button of an attack while it hits, that attack does
+  not open a Chain Attack window. A tap or an early release opens it as
+  normal (Game8, above).
+- Players use it to keep the on-field Agent acting at the start of a Stun, and
+  to cancel or delay a chain. canna says it lets Sigrid spend more Energy and
+  held skills before the chain starts
+  ([video](https://youtu.be/rA5rqYK_8yA?t=359)).
+- **The trap is a skill that is itself a held button.** Holding the skill
+  also stops the chain:
+  - Dialyn's "Get Lost!" (hold Basic): keep holding and she forces a window
+    that costs 90 Positive Reviews. Release at once and she uses the Stun's
+    own window for 60 ([thread](https://www.reddit.com/r/DialynMainsZZZ/comments/1p723fa/kit_not_working_as_described_consuming_excess/),
+    [thread](https://www.reddit.com/r/DialynMainsZZZ/comments/1wj4yzg/how_do_you_do_stun_rotations_with_dialyn/)).
+  - Sigrid's enhanced Basic (hold Basic): a player cancels the second chain
+    "easier with manual chain", because she holds Basic anyway (second
+    thread above).
+  - Game8 suggests auto mode for held attacks such as Lycaon's charged Basic.
+- For each Agent, research which skills are held, and whether the Stun combo
+  stops, delays or cancels a Chain Attack. Search the Agent's subreddit for
+  `manual chain`.
+
 ## Terminology
 
 Terms that appear across every guide and are worth using consistently.
@@ -145,6 +190,9 @@ Terms that appear across every guide and are worth using consistently.
 - **Windswept and Contamination**: Wind Anomaly buildup puts an enemy in
   Windswept. The first hit of another Attribute on a Windswept enemy triggers
   that Attribute's Contamination, which some kits buff.
+- **Chain Attack window**: the prompt to choose the next Agent after a heavy
+  attack on a Stunned enemy. See [Chain Attacks and manual
+  mode](#chain-attacks-and-manual-mode).
 - **Daze and Stun**: Daze fills an enemy's Stun gauge. A full gauge Stuns the
   enemy and opens a window of extra damage.
 - **Attribute Anomaly and Disorder**: hits build up an Anomaly per Attribute.

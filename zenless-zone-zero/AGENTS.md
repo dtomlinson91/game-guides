@@ -98,11 +98,12 @@ consistent than in Star Rail, so search rather than guess a URL. Five
 patterns were seen:
 
 - `r/<Name>Mains`: `r/ZhaoMains`, `r/SeedMains`, `r/PromeiaMains`,
-  `r/YeShunguangMains`
+  `r/YeShunguangMains`, `r/SunbringerMains`
 - `r/<Name>_Mains`: `r/Remielle_Mains`, `r/Sigrid_Mains`, `r/YiXuan_Mains`
 - `r/<Name>Mains_ZZZ`: `r/AliceMains_ZZZ`, `r/KafkaMains_ZZZ`
 - `r/<Name>MainsZZZ`: `r/PhoenixMainsZZZ`, `r/KafkaMainsZZZ`,
   `r/DialynMainsZZZ`, `r/YeShunguangMainsZZZ`
+- `r/<Name>_Mains_ZZZ`: `r/Hugie_Mains_ZZZ`
 
 The subreddits used for the guides so far:
 
@@ -112,7 +113,11 @@ The subreddits used for the guides so far:
 | Dialyn | `r/DialynMainsZZZ` | 16k |
 | Yixuan | `r/YiXuan_Mains` | 10k |
 | Ye Shunguang | `r/YeShunguangMains` (main), `r/YeShunguangMainsZZZ` (quieter) | 30k, 21k |
-- `r/<Name>_Mains_ZZZ`: `r/Hugie_Mains_ZZZ`
+| Sunbringer | `r/SunbringerMains` (main), `r/SunbringerMainsZZZ` | 19k, 5.5k |
+
+Sunbringer is three characters, and two of them have their own subreddit:
+`r/DracaeneMains` (16k) and `r/LindverneMains` (13k). Their descriptions are
+about the characters, not about play. They were not searched.
 
 An Agent revealed in leaks can also have a subreddit under the leak-era name.
 Remielle has `r/Remielle_Mains` (9.0k) and `r/RamielMainsZZZ` (6.7k), and
@@ -177,6 +182,9 @@ Manual Chain Attack mode, also since version 1.1:
     a chain starts Soaring Light, which spends all her points. **A hold is
     safe only if the held button does not start another skill at that
     moment.** See `agents/ye-shunguang.md`.
+  - Sunbringer's Gathering Blades (hold Basic): keep holding and it opens no
+    window, so Ult 1 or EEX1 can come first. Release before its flag throw
+    hits to Chain at once. See `agents/sunbringer.md`.
   - Game8 suggests auto mode for held attacks such as Lycaon's charged Basic.
 - For each Agent, research which skills are held, and whether the Stun combo
   stops, delays or cancels a Chain Attack. Search the Agent's subreddit for
@@ -192,6 +200,13 @@ Terms that appear across every guide and are worth using consistently.
   as Ice for Ice DMG bonuses, but it has its own Anomaly gauge.
 - **Specialty**: the role. Attack, Stun, Anomaly, Support, Defense, Rupture
   and Armorer.
+- **Armorer mechanics**: on 2026-12-16 the Armorers are Claret and
+  Sunbringer. Their Sharp DMG scales with DEF. A CRIT adds Laceration DMG in
+  place of CRIT DMG, and CRIT Rate above 100% gives a second Laceration
+  check. Initial CRIT DMG converts to CRIT Rate at 1 to 0.35. Sharpness
+  replaces Energy. Hits build Gash on the enemy, up to 3 stacks, and a heavy
+  hit consumes them to trigger Maim. CRIT DMG buffs from teammates do nothing
+  for them. See `agents/sunbringer.md`.
 - **Faction**: the group an Agent belongs to, such as Section 6. Many
   Additional Abilities need a teammate of the same Faction or of a given
   Specialty.

@@ -1,11 +1,19 @@
 # Zenless Zone Zero
 
-Guides live in `zenless-zone-zero/`. The game changes with every patch, so
+Guides live in `zenless-zone-zero/`, with character guides in
+`zenless-zone-zero/agents/<slug>.md`. The game changes with every patch, so
 always research a subject rather than answering from memory. Damage values,
 tier placements, and recommended teams go stale within a version or two.
 
 On 2026-12-15 the live version is 3.4, released on 2026-12-02. Game8 expects
 version 3.5 on 2027-01-22. Each version has two banner phases.
+
+> [!IMPORTANT]
+> **For a character (Agent) guide, use the `zzz-character-guide` skill** in
+> `.agents/skills/zzz-character-guide/`. The focus of a character guide is a
+> clear how-to-play section, distilled from the kit, the videos and Reddit.
+> The skill holds the method, the guide layout, and the scripts that download
+> video captions.
 
 ## Research sources
 
@@ -22,6 +30,7 @@ were checked on 2026-12-15.
 | `mobalytics.gg/zzz` | Build guides by one author, updated each release. Its community team pages are often a year old |
 | `zenless-zone-zero.fandom.com` | Exact game text: Mindscape effects, and system pages such as `W-Engine` and `Specialty`. Read it as `/wiki/<Page>?action=raw` |
 | Official patch notes | Balance changes and new mechanics, on HoYoLAB and `zenless.hoyoverse.com` |
+| YouTube canna (`@cannaaaa`) | Video guides for many Agents: kit, how to play, combos, teams, Drive Discs, W-Engines and Mindscapes, plus team tests. Read through the captions in `captions/<agent>/`, which the `zzz-character-guide` skill downloads. Check each video's upload date: a guide titled "UPDATED" can be many versions old |
 
 There is no live datamine source for this game. Do not search for these again:
 
@@ -46,8 +55,9 @@ leaks subreddit. Treat both as provisional.
 
 - **Prydwen team lists lose their members in a plaintext scrape.** The agents
   are portraits, so plaintext shows each team's rank, appearance rate and
-  scores, but no names. A markdown or HTML scrape may hold the names in the
-  image alt text. This was not tested.
+  scores, but no names. The ZenRows `css_extractor` gets the names from the
+  image alt text. The skill's `references/research.md` gives the selectors and
+  how to pair names with ranks.
 - **A plain Fandom page returns an empty body.** Add `?action=raw`. The raw
   page holds the Mindscape text, but the skill values sit in templates and do
   not show.
@@ -77,13 +87,19 @@ No subreddit matches `r/StarRailStation` for statistics and analysis. A
 community search for "zzz theorycraft" returned none.
 
 **Per-character subreddits** exist for many Agents. The naming is less
-consistent than in Star Rail, so search rather than guess a URL. Four
+consistent than in Star Rail, so search rather than guess a URL. Five
 patterns were seen:
 
 - `r/<Name>Mains`: `r/ZhaoMains`, `r/SeedMains`, `r/PromeiaMains`
+- `r/<Name>_Mains`: `r/Remielle_Mains`
 - `r/<Name>Mains_ZZZ`: `r/AliceMains_ZZZ`, `r/KafkaMains_ZZZ`
 - `r/<Name>MainsZZZ`: `r/PhoenixMainsZZZ`, `r/KafkaMainsZZZ`
 - `r/<Name>_Mains_ZZZ`: `r/Hugie_Mains_ZZZ`
+
+An Agent revealed in leaks can also have a subreddit under the leak-era name.
+Remielle has `r/Remielle_Mains` (9.0k) and `r/RamielMainsZZZ` (6.7k), and
+the second one now points readers to the first. Auto-captions also use the
+leak-era name: they write Remielle as "Ramiel".
 
 Kafka has two subreddits, `r/KafkaMains_ZZZ` (6.8k) and `r/KafkaMainsZZZ`
 (3.4k). A Kafka subreddit without a ZZZ tag in its name is probably about

@@ -11,6 +11,7 @@ evidence visible in the guide.
 | Drive Discs | Reddit, Prydwen `Build` tab | canna video, Game8 or Icy Veins as a cross-check |
 | Stat targets | The kit text, then Prydwen "Best Endgame Stats" | Reddit build threads |
 | Teams | Prydwen `Teams & Synergy` and ranked teams | Reddit, canna team test video |
+| Synergies | The kit text of the Agent and of each partner, Prydwen ranked teams | Prydwen synergy notes, Reddit, videos. See [synergies.md](synergies.md) |
 | How to play | canna video, Prydwen review | Reddit, other videos, the kit text as a check |
 
 ## Research questions
@@ -46,8 +47,15 @@ or say that no source answered it.
   and average score?
 - What does each teammate add, and which slot can change?
 - What is the best team for a player without the limited teammates?
-- Which teammates do not work, and why?
-- Does the loop change in any team?
+
+**Synergies** (see [synergies.md](synergies.md))
+
+- What does the Agent need from any teammate: a Specialty, an Attribute, an
+  action such as an EX Special that applies an Anomaly?
+- Which partners are hard synergies, which no other Agent of the same type can
+  replace? What is the evidence?
+- Does a hard synergy change how to play?
+- Which teammates work badly, and under what condition?
 
 ## Stat targets come from the kit
 
@@ -129,6 +137,11 @@ None of this is on Prydwen. It is the kind of detail a guide needs.
   ranks, then the Deadly Assault ranks. The `alts` list gives the picks first,
   with a different number of names each, then four names for each ranked
   team: three Agents and a Bangboo. Check the count before you pair them.
+- **Attribute, Specialty and Faction** of any Agent, without the whole page:
+  use the `css_extractor` `{"intro":"div[class*=intro]"}`. The result is one
+  sentence, for example "Velina is an rank character with the Wind attribute
+  who belongs to the Anomaly Specialty". The rank is an image, so it is
+  missing from the sentence.
 - **Update tracker.** Read the dates of the review, the build and the teams.
   For Remielle on 2026-12-16 all three were from Patch 3.1.
 - **Average scores** have a second column for M2. Say which column the guide

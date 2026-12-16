@@ -1,6 +1,6 @@
 ---
 name: zzz-character-guide
-description: Research and write a Zenless Zone Zero (ZZZ) character guide for one Agent. The focus is a clear, accurate how-to-play section (loop, skills to use and skip, combos, advanced tips) distilled from a large kit, with Drive Discs, stat targets and teams from Reddit player feedback and Prydwen. Downloads the captions of the canna (@cannaaaa) YouTube guide, or another popular video, with yt-dlp in Docker into zenless-zone-zero/captions/<agent>/. Use whenever the user asks for a ZZZ or Zenless character or Agent guide, how to play or build an Agent, the rotation, combos, discs, stats or teams of an Agent, or the captions of a ZZZ YouTube guide.
+description: Research and write a Zenless Zone Zero (ZZZ) character guide for one Agent. The focus is a clear, accurate how-to-play section (loop, skills to use and skip, combos, advanced tips) distilled from a large kit. Also covers synergies with other Agents (generic needs, and each hard synergy in its own block), Drive Discs, stat targets and teams, from Reddit player feedback and Prydwen. Downloads the captions of the canna (@cannaaaa) YouTube guide, or another popular video, with yt-dlp in Docker into zenless-zone-zero/captions/<agent>/. Use whenever the user asks for a ZZZ or Zenless character or Agent guide, how to play or build an Agent, the rotation, combos, synergies, discs, stats or teams of an Agent, or the captions of a ZZZ YouTube guide.
 ---
 
 # Zenless Zone Zero character guide
@@ -11,14 +11,20 @@ to read. Remielle's kit lists 15 skills, but her loop is four steps. The guide
 must find that loop and the details that make it work, and present them so
 that a player can use them mid-session.
 
-The guide also covers Drive Discs, stat targets and teams. For these, Reddit
-is a main source, next to Prydwen, because it shows what players find in
-practice.
+The guide also covers synergies with other Agents, Drive Discs, stat
+targets and teams. For these, Reddit is a main source, next to Prydwen,
+because it shows what players find in practice.
+
+The guide is generic: a reader must be able to use it with the Agents they
+own. A synergy that any Agent of a given type can give stays generic. A hard
+synergy with one named Agent goes in its own block, marked so that the reader
+sees at once that it needs that Agent.
 
 | Part | Main sources | Reference |
 | --- | --- | --- |
 | How to play | canna video, Prydwen review, Reddit, kit text as a check | [how-to-play.md](references/how-to-play.md) |
 | Drive Discs, stat targets | Reddit, Prydwen, kit text | [research.md](references/research.md) |
+| Synergies | Kit text of the Agent and each partner, Prydwen ranked teams, Reddit | [synergies.md](references/synergies.md) |
 | Teams | Prydwen ranked teams, Reddit, canna team test | [research.md](references/research.md) |
 | Layout | | [guide-template.md](references/guide-template.md) |
 
@@ -32,7 +38,7 @@ where they disagree.
 3. `zenless-zone-zero/AGENTS.md`: the sources, the traps and the terms of the
    game.
 4. `zenless-zone-zero/SOURCES.md`: the guides that exist and their sources.
-5. The three files in `references/`.
+5. The four files in `references/`.
 
 ## Requirements
 
@@ -170,10 +176,16 @@ the replies agree on.
 
 Follow [how-to-play.md](references/how-to-play.md): the skill table, the
 Use, Situational and Skip groups, the resource that drives the loop, the loop,
-the combos, the details, the changes by team and the common mistakes. Check
+the combos, the details and the common mistakes. Keep the loop generic. Check
 every step against the kit text.
 
-### 7. Write the guide
+### 7. Sort the synergies
+
+Follow [synergies.md](references/synergies.md). Sort each synergy as generic
+or hard, read the kit of each hard partner, and count how often each partner
+appears in Prydwen's ranked teams.
+
+### 8. Write the guide
 
 Use [guide-template.md](references/guide-template.md) and `docs/WRITING.md`.
 
@@ -185,17 +197,19 @@ Use [guide-template.md](references/guide-template.md) and `docs/WRITING.md`.
   calculations [3]", "canna advises [7]".
 - Put every source conflict in the guide, with the side it follows.
 
-### 8. Check the guide
+### 9. Check the guide
 
 1. Run the citation check script from `docs/WRITING.md`. It must print empty
    lists.
 2. Check every `(#anchor)` link against the headers.
-3. Check each loop step, combo and stat target against the kit text once
-   more.
-4. Read the how-to-play section as a new player. If a step uses a term that
+3. Check each loop step, combo, stat target and hard synergy against the
+   kit text once more.
+4. Check that the how-to-play section names no Agent as required. A named
+   partner belongs in a hard synergy block.
+5. Read the how-to-play section as a new player. If a step uses a term that
    the guide has not explained above it, fix that.
 
-### 9. Record the sources
+### 10. Record the sources
 
 Add the guide to `zenless-zone-zero/SOURCES.md`, with the URLs that produced
 it: the Prydwen page, each video with its title and captions folder, and each

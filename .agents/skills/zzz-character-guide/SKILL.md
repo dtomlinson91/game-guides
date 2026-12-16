@@ -176,8 +176,9 @@ the replies agree on.
 
 Follow [how-to-play.md](references/how-to-play.md): the skill table, the
 Use, Situational and Skip groups, the resource that drives the loop, the loop,
-the combos, the details and the common mistakes. Keep the loop generic. Check
-every step against the kit text.
+the combos, manual Chain Attack mode, the details and the common mistakes.
+Assume that the reader uses manual Chain Attack mode. Keep the loop generic.
+Check every step against the kit text.
 
 ### 7. Sort the synergies
 
@@ -206,7 +207,9 @@ Use [guide-template.md](references/guide-template.md) and `docs/WRITING.md`.
    kit text once more.
 4. Check that the how-to-play section names no Agent as required. A named
    partner belongs in a hard synergy block.
-5. Read the how-to-play section as a new player. If a step uses a term that
+5. Check that each held skill and each Stun combo says what to do in manual
+   Chain Attack mode, where it matters.
+6. Read the how-to-play section as a new player. If a step uses a term that
    the guide has not explained above it, fix that.
 
 ### 10. Record the sources

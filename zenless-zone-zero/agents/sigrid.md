@@ -23,6 +23,7 @@ Prydwen's review, build and team notes date from Patch 3.1 [[1]](#ref-1).
   - [The loop](#the-loop)
   - [Skills to use and skills to skip](#skills-to-use-and-skills-to-skip)
   - [Combos](#combos)
+  - [Manual Chain Attacks](#manual-chain-attacks)
   - [Advanced tips](#advanced-tips)
 - [Synergies](#synergies)
   - [What Sigrid needs from the team](#what-sigrid-needs-from-the-team)
@@ -82,7 +83,7 @@ Sigrid's kit has one state and one attack that drive everything else
 - **Each start or refresh of the stance gives CRIT Rate** for 8 seconds, and
   repeated triggers extend it up to 40 seconds. The kit page shows +33% at
   Core Skill level 1. The review, the video and players use +66%, the value at
-  the maximum Core Skill level [[1]](#ref-1)[[10]](#ref-10)[[12]](#ref-12). In
+  the maximum Core Skill level [[1]](#ref-1)[[10]](#ref-10)[[13]](#ref-13). In
   the stance her attacks also get +20% Stun DMG Multiplier against a Stunned
   enemy [[1]](#ref-1).
 - **Formation Breaker.** When her Chain Attack hits a Stunned elite or boss for
@@ -123,7 +124,7 @@ Defensive Assists feed her loop [[11]](#ref-11).
    [[1]](#ref-1)[[10]](#ref-10).
 5. **Before a Stun,** hold EBA3 ready, save at least 50 Energy for `EX`, and
    build Decibels for her Ultimate. Switch Sigrid out to pause the timer if
-   the Stun is not ready yet [[1]](#ref-1)[[10]](#ref-10)[[12]](#ref-12).
+   the Stun is not ready yet [[1]](#ref-1)[[10]](#ref-10)[[13]](#ref-13).
 
 > [!IMPORTANT]
 > **Spend the EBA before the next Unbridled Spear attack.** A second
@@ -178,6 +179,23 @@ between the EX, Chain Attacks and Ultimate. The exact order changes with the
 Stun duration, whether the enemy can be Frozen, and the team
 [[1]](#ref-1).
 
+### Manual Chain Attacks
+
+Her EBA is a held Basic, so manual Chain Attack mode changes her Stun
+combos. In manual mode, an attack that hits while its button is held opens no
+Chain Attack window [[12]](#ref-12).
+
+- **Hold an EBA through its hit to stay on Sigrid.** One player cancels the
+  next chain "easier with manual chain, especially on Sigrid since she will be
+  holding basic atk anyway" [[17]](#ref-17).
+- **Spend her resources before the chain.** canna says manual mode "does add
+  decent value": with the chain delayed, more `EX` and EBAs fit at the start
+  of the Stun. With Dialyn there is less room for this [[10]](#ref-10).
+- **Formation Breaker EBAs open no window in any mode.** Her kit says so for
+  EBAs in Formation Breaker [[1]](#ref-1).
+- **With Dialyn,** release Basic at once for her held Basic, or it costs more.
+  See the [Dialyn guide](dialyn.md#manual-chain-attacks).
+
 ### Advanced tips
 
 - **Start the Stun with EBA3 ready.** Prydwen calls it a form of skill
@@ -185,7 +203,7 @@ Stun duration, whether the enemy can be Frozen, and the team
   6-second EBA3 timer is still running when the Stun starts. Formation Breaker
   stores the stage, so EBA3 can also wait until the middle of the Stun
   [[1]](#ref-1). Players do the same: keep Sigrid off the field for a few
-  seconds before the Stun, with EBA3 ready [[12]](#ref-12).
+  seconds before the Stun, with EBA3 ready [[13]](#ref-13).
 - **Do not land an Unbridled Spear attack just before the last EBA of
   Formation Breaker.** That EBA uses up a stored EBA too, and the timer starts
   again when it lands [[1]](#ref-1).
@@ -198,10 +216,10 @@ Stun duration, whether the enemy can be Frozen, and the team
 - **Swap during an EBA animation.** Prydwen times a teammate's Chain
   conversion "while Sigrid is in animation to speed things up"
   [[1]](#ref-1). Players swap to the Stun Agent in the middle of an EBA in
-  the same way [[13]](#ref-13).
+  the same way [[14]](#ref-14).
 - **Keep the Stun Agent's field time short.** One player told another to use
   Dialyn on the field only for her EX Special, and to keep Sigrid on the field
-  as much as possible [[14]](#ref-14).
+  as much as possible [[15]](#ref-15).
 - **Expect to retry.** canna compares her to Evelyn: a perfect run can need a
   number of restarts [[10]](#ref-10).
 
@@ -218,7 +236,7 @@ hard synergies below are extras for a player who owns that Agent.
 | Extra Chain Attacks | Each Chain Attack is an Unbridled Spear attack, and her first one in a Stun starts Formation Breaker. Prydwen says extra Chain Attacks also help her Decibels [[1]](#ref-1) | Norma, Astra Yao (her Ultimate's Chain Attack conversions) [[1]](#ref-1) |
 | A longer Stun | More EBAs, EX and Ultimates fit in the window [[1]](#ref-1) | Norma, Dialyn and Roxy each add 2 seconds [[6]](#ref-6)[[7]](#ref-7)[[8]](#ref-8). Prydwen names Lighter's extension [[1]](#ref-1). These extensions do not stack with similar effects |
 | A Wind teammate | Wind puts the enemy in Windswept. Her next Ice hit then triggers Ice Contamination, and her Additional Ability adds 15% DMG [[1]](#ref-1)[[5]](#ref-5) | Roxy, a Wind Stun Agent [[4]](#ref-4). Prydwen lists the lack of Wind as a con [[1]](#ref-1) |
-| Buffs that are not CRIT Rate or DMG% | She is already saturated in CRIT Rate and in common multipliers, so these buffs add less [[1]](#ref-1)[[12]](#ref-12) | Rina, for PEN Ratio [[1]](#ref-1) |
+| Buffs that are not CRIT Rate or DMG% | She is already saturated in CRIT Rate and in common multipliers, so these buffs add less [[1]](#ref-1)[[13]](#ref-13) | Rina, for PEN Ratio [[1]](#ref-1) |
 
 ### Hard synergy: Norma
 
@@ -242,7 +260,7 @@ hard synergies below are extras for a player who owns that Agent.
   A player rotation with Norma: Support buff → EBA3 →
   `Swap` Norma mid-animation → Norma Special → Sigrid `Chain` → EBA1-2-3 →
   Norma EX → Sigrid `Chain` → EBA1 → `EX` → EBA2 → `Ult` → EBA3 → Norma Hat
-  Trick → Sigrid `Chain` → EBA1 [[13]](#ref-13).
+  Trick → Sigrid `Chain` → EBA1 [[14]](#ref-14).
 - **Evidence:** Norma is in 6 of Sigrid's 20 ranked teams on Prydwen on
   2026-12-16, including her most-used team in both modes [[1]](#ref-1). In
   canna's tests, Sigrid, Norma and Sunna scored 41.8k in Shiyu Defense, the
@@ -272,7 +290,7 @@ hard synergies below are extras for a player who owns that Agent.
   [[1]](#ref-1). In one thread, 6 replies call Roxy her best Stun Agent, two
   of them only if the team still reaches the same number of Stuns. 2 replies
   prefer Norma for her Chain Attacks, and 2 put the difference at about 2%
-  [[15]](#ref-15). Prydwen's synergy notes predate Roxy [[1]](#ref-1).
+  [[16]](#ref-16). Prydwen's synergy notes predate Roxy [[1]](#ref-1).
 - **Without Roxy:** Norma. Other Wind Agents also apply Windswept
   [[5]](#ref-5), but only Roxy fills the Stun slot in Sigrid's ranked teams
   [[1]](#ref-1).
@@ -293,11 +311,11 @@ hard synergies below are extras for a player who owns that Agent.
 - **How play changes:**
   - Build Sigrid with 4-piece Puffer Electro (+20% Ultimate DMG, and +15% ATK
     for 12 seconds after an Ultimate). Prydwen, canna and players all limit
-    this set to Dialyn teams [[1]](#ref-1)[[3]](#ref-3)[[11]](#ref-11)[[12]](#ref-12).
+    this set to Dialyn teams [[1]](#ref-1)[[3]](#ref-3)[[11]](#ref-11)[[13]](#ref-13).
   - A player rotation: Support buff near the full Stun gauge → EBA (ideally
     EBA3) → `Swap` Dialyn mid-animation → Dialyn enhanced Basic triggers the
     Stun → Sigrid `Chain`, upgraded to `Ult` → EBA → Dialyn EX → Sigrid
-    `Chain` → EBA1-2-3 → `Ult` → EBA1 → `EX` → EBA2 [[13]](#ref-13). The
+    `Chain` → EBA1-2-3 → `Ult` → EBA1 → `EX` → EBA2 [[14]](#ref-14). The
     first Sigrid entry is an Ultimate, not a Chain Attack, so Formation Breaker
     comes with the second [[1]](#ref-1).
   - Two Ultimates leave little room for anything else in the Stun
@@ -307,6 +325,9 @@ hard synergies below are extras for a player who owns that Agent.
   [[1]](#ref-1). In canna's tests, Sigrid, Dialyn and Sunna scored 57.2k in
   Deadly Assault, the highest Deadly Assault score in the video
   [[10]](#ref-10).
+- **Manual Chain Attacks:** Dialyn's free Ultimate from her held Basic costs
+  more if the button stays held. See the
+  [Dialyn guide](dialyn.md#manual-chain-attacks).
 - **Without Dialyn:** use Hormone Punk or Dawn's Bloom, not Puffer Electro.
 
 ### Poor fits
@@ -318,7 +339,7 @@ hard synergies below are extras for a player who owns that Agent.
   saturated in certain multipliers, which lessen some teammates' value"
   [[1]](#ref-1).
 - **M1 Sunna with a PEN Ratio build.** M1 Sunna's DEF reduction lowers the
-  value of PEN Ratio. Use a DMG% Disc 5 in that team [[12]](#ref-12).
+  value of PEN Ratio. Use a DMG% Disc 5 in that team [[13]](#ref-13).
 
 ## Common mistakes
 
@@ -334,8 +355,8 @@ hard synergies below are extras for a player who owns that Agent.
   Stun with a teammate, so that Sigrid can take the first Chain Attack and
   start Formation Breaker [[10]](#ref-10).
 - **Do not overcap CRIT Rate.** Every CRIT Rate substat after the 6th is
-  wasted. See [Stat targets](#stat-targets) [[12]](#ref-12).
-- **Do not keep the Stun Agent on the field for long** [[14]](#ref-14).
+  wasted. See [Stat targets](#stat-targets) [[13]](#ref-13).
+- **Do not keep the Stun Agent on the field for long** [[15]](#ref-15).
 
 ## Teams
 
@@ -373,7 +394,7 @@ canna's tests on the creator beta server in August 2026 [[10]](#ref-10):
 Supports: Prydwen rates Sunna as the best for most players. Rina can match or
 beat her at equal Stun counts ("especially at M2+"), because PEN Ratio is
 unsaturated on Sigrid [[1]](#ref-1). One player rates M1 Rina equal to M0
-Sunna, and better with M2 Sigrid [[12]](#ref-12). Astra Yao is strong for her
+Sunna, and better with M2 Sigrid [[13]](#ref-13). Astra Yao is strong for her
 Chain Attack conversions [[1]](#ref-1).
 
 Budget: Lycaon, a standard Agent, gives good buffs and Daze, and matches Ice
@@ -388,46 +409,46 @@ four example teams [[1]](#ref-1).
 | --- | --- |
 | Hormone Punk | Any team. +25% ATK for 10 seconds on entering combat or switching in, once every 20 seconds [[3]](#ref-3) |
 | Dawn's Bloom | Any team. +20% Basic Attack DMG, and +20% more for 25 seconds after an EX or Ultimate [[3]](#ref-3). Use `EX` just before or at the start of a combo [[1]](#ref-1) |
-| Puffer Electro | Only with Dialyn [[1]](#ref-1)[[11]](#ref-11)[[12]](#ref-12) |
-| Astral Voice | Only with Astra Yao, who then wears Moonlight Lullaby, so the team gets both buffs [[12]](#ref-12) |
+| Puffer Electro | Only with Dialyn [[1]](#ref-1)[[11]](#ref-11)[[13]](#ref-13) |
+| Astral Voice | Only with Astra Yao, who then wears Moonlight Lullaby, so the team gets both buffs [[13]](#ref-13) |
 
 Hormone Punk and Dawn's Bloom are close, and the sources rank them
 differently (see [Source conflicts](#source-conflicts)). Hormone Punk's buff
 lasts 10 seconds of every 20 [[3]](#ref-3), and it is best when it is up in
-the Stun [[12]](#ref-12). Sigrid swaps in often during a Stun, so it often triggers
-there anyway [[12]](#ref-12). Dawn's Bloom is easier: its condition is an EX
+the Stun [[13]](#ref-13). Sigrid swaps in often during a Stun, so it often triggers
+there anyway [[13]](#ref-13). Dawn's Bloom is easier: its condition is an EX
 or an Ultimate [[3]](#ref-3). Choose the set with the better substats
-[[12]](#ref-12).
+[[13]](#ref-13).
 
 | 2-piece | Effect | Notes |
 | --- | --- | --- |
-| Puffer Electro | PEN Ratio +8% | Recommended, but less useful with M1 Sunna [[1]](#ref-1)[[12]](#ref-12) |
-| Branch & Blade Song | CRIT DMG +16% | [[1]](#ref-1)[[11]](#ref-11)[[12]](#ref-12) |
-| Hormone Punk, Astral Voice | ATK +10% | [[1]](#ref-1)[[12]](#ref-12) |
-| Polar Metal, Notes From the Chained | Ice DMG +10% | Can fall behind, because DMG% is a common team buff [[10]](#ref-10)[[11]](#ref-11)[[12]](#ref-12) |
+| Puffer Electro | PEN Ratio +8% | Recommended, but less useful with M1 Sunna [[1]](#ref-1)[[13]](#ref-13) |
+| Branch & Blade Song | CRIT DMG +16% | [[1]](#ref-1)[[11]](#ref-11)[[13]](#ref-13) |
+| Hormone Punk, Astral Voice | ATK +10% | [[1]](#ref-1)[[13]](#ref-13) |
+| Polar Metal, Notes From the Chained | Ice DMG +10% | Can fall behind, because DMG% is a common team buff [[10]](#ref-10)[[11]](#ref-11)[[13]](#ref-13) |
 
 > [!WARNING]
 > **Do not use Woodpecker Electro**, as a 2-piece or a 4-piece. Its CRIT Rate
 > overcaps her [[10]](#ref-10)[[11]](#ref-11). **Do not use 4-piece Branch &
 > Blade Song.** Its CRIT DMG needs 115 Anomaly Mastery [[3]](#ref-3), and
-> Sigrid has 92 [[12]](#ref-12).
+> Sigrid has 92 [[13]](#ref-13).
 
 ### Main stats
 
 | Disc | Main stat | Notes |
 | --- | --- | --- |
-| 4 | CRIT DMG or ATK% | Prydwen puts CRIT DMG first. Players find them about equal. Use the one with better substats [[1]](#ref-1)[[12]](#ref-12) |
-| 5 | PEN Ratio | Her other damage stats are saturated, so PEN Ratio is worth more [[1]](#ref-1)[[12]](#ref-12). Ice DMG is one to two substats behind. Use it instead with M1 Sunna or with Lycaon, who gives no DMG% [[12]](#ref-12). Against a boss with low DEF, PEN Ratio also loses value [[14]](#ref-14) |
-| 6 | ATK% | [[1]](#ref-1)[[10]](#ref-10)[[12]](#ref-12) |
+| 4 | CRIT DMG or ATK% | Prydwen puts CRIT DMG first. Players find them about equal. Use the one with better substats [[1]](#ref-1)[[13]](#ref-13) |
+| 5 | PEN Ratio | Her other damage stats are saturated, so PEN Ratio is worth more [[1]](#ref-1)[[13]](#ref-13). Ice DMG is one to two substats behind. Use it instead with M1 Sunna or with Lycaon, who gives no DMG% [[13]](#ref-13). Against a boss with low DEF, PEN Ratio also loses value [[15]](#ref-15) |
+| 6 | ATK% | [[1]](#ref-1)[[10]](#ref-10)[[13]](#ref-13) |
 
 ### Stat targets
 
 | Stat | Target | Why | What players report |
 | --- | --- | --- | --- |
-| CRIT Rate | 33.8% on the stat screen, which is 99.8% in combat | 5% base + 14.4% from Core Skill enhancements = 19.4% on the stat screen. +66% from the stance makes 85.4% in combat. 6 CRIT Rate substats add the missing 14.4% [[1]](#ref-1)[[2]](#ref-2)[[12]](#ref-12) | Two comments give the same math. A 7th roll gives 36.2%, which is wasted [[12]](#ref-12) |
-| ATK | 3,000 to 3,400 or more | Prydwen's endgame range [[1]](#ref-1). canna aims for 3,000 [[10]](#ref-10) | One player reports 3,500 ATK and 186% CRIT DMG [[14]](#ref-14) |
+| CRIT Rate | 33.8% on the stat screen, which is 99.8% in combat | 5% base + 14.4% from Core Skill enhancements = 19.4% on the stat screen. +66% from the stance makes 85.4% in combat. 6 CRIT Rate substats add the missing 14.4% [[1]](#ref-1)[[2]](#ref-2)[[13]](#ref-13) | Two comments give the same math. A 7th roll gives 36.2%, which is wasted [[13]](#ref-13) |
+| ATK | 3,000 to 3,400 or more | Prydwen's endgame range [[1]](#ref-1). canna aims for 3,000 [[10]](#ref-10) | One player reports 3,500 ATK and 186% CRIT DMG [[15]](#ref-15) |
 | CRIT DMG | 150% to 210% or more | Prydwen's range. The W-Engine and Disc 4 make it wide [[1]](#ref-1). canna aims for 230% [[10]](#ref-10) | |
-| Substat count | 30 or more, aim for 40 | | The build guide's author [[12]](#ref-12) |
+| Substat count | 30 or more, aim for 40 | | The build guide's author [[13]](#ref-13) |
 
 A first goal from canna: 2,500 ATK, 85% CRIT Rate in combat (no CRIT Rate
 substats) and 140% to 170% CRIT DMG [[10]](#ref-10)[[11]](#ref-11).
@@ -441,7 +462,7 @@ substats) and 140% to 170% CRIT DMG [[10]](#ref-10)[[11]](#ref-11).
 
 CRIT Rate until 6 rolls (33.8% on the stat screen) > CRIT DMG = ATK% > PEN >
 flat ATK [[1]](#ref-1). Flat PEN is almost as good as CRIT DMG with her
-signature W-Engine, a PEN Ratio Disc 5 and Puffer Electro [[12]](#ref-12).
+signature W-Engine, a PEN Ratio Disc 5 and Puffer Electro [[13]](#ref-13).
 
 ### W-Engines
 
@@ -449,8 +470,8 @@ signature W-Engine, a PEN Ratio Disc 5 and Puffer Electro [[12]](#ref-12).
 | --- | --- | --- |
 | Knight's Extolment (signature) | 100%, 116.85% at max copies | 48% CRIT DMG main stat. Basic and EX hits give up to 2 stacks of +32% CRIT DMG, and 2 stacks ignore 20% Ice RES [[10]](#ref-10). Use an EX early for the 2nd stack [[1]](#ref-1). 79% usage [[1]](#ref-1) |
 | The Brimstone | 80.03%, 89.96% at max copies | Best non-limited choice. Her frequent Basics keep its stacks up [[1]](#ref-1). 15.8% usage [[1]](#ref-1) |
-| Severed Innocence | 82.87% | Soldier 0 - Anby's signature [[1]](#ref-1). Sigrid cannot trigger Aftershocks, so it loses its last stack [[10]](#ref-10)[[11]](#ref-11). One player says max-copy Brimstone beats it by 5% to 8% [[12]](#ref-12) |
-| Starlight Engine | 73.69% | Craftable. Gilded Blossom performs about the same [[1]](#ref-1)[[12]](#ref-12) |
+| Severed Innocence | 82.87% | Soldier 0 - Anby's signature [[1]](#ref-1). Sigrid cannot trigger Aftershocks, so it loses its last stack [[10]](#ref-10)[[11]](#ref-11). One player says max-copy Brimstone beats it by 5% to 8% [[13]](#ref-13) |
+| Starlight Engine | 73.69% | Craftable. Gilded Blossom performs about the same [[1]](#ref-1)[[13]](#ref-13) |
 
 ### Skill priority
 
@@ -463,13 +484,13 @@ Attack > Chain Attack > Special > Assist > Dodge [[1]](#ref-1).
 | Mindscape | Effect | Value |
 | --- | --- | --- |
 | M1 | +25% ATK. After EBA3, re-enters the stance with an extra EBA use, and an overflow adds 100% ATK as Ice DMG [[1]](#ref-1) | About +17% damage [[10]](#ref-10) |
-| M2 | +24% PEN Ratio for Unbridled Spear attacks and EBAs, +2 seconds of stance, +10% Decibel generation [[1]](#ref-1) | About +13% damage [[10]](#ref-10). PEN Ratio gains more value at M2 [[12]](#ref-12) |
+| M2 | +24% PEN Ratio for Unbridled Spear attacks and EBAs, +2 seconds of stance, +10% Decibel generation [[1]](#ref-1) | About +13% damage [[10]](#ref-10). PEN Ratio gains more value at M2 [[13]](#ref-13) |
 | M4 | +18% DMG for 8 seconds on each stance gain, up to 40 seconds [[1]](#ref-1) | |
 | M6 | Extra Ice DMG on each EBA, and no limit on Formation Breaker per Stun [[1]](#ref-1) | canna calls it a large increase [[10]](#ref-10) |
 
 canna rates the signature W-Engine above M1 [[10]](#ref-10). One player says an
 owner of a max-copy Brimstone may prefer M1 to the signature
-[[12]](#ref-12).
+[[13]](#ref-13).
 
 ## Source conflicts
 
@@ -477,29 +498,29 @@ owner of a max-copy Brimstone may prefer M1 to the signature
   close behind [[1]](#ref-1). canna's first video put Dawn's Bloom first
   [[10]](#ref-10), and the newer team video puts Hormone Punk first when its
   uptime is kept [[11]](#ref-11). The r/Sigrid_Mains build guide calls them
-  about equal [[12]](#ref-12). This guide treats them as equal.
+  about equal [[13]](#ref-13). This guide treats them as equal.
 - **Disc 4.** Prydwen puts CRIT DMG above ATK% [[1]](#ref-1). Players find
-  them about equal [[12]](#ref-12). This guide lists both.
+  them about equal [[13]](#ref-13). This guide lists both.
 - **Disc 5.** Prydwen gives only PEN Ratio [[1]](#ref-1). canna lists Ice DMG,
   PEN Ratio or ATK% [[10]](#ref-10). This guide follows Prydwen and the player
   build guide, with the exceptions that the build guide names
-  [[12]](#ref-12).
+  [[13]](#ref-13).
 - **Substat order.** Prydwen: CRIT DMG = ATK%, then PEN [[1]](#ref-1). The
-  build guide: ATK%, then CRIT DMG, then flat PEN [[12]](#ref-12). canna: CRIT
+  build guide: ATK%, then CRIT DMG, then flat PEN [[13]](#ref-13). canna: CRIT
   DMG, then ATK% [[10]](#ref-10). This guide follows Prydwen.
 - **The Brimstone at max copies.** One player calls it "a couple percent"
-  from the signature [[12]](#ref-12). Prydwen's numbers put it about 10% below
+  from the signature [[13]](#ref-13). Prydwen's numbers put it about 10% below
   [[1]](#ref-1). This guide follows Prydwen.
 - **Budget CRIT DMG.** canna gives 140% in the guide and 170% in the team
   video [[10]](#ref-10)[[11]](#ref-11). This guide gives the range.
 - **The stance CRIT Rate.** Prydwen's kit view shows +33%, at Core Skill level
-  1. Its review, canna and players use +66% [[1]](#ref-1)[[10]](#ref-10)[[12]](#ref-12).
+  1. Its review, canna and players use +66% [[1]](#ref-1)[[10]](#ref-10)[[13]](#ref-13).
   This guide uses +66% for a maxed Core Skill.
 - **Faction.** Prydwen lists "Unknown Faction" [[1]](#ref-1). The wiki lists
   the Airspace Patrol Department [[2]](#ref-2). This guide follows the wiki.
 - **Roxy or Norma.** Prydwen's 3.1 notes rank Norma first, before Roxy's
   release [[1]](#ref-1). Players are split, with a gap of about 2% where they
-  measure it [[15]](#ref-15). This guide lists both as hard synergies.
+  measure it [[16]](#ref-16). This guide lists both as hard synergies.
 - **Stun opener.** Prydwen opens the Stun with EBA3 before her Chain Attack
   [[1]](#ref-1). canna starts with her Chain Attack [[10]](#ref-10). Both work:
   Formation Breaker stores the stage, so EBA3 is not lost [[1]](#ref-1).
@@ -566,20 +587,25 @@ owner of a max-copy Brimstone may prefer M1 to the signature
     [pros and cons](https://youtu.be/MX9tIHhYsek?t=778).
     Captions in `zenless-zone-zero/captions/sigrid/`
 
+12. <a id="ref-12"></a>[Game8: How to Do Chain Attacks](https://game8.co/games/Zenless-Zone-Zero/archives/435717)
+    — Chain Attack windows and manual Chain Attack mode
+
 </details>
 
 <details open>
 <summary>Reddit</summary>
 
-12. <a id="ref-12"></a>[r/Sigrid_Mains: Shorthand guide on building Sigrid](https://www.reddit.com/r/Sigrid_Mains/comments/1vob95i/shorthand_guide_on_building_sigrid/)
+13. <a id="ref-13"></a>[r/Sigrid_Mains: Shorthand guide on building Sigrid](https://www.reddit.com/r/Sigrid_Mains/comments/1vob95i/shorthand_guide_on_building_sigrid/)
     — 2026-08-14, 54 comments. Sets, main stats, the CRIT Rate math,
     substats, W-Engines, and the discussion of the sets and Supports
-13. <a id="ref-13"></a>[r/Sigrid_Mains: How would I do stun rotations on Sigrid?](https://www.reddit.com/r/Sigrid_Mains/comments/1w92t6m/how_would_i_do_stun_rotations_on_sigrid/)
+14. <a id="ref-14"></a>[r/Sigrid_Mains: How would I do stun rotations on Sigrid?](https://www.reddit.com/r/Sigrid_Mains/comments/1w92t6m/how_would_i_do_stun_rotations_on_sigrid/)
     — 2026-09-06, 11 comments. Player Stun rotations with Dialyn and Norma
-14. <a id="ref-14"></a>[r/Sigrid_Mains: How can I improve? 17k Sanguine Seeker](https://www.reddit.com/r/Sigrid_Mains/comments/1w2uhp3/how_can_i_improve_17k_sanguine_seeker/)
+15. <a id="ref-15"></a>[r/Sigrid_Mains: How can I improve? 17k Sanguine Seeker](https://www.reddit.com/r/Sigrid_Mains/comments/1w2uhp3/how_can_i_improve_17k_sanguine_seeker/)
     — 2026-08-30, 12 comments. PEN Ratio against a low-DEF boss, Stun Agent
     field time
-15. <a id="ref-15"></a>[r/Sigrid_Mains: Roxy good for sigrid?](https://www.reddit.com/r/Sigrid_Mains/comments/1wsqayu/roxy_good_for_sigrid/)
+16. <a id="ref-16"></a>[r/Sigrid_Mains: Roxy good for sigrid?](https://www.reddit.com/r/Sigrid_Mains/comments/1wsqayu/roxy_good_for_sigrid/)
     — 2026-09-28, 27 comments. Roxy against Norma
+17. <a id="ref-17"></a>[r/DialynMainsZZZ: How do you do stun rotations with Dialyn?](https://www.reddit.com/r/DialynMainsZZZ/comments/1wj4yzg/how_do_you_do_stun_rotations_with_dialyn/)
+    — 2026-09-17, 11 comments. Manual mode with Sigrid's held Basic
 
 </details>

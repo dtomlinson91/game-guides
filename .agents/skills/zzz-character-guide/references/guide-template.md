@@ -75,6 +75,13 @@ term that the loop uses.>
 
 **Ultimate:** `...`
 
+### Manual Chain Attacks
+
+<Only where manual mode changes what the player does. Which held skills stop
+a Chain Attack, what holding and releasing each one does, and where each
+Stun combo stops, delays or cancels a chain. Use a table when the result or
+the cost changes.>
+
 ### Advanced tips
 
 - <Swap timing, cancels, Stun alignment, Energy and Decibels. Each one

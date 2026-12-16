@@ -106,6 +106,8 @@ Remielle. Do not invent variants.
 | `Hold Special`, `Hold EX` | Hold the Special button |
 | `Ult` | Ultimate, at maximum Decibels |
 | `Chain` | Choose this Agent at a Chain Attack prompt |
+| `Cancel` | Cancel the next Chain Attack prompt, and stay on the current Agent |
+| `(hold)`, `(release)` | Keep holding the button through the hit, or release it at once. Use these where manual mode changes the result |
 | `Swap` | Switch to another Agent. `Swap → <name>` names the Agent |
 | `Dodge`, `Perfect Dodge`, `Dodge Counter` | The dodge actions |
 | `Defensive Assist`, `Quick Assist` | The assist actions |
@@ -113,7 +115,22 @@ Remielle. Do not invent variants.
 Give the game's name for a skill once, in brackets, after its first use:
 `Hold Basic (Rainbow's End)`.
 
-### 6. Add the details
+### 6. Write for manual Chain Attack mode
+
+Assume that the reader plays with manual Chain Attack mode on. In manual mode,
+a held button stops the Chain Attack of the attack it holds.
+`zenless-zone-zero/AGENTS.md` explains the mode and its traps.
+
+- List the Agent's held skills. For each one, say what happens to the Chain
+  Attack window when the player keeps holding, and when the player releases.
+- For each Stun combo, mark where to stop, delay or cancel a Chain Attack.
+- If manual mode changes a cost or a result, put it in a "Manual Chain
+  Attacks" subsection with a table. Dialyn is the example: her "Get Lost!" is
+  a held Basic. Held through the hit, it forces a window for 90 Positive
+  Reviews. Released at once, it uses the Stun's own window for 60.
+- If manual mode changes nothing for the Agent, leave the subsection out.
+
+### 7. Add the details
 
 These details separate correct play from good play. Look for each one in the
 sources, and give it only when a source states it:
@@ -130,20 +147,20 @@ says Remielle's enhanced Basic "isn't always worth using in stun" in Abloom or
 Vortex teams. canna says to put her whole burst in the Stun window. That is a
 conflict: name both sides in the guide, and say which one it follows.
 
-### 7. Keep the loop generic
+### 8. Keep the loop generic
 
 Write the loop for any team that meets the Agent's generic needs. If one
 named partner changes the loop, write that change in the partner's hard
 synergy block, as [synergies.md](synergies.md) describes. Do not put it in the
 loop, and do not repeat the whole loop in the block.
 
-### 8. List the common mistakes
+### 9. List the common mistakes
 
 Write the mistakes as "do not" lines with the cost of each one. Take them from
 the sources: Prydwen's cons and notes, the video's tips, and Reddit help
 threads, where players describe what went wrong.
 
-### 9. Check each step against the kit text
+### 10. Check each step against the kit text
 
 For each step and combo, check the numbers and the conditions against the
 current kit text: resource counts, thresholds, cooldowns, durations. A step

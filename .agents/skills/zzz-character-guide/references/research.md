@@ -41,6 +41,14 @@ or say that no source answered it.
 - What values do players reach with normal luck, with and without the
   signature W-Engine?
 
+**How to play and manual Chain Attacks**
+
+- Which of the Agent's skills are held? What does each one do to the Chain
+  Attack window in manual mode, held and released?
+- Does the Stun combo stop, delay or cancel a Chain Attack?
+- Search the Agent's subreddit for `manual chain`. Players report traps
+  there that no guide site mentions.
+
 **Teams**
 
 - What are the best teams in Shiyu Defense and in Deadly Assault, with usage
@@ -96,7 +104,7 @@ Search each subreddit with `sort=top` and `t=all`. Use one or two words:
 | Drive Discs | `build`, `discs`, the set name |
 | Stat targets | the stat name, for example `AP`, `crit`, `impact`, `energy` |
 | Teams | `team`, a teammate's name |
-| How to play | `rotation`, `combo`, `how to play`, `tips` |
+| How to play | `rotation`, `combo`, `how to play`, `tips`, `manual chain` |
 
 ### How to read the threads
 
@@ -150,7 +158,7 @@ None of this is on Prydwen. It is the kind of detail a guide needs.
 ## Videos
 
 - Use the newest canna guide and the newest team test video for the Agent.
-  See step 3 of `SKILL.md`.
+  See step 4 of `SKILL.md`.
 - If canna has no guide, run `scripts/search-videos.sh "<name> guide zenless
   zone zero"`. Choose by view count and by how recent the video is. Skip a
   result whose title does not name the Agent: search results include other

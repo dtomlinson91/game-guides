@@ -64,3 +64,67 @@ Sources that failed or were not used:
   in 3.2. Roxy was researched through her kit and Reddit instead.
 - Sigrid's ranked teams on Prydwen had appearance rates of 0.17% or less on
   2026-12-16, so the guide treats them as small samples.
+
+**Updated 2026-12-16** with a "Manual Chain Attacks" subsection: her enhanced
+Basic is a held Basic. Added sources:
+
+- <https://game8.co/games/Zenless-Zone-Zero/archives/435717> — Chain Attack
+  rules and manual mode. Use the `css_extractor`
+  `{"t":"div.archive-style-wrapper h2, div.archive-style-wrapper h3, div.archive-style-wrapper p, div.archive-style-wrapper li, div.archive-style-wrapper td"}`
+  to skip the navigation
+- <https://www.reddit.com/r/DialynMainsZZZ/comments/1wj4yzg/how_do_you_do_stun_rotations_with_dialyn/>
+  — a reply about manual mode on Sigrid
+
+## Dialyn
+
+[`zenless-zone-zero/agents/dialyn.md`](agents/dialyn.md) — how her Positive
+Reviews and Customer Complaint work, a table of what her held Basic ("Get
+Lost!") does at each Positive Review level, a Manual Chain Attacks section
+(release Basic at once for the 60-point window, or hold for the 90-point
+forced window), the loop, a skill table, four Stun routes, generic synergies,
+a hard synergy block for Ye Shunguang, ranked teams, the build, W-Engines and
+Mindscapes. **Written 2026-12-16 for version 3.4.** The same day, the Chain
+Attack and manual mode background went into [`AGENTS.md`](AGENTS.md), and the
+`zzz-character-guide` skill now asks every guide to cover manual mode.
+
+Kit, review, build and ranked teams:
+
+- <https://www.prydwen.gg/zenless/characters/dialyn> — review and build from
+  Patch 2.4, teams from 2.5. Its "How to play" gives the 60-point and the
+  90-point routes. Team and W-Engine names through the `css_extractor`
+- <https://www.prydwen.gg/zenless/disk-drives>
+- <https://www.icy-veins.com/zenless-zone-zero/dialyn-profile-skills-mindscapes>
+  — kit values at the maximum Core Skill level
+- <https://www.icy-veins.com/zenless-zone-zero/ye-shunguang-profile-skills-mindscapes>
+- <https://game8.co/games/Zenless-Zone-Zero/archives/435717> — Chain Attacks
+  and manual mode
+
+Videos, with captions in `zenless-zone-zero/captions/dialyn/`. Both have only
+auto-captions, which write Dialyn as "Dylane", "Dilyan" and "Dailin", Ye
+Shunguang as "Ye Xuan Guang", Yixuan as "Ishuwen" and Sunna as "Suna":
+
+- <https://www.youtube.com/watch?v=IDy2O4RdZnc> — canna, "The BEST UPDATED
+  Guide to Dialyn", 2026-08-15
+- <https://www.youtube.com/watch?v=2anYGb75Hdk> — canna, "I Tested EVERY
+  Dialyn Team", 2025-11-21. Used only for one build point
+- <https://www.youtube.com/watch?v=wPCgYJsH3Zs> — the release guide. Not
+  downloaded: the updated guide replaces it
+
+Reddit, all from `r/DialynMainsZZZ` (16k members). Search it for
+`manual chain`:
+
+- <https://www.reddit.com/r/DialynMainsZZZ/comments/1p723fa/kit_not_working_as_described_consuming_excess/>
+  — the manual mode trap, first reported
+- <https://www.reddit.com/r/DialynMainsZZZ/comments/1wj4yzg/how_do_you_do_stun_rotations_with_dialyn/>
+  — the forced window, 4 activations in a Stun, and a two-Ultimate rotation
+- <https://www.reddit.com/r/DialynMainsZZZ/comments/1pi7pxn/tips_for_m0w0_dialyn_players/>
+  — CRIT Rate against Energy Regen, and Stun routes
+
+Sources that failed or were not used:
+
+- <https://www.reddit.com/r/DialynMainsZZZ/comments/1ow55i8/does_the_forced_chain_window_from_her_martial/>
+  — written before her release. Its replies are speculation.
+- The wiki's `Chain_Attack` page does not describe manual mode.
+- canna's updated guide pairs Dialyn with "the ancient one" and "the Asian
+  Gong". These look like auto-caption errors for a partner name. The guide
+  does not use them.

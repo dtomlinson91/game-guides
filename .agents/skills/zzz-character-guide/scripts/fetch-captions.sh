@@ -22,6 +22,8 @@ fi
 # Downloads the captions of one kind and one language list. The metadata goes
 # to <date>-<id>.meta.json, and the captions to <date>-<id>.<lang>.vtt.
 fetch() {
+  # --print-to-file adds to a file, so remove the metadata of an earlier pass.
+  rm -f "$out_dir"/*-"$id".meta.json
   "$scripts/yt-dlp.sh" "$out_dir" \
     --skip-download --no-progress \
     "$1" --sub-langs "$2" --sub-format vtt \

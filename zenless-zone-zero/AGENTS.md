@@ -25,7 +25,7 @@ were checked on 2026-12-15.
 | Source | Good for |
 | --- | --- |
 | `prydwen.gg/zenless/` | Full kit text, Mindscape values, written reviews, W-Engine and Drive Disc rankings with calculated percentages, usage rates, and ranked teams with average scores in Shiyu Defense and Deadly Assault. Agent pages are at `/zenless/characters/<name>` |
-| `icy-veins.com/zenless-zone-zero/` | An independent cross-check for builds and teams. The agent database was current to 3.4 |
+| `icy-veins.com/zenless-zone-zero/` | An independent cross-check for builds and teams. The agent database was current to 3.4. Each Agent's `/<name>-profile-skills-mindscapes` page gives the full kit text through the ZenRows `css_extractor` `{"text":"div.page_content p, div.page_content li"}`: a cheap way to read a partner's kit |
 | `game8.co/games/Zenless-Zone-Zero` | Quick build summaries, mode guides, reset schedules and version dates. Useful as a cross-check, thinner on mechanics. Returned a full page through ZenRows. The Star Rail pages returned an empty body through Bright Data |
 | `mobalytics.gg/zzz` | Build guides by one author, updated each release. Its community team pages are often a year old |
 | `zenless-zone-zero.fandom.com` | Exact game text: Mindscape effects, and system pages such as `W-Engine` and `Specialty`. Read it as `/wiki/<Page>?action=raw` |
@@ -142,6 +142,9 @@ Terms that appear across every guide and are worth using consistently.
 - **Drive Disc**: the gear. Six slots, with 2-piece and 4-piece set bonuses.
   Slots 4, 5 and 6 have a choice of main stat.
 - **Bangboo**: a companion unit in the squad, with its own rank and level.
+- **Windswept and Contamination**: Wind Anomaly buildup puts an enemy in
+  Windswept. The first hit of another Attribute on a Windswept enemy triggers
+  that Attribute's Contamination, which some kits buff.
 - **Daze and Stun**: Daze fills an enemy's Stun gauge. A full gauge Stuns the
   enemy and opens a window of extra damage.
 - **Attribute Anomaly and Disorder**: hits build up an Anomaly per Attribute.

@@ -10,9 +10,9 @@ and errors go to stderr.
 
 ## Requirements
 
-- Docker must run. The first run builds the image
-  `llm-skills/yt-dlp:<version>-<hash>` from `docker/Dockerfile`. This takes
-  about one minute.
+- Docker must run, with Buildx. The first run builds the image
+  `llm-skills/yt-dlp:<version>-<hash>` with Docker Buildx Bake, from
+  `docker/docker-bake.hcl`. This takes about one minute.
 - `python3` must be on the host.
 - `scripts/` below is the `scripts` folder of this skill, for example
   `.agents/skills/youtube/scripts/` in a project or
@@ -153,14 +153,18 @@ often correct or qualify the early ones.
 
 1. Find the newest version:
    `docker run --rm --entrypoint pip python:3.13-slim index versions yt-dlp`.
-2. Change `ARG YTDLP_VERSION` in `docker/Dockerfile` in the llm-skills repo,
-   not in an installed copy.
+2. Change the `default` of the variable `YTDLP_VERSION` in
+   `docker/docker-bake.hcl` in the llm-skills repo, not in an installed copy.
 3. Install the skill again and run any script. The image tag holds the version
-   and a hash of the Dockerfile, so the script builds the new image.
+   and a hash of the Dockerfile and the Bake file, so the script builds the new
+   image.
 4. Remove the old image. `docker images llm-skills/yt-dlp` lists the tags.
 
-Deno is pinned in the same way, with `ARG DENO_VERSION`. yt-dlp needs Deno 2.3
-or later to solve the YouTube JavaScript challenges.
+Deno is pinned in the same way, with the variable `DENO_VERSION`. yt-dlp needs
+Deno 2.3 or later to solve the YouTube JavaScript challenges.
+
+To build the image by hand, run `docker buildx bake` in `docker/`. It tags the
+image `llm-skills/yt-dlp:dev`, which the scripts do not use.
 
 ## Scripts
 

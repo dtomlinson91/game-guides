@@ -1,8 +1,8 @@
 {
   "skills": {
     "youtube": {
-      "commit": "2a375f5fb059941ebd7dbf51ba605703df8982ab",
-      "computedHash": "1e846f2f0779b3acb070deaa6ff1f275386c7af0476a8689c1eb8d9d12a3c83b",
+      "commit": "81da07601646b3093f64199276542878adaaf723",
+      "computedHash": "a5504e2e482a668932c41fe3a9e98b7e3b57e782e42f8e3ca7382a4381ff7710",
       "skillPath": "skills/youtube/SKILL.md",
       "source": "ssh://git@plex-hetzner-1.tail9e2bf.ts.net:2222/dtomlinson/llm-skills.git",
       "sourceType": "git",

@@ -1,14 +1,12 @@
 # yt-dlp with Deno, built only from official images and PyPI.
 # YouTube needs a JavaScript runtime for full support since yt-dlp 2025.11.12.
-# To update, change a version below. The wrapper script tags the image with
-# the yt-dlp version and a hash of this file, so the next run builds the new
-# image.
-ARG DENO_VERSION=2.9.9
+# docker-bake.hcl sets the versions, so build with docker buildx bake
+ARG DENO_VERSION
 
 FROM denoland/deno:bin-${DENO_VERSION} AS deno
 
 FROM python:3.13-slim
-ARG YTDLP_VERSION=2026.12.12
+ARG YTDLP_VERSION
 
 COPY --from=deno /deno /usr/local/bin/deno
 # curl-cffi lets yt-dlp impersonate a browser when YouTube asks for it.

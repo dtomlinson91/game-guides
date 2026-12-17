@@ -1,6 +1,6 @@
 ---
 name: zzz-character-guide
-description: Research and write a Zenless Zone Zero (ZZZ) character guide for one Agent. The focus is a clear, accurate how-to-play section (loop, skills to use and skip, combos, advanced tips) distilled from a large kit. Also covers synergies with other Agents (generic needs, and each hard synergy in its own block), Drive Discs, stat targets and teams, from Reddit player feedback and Prydwen. Downloads the captions of the canna (@cannaaaa) YouTube guide, or another popular video, with yt-dlp in Docker into zenless-zone-zero/captions/<agent>/. Use whenever the user asks for a ZZZ or Zenless character or Agent guide, how to play or build an Agent, the rotation, combos, synergies, discs, stats or teams of an Agent, or the captions of a ZZZ YouTube guide.
+description: Research and write a Zenless Zone Zero (ZZZ) character guide for one Agent. The focus is a clear, accurate how-to-play section (loop, skills to use and skip, combos, advanced tips) distilled from a large kit. Also covers synergies with other Agents (generic needs, and each hard synergy in its own block), Drive Discs, stat targets and teams, from Reddit player feedback and Prydwen. Gets the captions of the canna (@cannaaaa) YouTube guide, or another popular video, with the youtube skill into zenless-zone-zero/captions/<agent>/. Use whenever the user asks for a ZZZ or Zenless character or Agent guide, how to play or build an Agent, the rotation, combos, synergies, discs, stats or teams of an Agent, or the captions of a ZZZ YouTube guide.
 ---
 
 # Zenless Zone Zero character guide
@@ -39,13 +39,20 @@ where they disagree.
    game.
 4. `zenless-zone-zero/SOURCES.md`: the guides that exist and their sources.
 5. The four files in `references/`.
+6. One recent guide in `zenless-zone-zero/agents/`, such as `dialyn.md` or
+   `ye-shunguang.md`, to see the depth, the table layout and the `## Sources`
+   blocks.
+7. Before step 4, the `youtube` skill: `.agents/skills/youtube/SKILL.md` and
+   its two files in `references/`.
+
+Read each file in full. Do not combine them into one shell command or cut
+lines from them: a truncated tool result drops the rules in the middle.
 
 ## Requirements
 
-- Docker must run. The scripts build the image
-  `game-guides/yt-dlp:<yt-dlp version>-<Dockerfile hash>` from
-  `docker/Dockerfile` on the first run, and after each change to the
-  Dockerfile.
+- The `youtube` skill, installed in this repo at `.agents/skills/youtube/`
+  (`skills-lock.json` records the version). Its scripts run yt-dlp in Docker,
+  so Docker must run.
 - Run every script from the repo root.
 
 ## The method
@@ -91,18 +98,24 @@ files for each video:
 
 If a newer video exists, get it too. Do not delete the old captions.
 
+The `youtube` skill does the search, the comparison and the download. Its
+scripts are in `.agents/skills/youtube/scripts/`. This step gives the ZZZ
+inputs and rules.
+
 **Find canna's videos:**
 
 ```bash
-.agents/skills/zzz-character-guide/scripts/list-videos.sh > <scratch>/canna.tsv
-grep -i "zenless" <scratch>/canna.tsv | grep -iE "guide to <name regex>|every <name regex> team"
+.agents/skills/youtube/scripts/channel-videos.sh @cannaaaa > <scratch>/canna.jsonl
+grep -i "zenless" <scratch>/canna.jsonl | grep -iE "guide to <name regex>|every <name regex> team"
 ```
 
 Write `<name regex>` loosely, because canna does not always spell a name the
 way Prydwen does. For Yixuan, canna writes "Yi Xuan", so use `yi ?xuan`.
 
-The script prints the ID and the title of each video, newest first. Put the
-list in your scratch folder, not in the repo.
+The script prints one JSON line for each video, newest first, with its ID and
+title. Put the list in your scratch folder, not in the repo. Then run
+`.agents/skills/youtube/scripts/video-info.sh` on the matches for their upload
+dates.
 
 - Only about a third of the channel is about Zenless Zone Zero. Keep only
   titles that contain "Zenless Zone Zero".
@@ -132,38 +145,43 @@ list in your scratch folder, not in the repo.
 - A pull guide, such as "Sunbringer vs Robin vs Kafka", compares Agents for
   the pull decision. Use it only for that question.
 
-**If canna has no guide** for the Agent, search YouTube:
+**If canna has no guide** for the Agent, search all of YouTube:
 
 ```bash
-.agents/skills/zzz-character-guide/scripts/search-videos.sh "<name> guide zenless zone zero"
+.agents/skills/youtube/scripts/search.sh "<name> guide zenless zone zero"
+.agents/skills/youtube/scripts/search.sh "<name> guide zenless zone zero" --since year
 ```
 
-Choose by view count and date, as [research.md](references/research.md#videos)
-describes. Tell the user which video you chose, and why.
+Choose with the rules of the `youtube` skill and
+[research.md](references/research.md#videos). Tell the user which video you
+chose, and why.
 
 **Download the captions:**
 
 ```bash
-.agents/skills/zzz-character-guide/scripts/fetch-captions.sh <slug> <video-id>
+.agents/skills/youtube/scripts/fetch-captions.sh zenless-zone-zero/captions/<slug> <video-id>
 ```
 
 The script saves the captions and the metadata in
 `zenless-zone-zero/captions/<slug>/`, writes the transcript, and prints its
-path.
+path as JSON.
 
-- It gets the creator captions first (`en.*`, for example `en-US`). Only if
-  the creator wrote none does it get the auto-captions, `en-orig` and then
+- It gets the creator captions first (`en`, `en-US` or another region). Only
+  if the creator wrote none does it get the auto-captions, `en-orig` and then
   `en`. The Miyabi guide had creator captions. The Remielle guide had only
   auto-captions.
-- yt-dlp prints a warning that ffmpeg is not found. Ignore it. It is about
-  video formats, and the script downloads no video.
-- If it prints "No English captions", check the ID. The script has no
-  speech-to-text fallback.
+- If it prints "has no captions in the language", check the ID. The script
+  has no speech-to-text fallback.
 - If YouTube refuses the download, update yt-dlp first. YouTube changes often,
-  and an old yt-dlp is the usual cause. See [Update yt-dlp](#update-yt-dlp).
+  and an old yt-dlp is the usual cause. The `youtube` skill gives the steps.
+  Make the change in `~/projects/llm-skills`, not in the installed copy in
+  this repo.
 
 **Read the transcript.** The header says if the captions are auto-generated.
 
+- **Read the whole `.md` transcript.** Each minute is one long line of 1,000
+  characters or more. Do not pipe the file through `cut`, and do not read only
+  a few timestamps: that drops the second half of every minute.
 - **Auto-captions get names wrong.** "Ramiel" is Remielle, "Verena" is
   Velina. Map each name with Prydwen's agent list. See the table in
   [research.md](references/research.md#auto-caption-names).
@@ -177,9 +195,12 @@ path.
 ### 5. Research Reddit
 
 Follow [research.md](references/research.md#reddit). Find the Agent's
-subreddit, search it for Drive Discs, stat targets, teams and how to play,
-and read the threads with the most comments. Write down the counts of what
-the replies agree on.
+subreddit, search it with `sort=top` or `sort=comments` and `t=all` for Drive
+Discs, stat targets, teams and how to play, and read the full text of the
+threads with the most comments. Do not filter a thread down to regex-matched
+lines or a short slice: that drops teammate Drive Discs, Bangboo notes and
+replies that use different words. Write down the counts of what the replies
+agree on.
 
 ### 6. Work out how to play
 
@@ -199,12 +220,17 @@ appears in Prydwen's ranked teams.
 
 Use [guide-template.md](references/guide-template.md) and `docs/WRITING.md`.
 
+- Keep the exact sections and headings of `guide-template.md`, including
+  `### Combos`, `### Manual Chain Attacks`, the `> [!NOTE]` block in each
+  `### Hard synergy: <Agent>`, and `<details open>` groups in `## Sources`.
 - Write for any reader, in the neutral guide voice.
-- Cite every claim with a numbered citation. For a video, the Sources entry
-  gives the timestamp link from the transcript, for example
-  `https://youtu.be/xt6GyGycaQ4?t=447`.
-- Keep the kind of evidence visible: "players report [12]", "Prydwen's
-  calculations [3]", "canna advises [7]".
+- Cite every claim with a numbered citation. For a video, use one `## Sources`
+  entry per video and list the timestamp links inside that entry, for example
+  `[combos](https://youtu.be/xt6GyGycaQ4?t=447)`. Do not make a separate
+  numbered source for each timestamp.
+- Keep the kind of evidence visible in the prose: "players report
+  `[[12]](#ref-12)`", "Prydwen's calculations `[[3]](#ref-3)`", "canna advises
+  `[[7]](#ref-7)`". Do not strip the source type down to a bare number.
 - Put every source conflict in the guide, with the side it follows.
 
 ### 9. Check the guide
@@ -226,25 +252,3 @@ Use [guide-template.md](references/guide-template.md) and `docs/WRITING.md`.
 Add the guide to `zenless-zone-zero/SOURCES.md`, with the URLs that produced
 it: the Prydwen page, each video with its title and captions folder, and each
 Reddit thread. Note each source that failed, and why.
-
-## Update yt-dlp
-
-1. Find the newest version: `docker run --rm --entrypoint pip
-   python:3.13-slim index versions yt-dlp`.
-2. Change `ARG YTDLP_VERSION` in `docker/Dockerfile`.
-3. Run any script. It builds the new image, because the image tag holds the
-   version and a hash of the Dockerfile.
-4. Remove the old image. `docker images game-guides/yt-dlp` lists the tags.
-
-Deno is pinned the same way, with `ARG DENO_VERSION`. yt-dlp needs Deno 2.3 or
-later.
-
-## Scripts
-
-| Script | Does |
-| --- | --- |
-| `scripts/yt-dlp.sh <out-dir> [args]` | Runs yt-dlp in Docker with `<out-dir>` at `/out`. Builds the image when needed |
-| `scripts/list-videos.sh [channel-url]` | Prints the ID and title of each video, newest first. The default is the canna channel |
-| `scripts/search-videos.sh <query> [count]` | Searches YouTube. Prints ID, channel, view count and title |
-| `scripts/fetch-captions.sh <slug> <video>` | Downloads the captions and metadata of one video, and writes the transcript |
-| `scripts/captions-to-text.py <vtt> <meta> <out>` | Writes the transcript from a caption file and its metadata |

@@ -1,11 +1,12 @@
 # Sunbringer guide
 
-Sunbringer is a Fire Armorer Agent and a Void Hunter: three women who fight
-as one Agent [[1]](#ref-1)[[5]](#ref-5). Eldreda and Lindverne attack,
-and Dracaene parries, so Sunbringer stays on the field almost all the time.
-Out of a Stun she only attacks with Basic and EX and parries. Her damage comes
-in the Stun, from two Ultimates in a row: the second one detonates the damage
-that her big hits recorded on the enemy [[1]](#ref-1)[[6]](#ref-6).
+Sunbringer is a Fire (Genesis Flare) Armorer Agent from Roscaelifer and a Void
+Hunter: three women who fight as one Agent [[1]](#ref-1)[[5]](#ref-5)[[18]](#ref-18).
+Eldreda and Lindverne attack, and Dracaene parries, so Sunbringer stays on the
+field almost all the time. Out of a Stun she only attacks with Basic and EX and
+parries. Her damage comes in the Stun, from two Ultimates in a row: the second
+one detonates the damage that her big hits recorded on the enemy
+[[1]](#ref-1)[[6]](#ref-6).
 
 Written for version 3.4, on 2026-12-16. Prydwen's review, build and teams are
 from Patch 3.4 [[1]](#ref-1). The two canna videos are from 2026-11-28 and
@@ -29,6 +30,8 @@ from Patch 3.4 [[1]](#ref-1). The two canna videos are from 2026-11-28 and
   - [What Sunbringer needs from the team](#what-sunbringer-needs-from-the-team)
   - [Hard synergy: Robin](#hard-synergy-robin)
   - [Hard synergy: Rina](#hard-synergy-rina)
+  - [Hard synergy: Roxy](#hard-synergy-roxy)
+  - [Hard synergy: Norma](#hard-synergy-norma)
   - [Hard synergy: Claret](#hard-synergy-claret)
   - [Poor fits](#poor-fits)
 - [Common mistakes](#common-mistakes)
@@ -52,13 +55,13 @@ from Patch 3.4 [[1]](#ref-1). The two canna videos are from 2026-11-28 and
 | Loop | `Basic ×4 → EX → repeat`, parry with Dracaene. Stun: `Hold Basic → Ult → Chain → EEX1 → Ult 2` |
 | Drive Discs | Monument of the Star 4-piece + Woodpecker Electro 2-piece. Thorned Rose 4-piece with Rina |
 | Main stats | Disc 4 CRIT Rate, Disc 5 Fire DMG, Disc 6 DEF% |
-| Stat targets | 200% CRIT Rate in combat: 128% on the stat screen with her signature, 148% without. DEF 2,500 or more |
+| Stat targets | 200% CRIT Rate in combat: 128% on the stat screen with her signature (124% on Thorned Rose), 148% without (144% on Thorned Rose). DEF 2,500 or more |
 | Substats | CRIT Rate > DEF% > CRIT DMG > PEN > DEF |
 | W-Engine | Dragonfire Mirage > Crimson Thirst > Bloodmarrow Coffer (R5) > Catty Luck |
 | Best team | Sunbringer, Roxy or Norma, Robin + Sleepwalkerboo |
 | Most-used team | Sunbringer, Trigger, Robin + Sleepwalkerboo |
-| Budget team | Sunbringer, Koleda, Robin. Robin is free |
-| Hard synergies | [Robin](#hard-synergy-robin), [Rina](#hard-synergy-rina), [Claret](#hard-synergy-claret) |
+| Budget team | Sunbringer, Koleda, Robin. Robin is free in the 3.4 login event |
+| Hard synergies | [Robin](#hard-synergy-robin), [Rina](#hard-synergy-rina), [Roxy](#hard-synergy-roxy), [Norma](#hard-synergy-norma), [Claret](#hard-synergy-claret) |
 
 ## How Sunbringer works
 
@@ -66,24 +69,27 @@ The kit text is long, but most of it runs by itself when the player does the
 combos. Prydwen and canna both say that her game plan is simple
 [[1]](#ref-1)[[5]](#ref-5). Prydwen's kit text shows the Core Skill at level
 1. The values below are at the maximum level, unless the text says otherwise
-[[1]](#ref-1).
+[[1]](#ref-1)[[19]](#ref-19).
 
 - **Three Sunbringers, one Agent.** Eldreda and Lindverne each have their own
   4-hit Basic Attack. A Special or an EX Special swaps between them.
   Dracaene parries: she does the Defensive Assist and the Counter Assist, and
   then the active Sunbringer continues. Hold Dodge to cycle Eldreda,
   Lindverne and Dracaene [[1]](#ref-1)[[5]](#ref-5).
-- **Armorer stats.** Her damage is Sharp DMG, which scales with DEF, not ATK.
-  CRIT DMG does nothing in combat: a CRIT adds Laceration DMG. Above 100%
-  CRIT Rate, a second Laceration check uses the excess, so 200% CRIT Rate is
-  the useful maximum. Each 1% of her initial CRIT DMG gives 0.35% CRIT Rate
-  [[1]](#ref-1).
-- **Sharpness** replaces Energy. She gains 60 when she enters the field. An EX
-  Special needs 30 [[1]](#ref-1).
+- **Armorer stats.** Her Genesis Flare Attribute counts as Fire for Fire DMG
+  bonuses [[1]](#ref-1)[[18]](#ref-18). Her damage is Sharp DMG, which scales
+  with DEF, not ATK. CRIT DMG does nothing in combat: a CRIT adds Laceration
+  DMG. Above 100% CRIT Rate, a second Laceration check uses the excess, so 200%
+  CRIT Rate is the useful maximum. Each 1% of her initial CRIT DMG gives 0.35%
+  CRIT Rate [[1]](#ref-1)[[19]](#ref-19).
+- **Sharpness** replaces Energy. She gains 60 when she enters the field (once
+  every 180 seconds in Investigation Zones). An EX Special needs 30, and Energy
+  Regen does not affect Sharpness [[1]](#ref-1)[[19]](#ref-19).
 - **Gash and Maim.** Her hits fill a Gash meter on the enemy. A full meter is
   one Gash stack, up to 3, shown as three circles. A heavy hit from her 4th
   Basic, an EX Special or a Chain Attack consumes all stacks and triggers one
-  Maim for each: an extra AoE hit [[1]](#ref-1)[[6]](#ref-6).
+  Maim for each: an extra AoE hit. Defeating an enemy also consumes its Gash
+  [[1]](#ref-1)[[6]](#ref-6)[[19]](#ref-19).
 - **Wishfire** (the blue bar) is the resource that drives the loop. Each Gash
   stack that any Agent's Maim consumes gives 40. The maximum is 160. At 160,
   her own hits stop consuming Gash. At 120 or more, `Hold Basic` spends 120
@@ -91,14 +97,16 @@ combos. Prydwen and canna both say that her game plan is simple
 - **Three marks.** Gathering Blades gives **Chain Teeth** and **Flag
   Order**, and puts Eldreda on the field.
   - Chain Teeth turns Eldreda's next EX into **EEX1** (Eternal Darkness's
-    Demise), a large hit that ends on Lindverne.
+    Demise), a large saw hit that ends on Lindverne and leads straight into
+    Lindverne's 4th Basic hit.
   - Flag Order turns Lindverne's next EX into **EEX2** (Torch of Eternal
     Day), which ends on Eldreda and detonates Embermark.
   - **Ult 1** (3,000 Decibels) turns Flag Order into **Wishcore**. Wishcore
     unlocks **Ult 2**.
   - If Ult 1 hits a Stunned enemy while she has no Flag Order, she gets
     **Tune-Up**: her next Flag Order becomes Wishcore at once.
-  - While she holds any mark, `Hold Basic` is locked [[1]](#ref-1).
+  - While she holds Chain Teeth, Flag Order or Wishcore, `Hold Basic` is
+    locked [[1]](#ref-1)[[19]](#ref-19).
 - **Embermark and Emberburst.** Gathering Blades, EEX1, EEX2, Ult 1 and Ult 2
   record 60% of their damage as Embermark on the enemy. Every Maim records
   40%. The finisher of EEX2 or of Ult 2 deals all of it at once as
@@ -106,20 +114,20 @@ combos. Prydwen and canna both say that her game plan is simple
   the moment of the detonation do not change it. The buffs count when the
   damage is recorded. If an enemy's Embermark covers its remaining HP, she
   executes it: with any hit on a normal or elite enemy, and with the heavy hit
-  of an EX, a Chain Attack or Ult 1 on a boss [[1]](#ref-1).
+  of an EX, a Chain Attack or Ult 1 on a boss [[1]](#ref-1)[[19]](#ref-19).
 - **Eternal Day.** On entering combat she gains 40% CRIT Rate and ignores 20%
   of the enemy's DEF for 20 seconds. At Core Skill level 1 it is 22% and 11%.
   Any EX Special or Gathering Blades refreshes it. The timer stops while
-  Dracaene or a teammate is the active Agent [[1]](#ref-1).
+  Dracaene or a teammate is the active Agent [[1]](#ref-1)[[19]](#ref-19).
 - **Additional Ability.** With a Stun, Defense or Armorer teammate, every
   Armorer in the squad gains 25% Laceration DMG for 45 seconds. Entering
   combat, any EX, Gathering Blades, a Chain Attack or Eldreda's Dash Attack
-  from Night Glide refreshes it [[1]](#ref-1).
+  from Night Glide refreshes it [[1]](#ref-1)[[19]](#ref-19).
 
 ### Sunbringer's buttons
 
 What a button does depends on the active Sunbringer and on her marks
-[[1]](#ref-1):
+[[1]](#ref-1)[[19]](#ref-19):
 
 | Button | Eldreda active | Lindverne active |
 | --- | --- | --- |
@@ -166,7 +174,8 @@ Void Hunters [[13]](#ref-13).
 > [!IMPORTANT]
 > **Ult 2 is the payoff of every Stun.** It needs Wishcore, which needs both
 > Flag Order (from `Hold Basic`) and Ult 1, in either order. In a Stun, do
-> not spend Flag Order on EEX2: that locks out Ult 2 [[1]](#ref-1).
+> not spend Flag Order on EEX2 unless you plan to refill 120 Wishfire before
+> Ult 2: spending Flag Order without Tune-Up locks out Ult 2 [[1]](#ref-1).
 
 ### Skills to use and skills to skip
 
@@ -175,7 +184,7 @@ Void Hunters [[13]](#ref-13).
 | Basic Attack (Flagbearer, Thornbreak) | `Basic ×4` | Use | The 4th hit consumes Gash for Wishfire [[1]](#ref-1) |
 | Gathering Blades | `Hold Basic` at 120+ Wishfire, no mark | Use | Once in each Stun. Out of a Stun only when Wishfire is full (see [Advanced tips](#advanced-tips)) [[1]](#ref-1)[[7]](#ref-7) |
 | EX Special | `EX` with 30+ Sharpness | Use | After each 4th Basic hit. canna's minimum: before Sharpness is full [[5]](#ref-5)[[7]](#ref-7) |
-| EEX1 | `EX` as Eldreda with Chain Teeth | Use | In the Stun [[1]](#ref-1) |
+| EEX1 | `EX` as Eldreda with Chain Teeth | Use | In the Stun. Leads straight to Lindverne's 4th Basic hit [[1]](#ref-1)[[19]](#ref-19) |
 | EEX2 | `EX` as Lindverne with Flag Order | Situational | Out of a Stun, to spend full Wishfire. In a Stun only in the front-load combo [[1]](#ref-1)[[7]](#ref-7)[[8]](#ref-8) |
 | Ult 1 | `Ult` at 3,000 Decibels | Use | At the start of each Stun [[1]](#ref-1)[[8]](#ref-8) |
 | Ult 2 | `Ult` with Wishcore | Use | Last in each Stun [[1]](#ref-1) |
@@ -241,15 +250,19 @@ chooses with the hold:
 | Action | Keep the button held through the hit | Release at once |
 | --- | --- | --- |
 | `Hold Basic` (Gathering Blades) | No window. Use this when Ult 1 or EEX1 comes next [[1]](#ref-1)[[8]](#ref-8) | Its flag throw opens a window. Use this to Chain at once [[9]](#ref-9) |
-| `EX`, EEX1 | No window. Hold EX to wait for 3,000 Decibels, then press `Ult` [[8]](#ref-8) | Opens a window on a Stunned enemy [[4]](#ref-4) |
+| `EX`, EEX1 | No window. Hold `EX` (or hold `Basic` or `Special` through the EX hit) to wait for 3,000 Decibels, then press `Ult` [[8]](#ref-8)[[22]](#ref-22) | Opens a window on a Stunned enemy [[4]](#ref-4) |
 | `Ult` (Ult 1) | | Opens a window on a Stunned enemy [[1]](#ref-1)[[5]](#ref-5) |
 | `Ult` (Ult 2) | Not a heavy attack. It opens no window [[1]](#ref-1) | |
 
-- **The hold is safe after Gathering Blades.** She then holds marks, so a
-  held Basic cannot start a second Gathering Blades [[1]](#ref-1).
+- **The hold is safe after Gathering Blades.** She then holds marks (or
+  Wishcore), so a held Basic cannot start a second Gathering Blades
+  [[1]](#ref-1)[[19]](#ref-19).
 - **Before Gathering Blades it is not.** With 120 Wishfire and no mark, a held
   Basic starts Gathering Blades. Do not hold Basic only to stop a window
   then. This comes from the kit text. No source tested it [[1]](#ref-1).
+- **If an EX keeps opening a window while you spam `Ult`,** repeated `Ult`
+  taps alone do not suppress the prompt in manual mode. Keep `Basic` or
+  `Special` held through the EX hit [[22]](#ref-22).
 - One player keeps Basic held through EEX1 and Ult 1, and takes the first
   Chain from Ult 1: `Hold Basic (hold) → EX (EEX1) → Ult → Chain → Cancel →
   EX → Chain → Basic → Ult 2`. The player scored 48.5k in Deadly Assault
@@ -278,11 +291,15 @@ chooses with the hold:
 - **Her Chains hit harder than her EX.** If a teammate's EX or Chain can open
   another window late in the Stun, use it and Chain back into Sunbringer.
   Leave time for Ult 2 [[7]](#ref-7)[[9]](#ref-9).
-- **Front-load for Shiyu Defense.** Some players spend both marks first and
-  refill Wishfire in the Stun:
-  `Hold Basic → EX (EEX1) → EX (EEX2) → Ult → Chain → Hold Basic → Chain → Ult 2`.
-  One player scored 65k in Deadly Assault with it. Another says it can leave
-  too few resources for the next Stun in Deadly Assault [[8]](#ref-8).
+- **Front-load for Shiyu Defense.** Some players spend both Chain Teeth and
+  Flag Order *before* Ult 1—so that all marks are clear—and refill 120
+  Wishfire in the Stun for a second `Hold Basic`:
+  `Hold Basic → EX (EEX1) → EX (EEX2) → Ult → Chain → Hold Basic → Chain → Ult 2`
+  [[8]](#ref-8). Note that `Ult 1` must come *after* `EEX2` in this route; if
+  `Ult 1` turns Flag Order into Wishcore first, Wishcore locks a second
+  `Hold Basic` [[19]](#ref-19). One player scored 65k in Deadly Assault with
+  this route, while another says it can leave too few resources for the next
+  Stun in Deadly Assault [[8]](#ref-8).
 - **Shiyu Defense waves are slow for her.** Players say her Maims do little
   damage between her big hits. One player says she cannot group enemies, and
   that Roxy or Claret helps. Another says her EX groups enemies well
@@ -303,7 +320,7 @@ synergies are extras for a player who owns that Agent.
 | Buffs that are not CRIT DMG or ATK | Sharp DMG scales with DEF, and CRIT DMG buffs do nothing in combat [[1]](#ref-1) | DMG% and DEF: Robin [[3]](#ref-3). PEN Ratio: Rina [[6]](#ref-6). DEF shred: Trigger with her signature, Nicole [[1]](#ref-1) |
 | A Stun Agent on Bloodwing Nocturne | Its 4-piece gives the squad 8% Sharp DMG. King of the Summit gives CRIT DMG, which is wasted [[2]](#ref-2)[[12]](#ref-12) | Any Stun Agent with 50% CRIT Rate [[2]](#ref-2) |
 | Teammates that need little field time | Sunbringer wants almost all of it [[1]](#ref-1) | Roxy (a quick swap), Norma (off-field damage), Ju Fufu (EX and swap out) [[1]](#ref-1) |
-| Extra Chain Attacks | Her Chains consume Gash and hit harder than her EX [[1]](#ref-1)[[7]](#ref-7) | Norma: her Chain Attack conversion also gives Decibels [[1]](#ref-1)[[9]](#ref-9) |
+| Extra Chain Attacks | Her Chains consume Gash and hit harder than her EX [[1]](#ref-1)[[7]](#ref-7) | Norma: her Chain Attack conversion also gives Decibels [[1]](#ref-1)[[9]](#ref-9)[[20]](#ref-20) |
 
 ### Hard synergy: Robin
 
@@ -313,25 +330,26 @@ synergies are extras for a player who owns that Agent.
 - **Why it works:** Robin is a Defense Agent, so she turns on Sunbringer's
   Additional Ability [[3]](#ref-3). Robin's kit adds:
   - her Additional Ability, with an Armorer teammate: 3,000 Decibels when
-    the battle starts, so Ult 1 is ready for the first Stun;
+    the battle starts, so Robin's Ultimate is ready at the start of the fight;
   - Guardian Aria: while she is off the field, up to 800 DEF for the squad
-    at 26,000 Robin HP. DEF is Sunbringer's damage stat;
+    at 26,000 Robin HP (or up to 1,000 DEF with her signature W-Engine's
+    Accent Beat). DEF is Sunbringer's damage stat;
   - Rousing Aria: 20% DMG for 20 seconds;
   - her Ultimate gives Armorers 20 Sharpness;
   - each Maim gives Robin 15 Energy [[3]](#ref-3).
-- **How play changes:** after her Special, Robin stays off the field for 80
-  seconds and cannot be switched in until she has 120 Starglow
-  [[3]](#ref-3)[[12]](#ref-12). Use her when she is ready, during a long
-  Sunbringer EX [[1]](#ref-1). canna says that Robin only had to come back
-  "once in a while" [[6]](#ref-6). One player puts her on Bunny in
-  Wonderland [[12]](#ref-12). That 4-piece, on a Defense Agent, adds 6% squad
-  DMG for each Defensive Assist, up to 3 stacks [[2]](#ref-2), and Dracaene
-  parries often.
+- **How play changes:** after her Special or Ultimate, Robin stays off the
+  field in Backstage Concerto for 80 seconds and cannot be switched in until
+  she has 120 of 160 Starglow [[3]](#ref-3)[[12]](#ref-12). Use her when she
+  is ready, during a long Sunbringer EX [[1]](#ref-1). canna says that Robin
+  only had to come back "once in a while" [[6]](#ref-6). One player puts her
+  on Bunny in Wonderland [[12]](#ref-12). That 4-piece, on a Defense Agent,
+  adds 6% squad DMG for each Defensive Assist, up to 3 stacks [[2]](#ref-2),
+  and Dracaene parries often.
 - **Evidence:** Robin is in 14 of Sunbringer's 20 ranked teams on Prydwen on
   2026-12-16: 7 of 10 in each mode [[1]](#ref-1). In canna's tests, Rina in
   place of Robin dropped the Roxy team from 42k to 33k in Shiyu Defense and
-  from 57k to 45k in Deadly Assault [[5]](#ref-5)[[6]](#ref-6). Robin is a
-  free Agent [[6]](#ref-6).
+  from 57k to 45k in Deadly Assault [[5]](#ref-5)[[6]](#ref-6). Robin is given
+  for free in the Version 3.4 login event [[6]](#ref-6)[[18]](#ref-18).
 - **Investment:** canna rates M0 Robin with her signature 4 to 6k points
   above M1 Rina with Rina's signature at R5. Robin with Caesar's signature
   W-Engine is close to that Rina [[6]](#ref-6). One calculator recommends
@@ -359,6 +377,47 @@ synergies are extras for a player who owns that Agent.
   calculator says Rina needs about W2 to equal Robin without a signature, and
   W4 to equal Robin with Caesar's signature [[15]](#ref-15).
 - **Without Rina:** Robin.
+
+### Hard synergy: Roxy
+
+> [!NOTE]
+> **Only with Roxy.** Set up Fire Contamination before the Stun combo.
+
+- **Why it works:** Sunbringer is an Armorer, which turns on Roxy's Additional
+  Ability: +30% to the Stun DMG Multiplier, +2 seconds to the Stun duration,
+  and 50 seconds of Laceration DMG for the matching Attribute
+  [[21]](#ref-21).
+- **How play changes:** hold Roxy's EX to apply Windswept, then hit with
+  Sunbringer next to trigger Fire Contamination before the Stun burst. Reapply
+  a Sunbringer hit after Roxy's Cleanse if another Attribute took over
+  [[1]](#ref-1)[[21]](#ref-21).
+- **Evidence:** Roxy is in 3 of the 20 ranked teams on Prydwen and led canna's
+  creator beta tests (42.4k in Shiyu Defense, 57.0k in Deadly Assault with
+  Robin) [[1]](#ref-1)[[6]](#ref-6).
+- **Without Roxy:** Norma or Trigger.
+
+### Hard synergy: Norma
+
+> [!NOTE]
+> **Only with Norma.** Place Sunbringer immediately before Norma in the squad
+> order.
+
+- **Why it works:** when Norma has her hat back and at least 80% Preheated
+  Chamber, her held Basic (`Hat Trick`) spends 80% to upgrade the **previous**
+  Agent's Quick Assist into a Chain Attack [[20]](#ref-20). Putting Sunbringer
+  immediately before Norma gives Sunbringer an extra Chain Attack—which hits
+  hard, consumes Gash and builds Decibels [[1]](#ref-1)[[9]](#ref-9)[[20]](#ref-20).
+  Note that Norma's Additional Ability (`Tech Divide`, +25% Stun DMG
+  Multiplier) needs an Attack, Anomaly or Dialyn teammate, so it stays
+  inactive in `Sunbringer + Norma + Robin` [[20]](#ref-20).
+- **How play changes:** use Norma's EX early. After Sunbringer's first Chain
+  in the Stun, cancel the prompt, swap to Norma, hold Basic for `Hat Trick`,
+  and pick Sunbringer's Chain. Skip the extra Chain if the Stun timer is too
+  short for Ult 2 [[7]](#ref-7)[[10]](#ref-10)[[20]](#ref-20).
+- **Evidence:** Norma is in 4 of the 20 ranked teams on Prydwen (Rank 14 in
+  Shiyu Defense, Rank 4 in Deadly Assault with Robin) and scored 41k / 55k in
+  canna's beta tests [[1]](#ref-1)[[6]](#ref-6).
+- **Without Norma:** Roxy or Trigger, using the normal two-Chain Stun route.
 
 ### Hard synergy: Claret
 
@@ -413,7 +472,8 @@ synergies are extras for a player who owns that Agent.
 - **Do not miss parries.** Ult 1 at the start of the Stun needs the Decibels
   [[9]](#ref-9).
 - **Do not overcap CRIT Rate.** Above 128% on the stat screen with her
-  signature, put rolls into DEF [[11]](#ref-11)[[13]](#ref-13).
+  signature (or 124% on Thorned Rose), put rolls into DEF
+  [[11]](#ref-11)[[13]](#ref-13).
 - **Do not let buffs lapse before the Stun combo.** The damage that Emberburst
   deals is set when the hits record it [[1]](#ref-1)[[14]](#ref-14).
 
@@ -466,8 +526,8 @@ canna [[5]](#ref-5).
 
 ### Alternatives
 
-- **Instead of Robin:** Rina. Robin is free, so most players have her
-  ([Robin](#hard-synergy-robin)).
+- **Instead of Robin:** Rina. Robin is free in the Version 3.4 login event, so
+  most players have her ([Robin](#hard-synergy-robin)) [[18]](#ref-18).
 - **Instead of Roxy or Norma:** Trigger, best with her signature for the DEF
   shred. One player calls her signature a baseline need. Players say her
   Stuns are slow in Shiyu Defense [[1]](#ref-1)[[14]](#ref-14).
@@ -482,9 +542,11 @@ canna [[5]](#ref-5).
 
 ### Drive Discs
 
-**Monument of the Star 4-piece** is her own set: 12% CRIT Rate, and her Fire
-Sharp DMG ignores 20% of DEF [[1]](#ref-1)[[2]](#ref-2). Prydwen, canna and
-players agree [[1]](#ref-1)[[5]](#ref-5)[[11]](#ref-11).
+**Monument of the Star 4-piece** is her own set: 16% DEF, 12% CRIT Rate, and
+her Fire Sharp DMG ignores 20% of DEF [[1]](#ref-1)[[2]](#ref-2). Prydwen,
+canna and players agree [[1]](#ref-1)[[5]](#ref-5)[[11]](#ref-11). Farm
+**Monument of the Star** and **Bloodwing Nocturne** (for her Stun teammate)
+together in the `Attendant and Bodyguard` Routine Cleanup stage [[18]](#ref-18).
 
 2-piece options [[1]](#ref-1)[[5]](#ref-5)[[2]](#ref-2):
 
@@ -498,10 +560,10 @@ players agree [[1]](#ref-1)[[5]](#ref-5)[[11]](#ref-11).
 
 **With Rina,** use **Thorned Rose 4-piece**, with Inferno Metal 2-piece
 [[1]](#ref-1)[[6]](#ref-6). Its 4-piece gives 15% DMG and 16% CRIT Rate at
-1,800 initial DEF [[2]](#ref-2). Prydwen rates it at 95% of Monument of the
-Star without Rina [[1]](#ref-1). canna says it is "only a few percent worse",
-and a fair choice at launch for a player who farmed it for Claret
-[[6]](#ref-6).
+1,800 initial DEF (8% at 1,000 initial DEF) [[2]](#ref-2). Prydwen rates it at
+95.34% of Monument of the Star without Rina [[1]](#ref-1). canna says it is
+"only a few percent worse", and a fair choice at launch for a player who
+farmed it for Claret [[6]](#ref-6).
 
 ### Main stats
 
@@ -516,8 +578,8 @@ and a fair choice at launch for a player who farmed it for Claret
 | Stat | Target | Why | What players reach |
 | --- | --- | --- | --- |
 | CRIT Rate in combat | 200% | Above 100%, a second Laceration check uses the excess. At 200% it always succeeds [[1]](#ref-1) | |
-| CRIT Rate on the stat screen, with Dragonfire Mirage | 128% | 128 + 40 (Eternal Day) + 12 (Monument of the Star) + 20 (signature) = 200 [[1]](#ref-1) | 6 replies in one thread give 128% [[11]](#ref-11). The game's lead producer gives 128% [[17]](#ref-17) |
-| CRIT Rate on the stat screen, other W-Engines | 148% | The same math without the signature's 20% [[11]](#ref-11)[[12]](#ref-12) | |
+| CRIT Rate on the stat screen, with Dragonfire Mirage | 128% (124% on Thorned Rose) | 128 + 40 (Eternal Day) + 12 (Monument of the Star) + 20 (signature) = 200; Thorned Rose 4-piece gives 16% instead of 12% [[1]](#ref-1)[[2]](#ref-2) | 6 replies in one thread give 128% [[11]](#ref-11). The game's lead producer gives 128% [[17]](#ref-17) |
+| CRIT Rate on the stat screen, other W-Engines | 148% (144% on Thorned Rose) | The same math without the signature's 20% [[2]](#ref-2)[[11]](#ref-11)[[12]](#ref-12) | |
 | DEF | 2,500 or more | Her damage stat. Prydwen gives 2,300 to 2,600+, canna 2,500 to 2,700 [[1]](#ref-1)[[6]](#ref-6) | Players aim for 2,500 to 2,600 [[12]](#ref-12)[[13]](#ref-13) |
 | HP | 8,000+ | Prydwen [[1]](#ref-1) | |
 
@@ -525,8 +587,10 @@ and a fair choice at launch for a player who farmed it for Claret
   tested this by swapping discs [[12]](#ref-12).
 - **The 128% target assumes the maximum Core Skill and Monument of the
   Star.** At a lower Core Skill level, Eternal Day gives less CRIT Rate, down
-  to 22% at level 1 [[1]](#ref-1). Thorned Rose 4-piece gives 16% CRIT Rate
-  in place of 12% [[2]](#ref-2). No source gives the target with it.
+  to 22% at level 1 [[1]](#ref-1)[[19]](#ref-19). With Thorned Rose 4-piece at
+  1,800+ initial DEF, the set gives 16% CRIT Rate in place of Monument's 12%,
+  lowering the stat-screen target by 4% to 124% with her signature or 144%
+  without [[2]](#ref-2).
 - Reach the CRIT Rate target first, then put every other roll into DEF
   [[11]](#ref-11)[[12]](#ref-12). One player at M2 scored about 3k more with
   116% CRIT Rate and 2,800 DEF than with 128% and 2,600, but thought crit luck
@@ -559,16 +623,16 @@ Dodge last [[1]](#ref-1)[[5]](#ref-5).
 
 - **M1:** 120 Wishfire on entering the battle, so `Hold Basic` is ready at
   once. 80 Wishfire on a kill, once every 60 seconds. 10% more Gash buildup,
-  and 15% Fire RES ignore [[1]](#ref-1). One player says it makes her rotation
-  smoother [[12]](#ref-12).
+  and 15% Fire RES ignore [[1]](#ref-1)[[19]](#ref-19). One player says it
+  makes her rotation smoother [[12]](#ref-12).
 - **M2:** more Embermark from all Sharp DMG, 200 Decibels after Gathering
-  Blades, and 1,000 more maximum Decibels [[1]](#ref-1).
+  Blades, and 1,000 more maximum Decibels [[1]](#ref-1)[[19]](#ref-19).
 - **M4:** 10% DMG, 1,000 Decibels on entering the battle, and more Embermark
-  from the first EEX2 or Ult 2 [[1]](#ref-1).
-- **M6:** one free Tune-Up at the start. After the Ult 2 Emberburst, a free
-  EEX2 follows and detonates again [[1]](#ref-1). The M6 opener from one
-  guide: Robin's Ultimate, Rina's EX, then on Sunbringer `Hold Basic → EX →
-  Ult 2` [[7]](#ref-7).
+  from the first EEX2 or Ult 2 [[1]](#ref-1)[[19]](#ref-19).
+- **M6:** 15% DEF ignore, and one free Tune-Up at the start. After the Ult 2
+  Emberburst, a free EEX2 follows and detonates again [[1]](#ref-1)[[19]](#ref-19).
+  The M6 opener from one guide: Robin's Ultimate, Rina's EX, then on Sunbringer
+  `Hold Basic → EX → Ult 2` [[7]](#ref-7).
 
 canna gives M1 about 19% and M2 about 21% more damage [[5]](#ref-5). A
 calculator on an earlier beta put M2 at about 10% over M1, after a nerf
@@ -579,8 +643,8 @@ calculator on an earlier beta put M2 at about 10% over M1, after a nerf
 
 - **CRIT Rate target.** canna says about 130% on the stat screen
   [[5]](#ref-5)[[6]](#ref-6). Players and the lead producer say 128%
-  [[11]](#ref-11)[[17]](#ref-17), and the kit math gives 128%. This guide
-  follows 128%.
+  [[11]](#ref-11)[[17]](#ref-17), and the kit math gives 128% (or 124% with
+  Thorned Rose 4-piece). This guide follows 128% / 124%.
 - **Simple or hard to play.** Prydwen and canna call her simple
   [[1]](#ref-1)[[5]](#ref-5). Players say the Stun combo takes practice, and
   that she is harder than the recent Void Hunters [[13]](#ref-13). This guide
@@ -589,6 +653,13 @@ calculator on an earlier beta put M2 at about 10% over M1, after a nerf
   [[1]](#ref-1). canna and most players start with `Hold Basic`
   [[5]](#ref-5)[[8]](#ref-8)[[10]](#ref-10). Both work. This guide gives
   both, with the Wishfire cue for each.
+- **Second `Hold Basic` inside a Stun.** canna's advanced beta combo at
+  `11:07` puts a second `Hold Basic` after `Ult 1` [[5]](#ref-5). In the live
+  kit, `Ult 1` turns Flag Order into Wishcore, and Wishcore locks `Hold Basic`
+  until `Ult 2` spends it [[1]](#ref-1)[[19]](#ref-19). A second `Hold Basic`
+  in one Stun works only in the front-load route, where both `EEX1` and `EEX2`
+  spend the marks *before* `Ult 1` [[8]](#ref-8). This guide follows the live
+  kit rule.
 - **Hold or release Gathering Blades in Prydwen's combo.** Prydwen holds it
   [[1]](#ref-1). One player releases it to Chain at once [[9]](#ref-9). This
   guide follows Prydwen and gives the other as a variant.
@@ -623,6 +694,10 @@ calculator on an earlier beta put M2 at about 10% over M1, after a nerf
    from Patch 3.4
 2. <a id="ref-2"></a>[Prydwen: Drive Disk Sets](https://www.prydwen.gg/zenless/disk-drives)
    — the text of each set
+18. <a id="ref-18"></a>[HoYoLAB: Version 3.4 Update Details](https://www.hoyolab.com/article/47627486)
+    — Genesis Flare Attribute, free Robin login event, and the `Attendant and
+    Bodyguard` Routine Cleanup stage for Monument of the Star and Bloodwing
+    Nocturne
 
 </details>
 
@@ -663,6 +738,15 @@ calculator on an earlier beta put M2 at about 10% over M1, after a nerf
    [pros and cons](https://youtu.be/oLCwGoztT4U?t=1121),
    [weak points](https://youtu.be/oLCwGoztT4U?t=1233).
    Captions in `zenless-zone-zero/captions/sunbringer/`
+19. <a id="ref-19"></a>[Icy Veins: Sunbringer Skills, Kit and Mindscapes](https://www.icy-veins.com/zenless-zone-zero/sunbringer-profile-skills-mindscapes)
+    — maximum Core Skill values, skill multipliers, Wishcore lock rule and
+    Mindscapes
+20. <a id="ref-20"></a>[Prydwen: Norma](https://www.prydwen.gg/zenless/characters/norma)
+    — Hat Trick (converts the previous Agent's Quick Assist into a Chain
+    Attack at 80% Preheated Chamber) and Tech Divide condition
+21. <a id="ref-21"></a>[Prydwen: Roxy](https://www.prydwen.gg/zenless/characters/roxy)
+    — Armorer Additional Ability (+30% Stun DMG Multiplier, +2s Stun duration,
+    50s matching-Attribute Laceration DMG) and Fire Contamination
 
 </details>
 
@@ -701,5 +785,8 @@ calculator on an earlier beta put M2 at about 10% over M1, after a nerf
     — 2026-11-03, beta. The nerf, the M2 value, Ju Fufu
 17. <a id="ref-17"></a>[r/ZenlessZoneZero: Lead Producer ZYL posted his own 65000 DA run with Sunbringer](https://www.reddit.com/r/ZenlessZoneZero/comments/1ye4df9/lead_producer_zyl_posted_his_own_65000_da_run/)
     — December 2026. 128% CRIT Rate, the new Stun set on Ju Fufu, parries
+22. <a id="ref-22"></a>[r/ZZZ_Discussion: Confused about some manual chain attack triggers](https://www.reddit.com/r/ZZZ_Discussion/comments/1ye6jtg/confused_about_some_manual_chain_attack_trigger/)
+    — December 2026. Holding Basic or Special through an EX hit when repeated
+    Ult taps do not suppress the Chain Attack prompt
 
 </details>

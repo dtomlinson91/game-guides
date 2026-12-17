@@ -20,7 +20,7 @@ To use another port, set `PLANNER_PORT`, for example
 Without Compose:
 
 ```sh
-docker build -t fe3h-planner .
+docker buildx bake
 docker run -d -p 8347:80 --name fe3h-planner fe3h-planner
 ```
 

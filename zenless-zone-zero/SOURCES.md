@@ -345,9 +345,10 @@ Sources that failed or were not used:
 three bodies, Gash, Maim, Wishfire, the three marks, Embermark and Emberburst
 work, a table of what each button does, the loop, a skill table, the out-of-Stun
 combo and three Stun combos, a Manual Chain Attacks section (the held Basic
-that stops or opens a window), generic synergies, three hard synergy blocks
-(Robin, Rina, Claret), ranked teams, the build with the 200% CRIT Rate math,
-W-Engines and Mindscapes. **Written 2026-12-16 for version 3.4.**
+that stops or opens a window, and holding Basic/Special through an EX hit),
+generic synergies, five hard synergy blocks (Robin, Rina, Roxy, Norma, Claret),
+ranked teams, the build with the 200% CRIT Rate math (128% on Monument, 124% on
+Thorned Rose), W-Engines and Mindscapes. **Written 2026-12-16 for version 3.4.**
 
 Kit, review, build and ranked teams:
 
@@ -359,6 +360,12 @@ Kit, review, build and ranked teams:
   maximum (40% and 20%)
 - <https://www.prydwen.gg/zenless/disk-drives> — Monument of the Star, Thorned
   Rose, Bloodwing Nocturne, Bunny in Wonderland and the 2-piece sets
+- <https://www.hoyolab.com/article/47627486> — Version 3.4 update details:
+  Genesis Flare Attribute, free Robin login event, and `Attendant and Bodyguard`
+  Routine Cleanup stage for Monument of the Star and Bloodwing Nocturne
+- <https://www.icy-veins.com/zenless-zone-zero/sunbringer-profile-skills-mindscapes>
+  — maximum Core Skill values, skill multipliers, Wishcore lock rule and
+  Mindscapes
 
 The inputs come from Prydwen's review (hold Basic, hold Dodge, the swap key
 for the Counter Assist) and from canna's captions (Basic for the Counter
@@ -368,9 +375,14 @@ Partner kits and mechanics:
 
 - <https://www.icy-veins.com/zenless-zone-zero/robin-profile-skills-mindscapes>
   — Robin is a Defense Agent. Backstage Concerto, Guardian Aria, her
-  Additional Ability (3,000 Decibels with an Armorer), Energy from Maim.
-  Rina, Claret, Trigger, Norma, Roxy, Ju Fufu, Koleda and Nicole come from
-  Prydwen's synergy notes and the videos only
+  Additional Ability (3,000 Decibels with an Armorer), Energy from Maim
+- <https://www.prydwen.gg/zenless/characters/norma> — Hat Trick (turns the
+  previous Agent's Quick Assist into a Chain Attack at 80% Preheated Chamber,
+  requiring Sunbringer to be placed immediately before Norma in squad order)
+  and Tech Divide condition
+- <https://www.prydwen.gg/zenless/characters/roxy> — Armorer Additional Ability
+  (+30% Stun DMG Multiplier, +2s Stun duration, 50s matching-Attribute
+  Laceration DMG) and Fire Contamination setup
 - <https://game8.co/games/Zenless-Zone-Zero/archives/435717> — Chain Attacks
   and manual mode
 
@@ -404,7 +416,7 @@ for her enhanced EX Specials. The lead producer's post calls Bloodwing
 Nocturne "Crimson Wing Nocturne", a translation of its Chinese name. A search
 of `r/SunbringerMains` for `manual` found two of the threads below. A search
 of `r/ZenlessZoneZero` for `sunbringer manual` found the lead producer's
-post:
+post, and `r/ZZZ_Discussion` had a thread on suppressing EX Chain prompts:
 
 - <https://www.reddit.com/r/SunbringerMains/comments/1ycr5kv/sunbringer_rotation_guide/>
   — 26 comments. The guide itself is an image. The replies give the loop
@@ -431,6 +443,9 @@ post:
   — beta, 2026-11-03: the nerf, the M2 value, Ju Fufu
 - <https://www.reddit.com/r/ZenlessZoneZero/comments/1ye4df9/lead_producer_zyl_posted_his_own_65000_da_run/>
   — 128% CRIT Rate, the new Stun set, parries
+- <https://www.reddit.com/r/ZZZ_Discussion/comments/1ye6jtg/confused_about_some_manual_chain_attack_trigger/>
+  — holding Basic or Special through an EX hit when Ult taps do not suppress
+  the Chain prompt
 
 Sources that failed or were not used:
 
@@ -441,14 +456,12 @@ Sources that failed or were not used:
   `zzz.analytics.moe`. Both are linked from the Reddit posts. Not scraped.
 - "Sunbringer V1 Calcs and Teams" (159 comments) is from an earlier beta, so
   it was not read. "Officially recommended teams for Sunbringer" (103
-  comments) is an image. "Make me envious of your rolls please" (39
-  comments) was not read.
-- The Icy Veins and Fandom pages of Sunbringer were not read. Prydwen's kit
-  text and review were enough.
+  comments) is an image.
+- <https://zenless-zone-zero.fandom.com/wiki/Sharpness?action=raw> returned
+  404 RESP002. No confirmed Sunbringer Sharpness cap or full refill table.
 - No source tested whether holding Basic before Gathering Blades, with 120
   Wishfire, starts Gathering Blades by mistake. The guide gives it as a risk
   from the kit text.
-- No source gives the CRIT Rate target with Thorned Rose 4-piece.
 
 ## Enigma of the Labyrinth
 
@@ -478,9 +491,9 @@ Game data:
   difficulty table. `/Stages` has the Darkwater rules
 
 Guide sites and videos, with captions in
-`zenless-zone-zero/captions/enigma-of-the-labyrinth/`. The
-`zzz-character-guide` script `fetch-captions.sh` works with a slug that is
-not an Agent:
+`zenless-zone-zero/captions/enigma-of-the-labyrinth/`. To add a video, run
+the `youtube` skill's `fetch-captions.sh` with that folder as the output
+folder:
 
 - <https://timesaver.gg/blog/zzz-operation-bagel> — updated 2026-12-08. The
   only text source that quotes the 3.4 Part I and Part II infographics

@@ -117,6 +117,9 @@ Search each subreddit with `sort=top` and `t=all`. Use one or two words:
 
 - Read the threads with the most comments first. A thread with 25 replies
   shows a view. A thread with 0 replies shows nothing.
+- Read the full text of each chosen thread. Do not filter a thread down to
+  regex-matched lines or a short character slice: that misses teammate Drive
+  Discs, Bangboo notes, and rotation advice written in other words.
 - Count what the replies agree on, and write the count: "8 replies put
   4,000 ATK first, and 1 preferred more AP". Do not write "players agree"
   from one reply.
@@ -173,12 +176,16 @@ None of this is on Prydwen. It is the kind of detail a guide needs.
 
 - Use the newest canna guide and the newest team test video for the Agent.
   See step 4 of `SKILL.md`.
-- If canna has no guide, run `scripts/search-videos.sh "<name> guide zenless
-  zone zero"`. Choose by view count and by how recent the video is. Skip a
-  result whose title does not name the Agent: search results include other
-  videos. For Remielle, the search found guides by Rivyn Elowen (188k views),
-  koseoh (225k) and The Sacred Spear (126k). Prydwen credits Rivyn Elowen for
-  its calculations, so a Rivyn Elowen video is not independent of Prydwen.
+- If canna has no guide, search with the `youtube` skill:
+  `.agents/skills/youtube/scripts/search.sh "<name> guide zenless zone zero"`,
+  once by relevance and once with `--since year`. Run `video-info.sh` on the
+  candidates, and choose with the rules in its `references/choosing-videos.md`.
+  Compare the upload date with the patch of the Agent's last buff or new
+  teammate. Skip a result whose title does not name the Agent: search results
+  include other videos. For Remielle, the search found guides by Rivyn Elowen
+  (188k views), koseoh (225k) and The Sacred Spear (126k). Prydwen credits
+  Rivyn Elowen for its calculations, so a Rivyn Elowen video is not
+  independent of Prydwen.
 - `fetch-captions.sh` works for any video ID, not only canna's.
 
 ### Auto-caption names
@@ -210,5 +217,15 @@ agent list before you use it. Examples from canna's Remielle guide:
 | Pu-erh Electro | Puffer Electro |
 | nice extolment | Knight's Extolment |
 | Astrovoice | Astral Voice |
+| Eltrada, Eldrada, Eldreta, Eldrida, Aldred, Aldredge | Eldreda (Sunbringer) |
+| Lindwurm, Lind Wyrn, Linvern, Lin Thorne | Lindverne (Sunbringer) |
+| Drossina, Jusina, Justina, Tristina | Dracaene (Sunbringer) |
+| Witchfire | Wishfire |
+| Flygorder | Flag Order |
+| Amber Marks | Embermark |
+| midnight sun | Eternal Day |
+| Clara, Clarent | Claret |
+| Caddy Luck | Catty Luck |
+| Thorn Rose | Thorned Rose |
 
 The `SOURCES.md` section of each guide lists more names from its videos.

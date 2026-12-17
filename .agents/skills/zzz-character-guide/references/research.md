@@ -176,12 +176,16 @@ None of this is on Prydwen. It is the kind of detail a guide needs.
 
 - Use the newest canna guide and the newest team test video for the Agent.
   See step 4 of `SKILL.md`.
-- If canna has no guide, run `scripts/search-videos.sh "<name> guide zenless
-  zone zero"`. Choose by view count and by how recent the video is. Skip a
-  result whose title does not name the Agent: search results include other
-  videos. For Remielle, the search found guides by Rivyn Elowen (188k views),
-  koseoh (225k) and The Sacred Spear (126k). Prydwen credits Rivyn Elowen for
-  its calculations, so a Rivyn Elowen video is not independent of Prydwen.
+- If canna has no guide, search with the `youtube` skill:
+  `.agents/skills/youtube/scripts/search.sh "<name> guide zenless zone zero"`,
+  once by relevance and once with `--since year`. Run `video-info.sh` on the
+  candidates, and choose with the rules in its `references/choosing-videos.md`.
+  Compare the upload date with the patch of the Agent's last buff or new
+  teammate. Skip a result whose title does not name the Agent: search results
+  include other videos. For Remielle, the search found guides by Rivyn Elowen
+  (188k views), koseoh (225k) and The Sacred Spear (126k). Prydwen credits
+  Rivyn Elowen for its calculations, so a Rivyn Elowen video is not
+  independent of Prydwen.
 - `fetch-captions.sh` works for any video ID, not only canna's.
 
 ### Auto-caption names

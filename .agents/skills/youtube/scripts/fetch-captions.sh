@@ -52,8 +52,9 @@ esac
 fetch() {
   # --print-to-file appends, so remove the metadata of an earlier pass
   rm -f "$out_dir"/*-"$id".meta.json
+  # youtube does not always offer format b, and yt-dlp then stops before it writes the captions
   "$scripts/yt-dlp.sh" "$out_dir" \
-    --skip-download --no-progress -f b \
+    --skip-download --no-progress -f b --ignore-no-formats-error \
     "$1" --sub-langs "$2" --sub-format vtt \
     --print-to-file "%(.{id,title,channel,upload_date,duration_string,webpage_url,chapters})j" \
     "%(upload_date)s-%(id)s.meta.json" \

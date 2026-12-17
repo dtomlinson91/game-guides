@@ -32,6 +32,12 @@ were checked on 2026-12-15.
 | Official patch notes | Balance changes and new mechanics, on HoYoLAB and `zenless.hoyoverse.com` |
 | YouTube canna (`@cannaaaa`) | Video guides for many Agents: kit, how to play, combos, teams, Drive Discs, W-Engines and Mindscapes, plus team tests. Read through the captions in `captions/<agent>/`, which the `zzz-character-guide` skill downloads. Check each video's upload date: a guide titled "UPDATED" can be many versions old |
 
+**For a game mode,** the Fandom wiki splits the mode into subpages. List
+them with `api.php?action=query&list=allpages&apprefix=<Mode>&format=json`,
+then read each with `?action=raw`. The mode guide
+`enigma-of-the-labyrinth.md` used this, plus creator videos and
+`r/EnigmaLabyrinthZZZ`. Its section in `SOURCES.md` lists the channels.
+
 There is no live datamine source for this game. Do not search for these again:
 
 - **KQM** has no Zenless Zone Zero site. `zzz.keqingmains.com` does not
@@ -72,6 +78,12 @@ leaks subreddit. Treat both as provisional.
   Core Passive at level 1, so a value can be half the maximum: Sigrid's CRIT
   Rate buff shows +33% against +66% at the maximum. Icy Veins, the reviews
   and the videos use the maximum. Say which level a number is for.
+- **Official pages do not render through ZenRows.** A HoYoLAB article
+  returns "Loading..." and a `zenless.hoyoverse.com` news page returns
+  "数据加载中". Read a HoYoLAB post through its API:
+  `https://bbs-api-os.hoyolab.com/community/post/wapi/getPostFull?post_id=<id>`.
+  The text is HTML in `data.post.post.content`. Many guide posts are
+  infographic images, and the API gives only their URLs.
 - **Crossover Agents share names with Star Rail.** Robin arrived in 3.4
   through the Star Rail collaboration, and Kafka follows in the same
   collaboration. A source or subreddit named only
@@ -89,6 +101,7 @@ what actually goes wrong in a fight, and account-specific advice.
 | `r/ZZZ_Discussion` | 51k | Prefers text posts, so it may suit mechanical questions better than the two above |
 | `r/ZZZ_Advice` | 3.9k | Account, pull and build advice for new and returning players |
 | `r/Zenlesszonezeroleaks_` | 177k | Kits before release. The name ends in an underscore. Treat anything from here as provisional |
+| `r/EnigmaLabyrinthZZZ` | 5.5k | Enigma of the Labyrinth (Operation Bagel), the extraction mode. Long player guides and maps |
 
 No subreddit matches `r/StarRailStation` for statistics and analysis. A
 community search for "zzz theorycraft" returned none.

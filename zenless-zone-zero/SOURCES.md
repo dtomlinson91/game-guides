@@ -449,3 +449,109 @@ Sources that failed or were not used:
   Wishfire, starts Gathering Blades by mistake. The guide gives it as a risk
   from the kit text.
 - No source gives the CRIT Rate target with Thorned Rose 4-piece.
+
+## Enigma of the Labyrinth
+
+[`zenless-zone-zero/enigma-of-the-labyrinth.md`](enigma-of-the-labyrinth.md)
+— a beginner's guide to the extraction mode that players call Operation
+Bagel. What a run is, what a failed run keeps and loses, where the squad's
+power comes from, difficulties, Pyrois and the Etheric Phantoms, the ways to
+extract, a beginner's run (plan, loot, fight, leave, the Safe), the Hound,
+Corruption and the fog, Darkwater Research Center, common mistakes,
+progression and the road to High-Risk, the 3.4 season (Processing Gold,
+Auction Tycoon, Rally Scouting) and the loadout. **Written 2026-12-17 for
+version 3.4**, season Dark Dungeon Survival. The first guide in this folder
+that is not about an Agent.
+
+Game data:
+
+- <https://www.hoyolab.com/article/47627486> — the official 3.4 update
+  announcement. The page itself returns only "Loading...". Read it through
+  the HoYoLAB post API:
+  `https://bbs-api-os.hoyolab.com/community/post/wapi/getPostFull?post_id=47627486`.
+  The text is HTML in `data.post.post.content`
+- Fandom subpages, each read with `?action=raw`: `Enigma_of_the_Labyrinth`,
+  `/Gameplay`, `/Stages`, `/Tactical_Items`, `/Squad_Equipment`,
+  `/Tactical_Prisms`. The `api.php?action=query&list=allpages&apprefix=...`
+  route lists every subpage. `Etheric_Phantom` redirects to
+  `/Tactical_Items`. `/Gameplay` has the four ways to extract and the
+  difficulty table. `/Stages` has the Darkwater rules
+
+Guide sites and videos, with captions in
+`zenless-zone-zero/captions/enigma-of-the-labyrinth/`. The
+`zzz-character-guide` script `fetch-captions.sh` works with a slug that is
+not an Agent:
+
+- <https://timesaver.gg/blog/zzz-operation-bagel> — updated 2026-12-08. The
+  only text source that quotes the 3.4 Part I and Part II infographics
+- <https://www.youtube.com/watch?v=zg77V-TZjfE> — canna, "DON'T FALL BEHIND!
+  The BEST Updated Guide to Operation Bagel", 2026-08-09, version 3.1.
+  Creator captions. canna's only video on the mode on 2026-12-17. Short, and
+  partly wrong on container order and on the end state of Corruption
+- <https://www.youtube.com/watch?v=pxG3C4ETFHQ> — The Sacred Spear, "How to
+  Play Operation Bagel", 2026-08-04, 3.1 creator beta. 138k views, the most
+  viewed beginner video. The best single video for the basics: failure,
+  the Safe, durability, facilities
+- <https://www.youtube.com/watch?v=Y_p9vgcx39g> — AstralDebris, "So, you
+  STILL HATE Operation Bagel", 2026-12-01. The best beginner plan
+- <https://www.youtube.com/watch?v=wqy_Gnqs-IE> — AstralDebris, season 4
+  overview, 2026-12-03
+- <https://www.youtube.com/watch?v=k1-oJUbcalc> — AstralDebris, Darkwater
+  map guide, 2026-12-07
+- <https://www.youtube.com/watch?v=QmgTbQzCdOk> — Ngatia zenless, "STOP
+  Opening Every Box", 2026-11-17
+- <https://www.youtube.com/watch?v=7ZfMv5Utgd4> — Ngatia zenless, "Things I
+  Wish I Knew", 2026-12-10. Money rules and the road to High-Risk
+- <https://www.youtube.com/watch?v=BZDi22ark5w> — Ngatia zenless, Auction
+  Tycoon, 2026-12-02
+- <https://www.youtube.com/watch?v=YYpkBjaBqj4> — Norief, Decryption &
+  Computing Center, 2026-12-05
+
+All but canna's video have auto-captions. They write Bagel as "Beagle",
+"Bago" or "Ba'al", Pyrois as "Pyros", "Pero" or "Parvati", Ulidim as "Uli
+Dem" or "Old Dim", Eous as "Eos", Janus as "Janice", the Porcelloy Hub as
+"Port May hub" or "porcelain hub", Lost Void as "Last Voyage", Golden Bangboo
+as "golden bamboo", Bid Coins as "Bitcoins", and Kel Zero (the map maker) as
+"Hell Zero".
+
+**AstralDebris is the Reddit user `u/astraldebri`,** the author of the
+Reddit guide below. Do not count the videos and the Reddit guide as two
+independent sources.
+
+Reddit:
+
+- `r/EnigmaLabyrinthZZZ` (5.5k members) is the subreddit of the mode. Found
+  with a Redlib community search for "enigma labyrinth"
+- <https://www.reddit.com/r/EnigmaLabyrinthZZZ/comments/1wn57un/a_definitive_guide_to_operation_bagel_in_zenless/>
+  — 106 comments, 2026-09-22 (season 3). The best text source: priorities,
+  containers, the Hound's 400,000 threshold, investment levels
+- <https://www.reddit.com/r/ZenlessZoneZero/comments/1y92g5q/people_really_overblow_how_difficult_this_mode_is/>
+  — 224 comments, about 2026-12-01. Player-level detail on the Hound,
+  loadouts and device problems
+- <https://www.reddit.com/r/ZenlessZoneZero/comments/1wxvme7/i_cannot_motivate_myself_to_get_into_operation/>
+  — 13 comments. Beginner advice
+- <https://www.reddit.com/r/ZenlessZoneZero/comments/1ww8hdg/operation_bagel_loot_drop_locations_difficulty/>
+  — a Valuables list by map and difficulty, updated for 3.4
+
+Sources that failed or were not used:
+
+- `https://zenless.hoyoverse.com/en-us/news/167559` returned only
+  "数据加载中" (loading). `https://www.hoyolab.com/article/<id>` returned only
+  "Loading...". Use the post API above.
+- The official 3.1 commissions guide (post 46147442) and the 3.4 Part I and
+  Part II posts (47646255, 47654971) are infographic images. The API returns
+  only the image URLs. They were not read. timesaver.gg quotes Part I and
+  Part II.
+- playnews.gg: one English URL from the search returned 404. The other is a
+  machine translation of an article written "with the help of AI". It says
+  that "Safe Stations" secure loot, which no other source says. Not used.
+- A Game8 search found no page for the mode. The GenshinBuilds pages were
+  thin. Neither was used.
+- Videos found but not read: AstralDebris's "Hollow ZERO to Hollow HERO"
+  series (44 and 32 minutes) and his Hound guide (`uryMKYgBpL0`), K-Kunnnn's
+  3.1 tips (`G3J7ZLyd8h4`), JadeNova147's Darkwater pathing tips
+  (`iz_63wjZ7i0`), Deep Fox's loot guide (`jD2znQj_4ZU`) and Auction Tycoon
+  guide (`M8kZctnEeUQ`). Start here for an update.
+- No source after the 3.1 beta gives the durability cost for each
+  difficulty. No source tested whether High-Risk with no investment drops
+  Hematite Shards; two creators disagree.

@@ -205,7 +205,7 @@ agent list before you use it. Examples from canna's Remielle guide:
 | Ishwin, Ishwen, Ewen, Ewin, Eshwen, Ishwan, Iswen | Yixuan |
 | Yasha Ghuang, Yashang Huang, Yae Sakura, Yishin Guang, Yin Guang, Ye Xuan Guang | Ye Shunguang |
 | Xiao, Shao, Jiao | Zhao |
-| Suna, Sona | Sunna |
+| Suna, Sona, Cyna | Sunna |
 | Ashra, Ashao | Astra Yao |
 | Jafufu, Jiefufu, Jefufu, Jofufu | Ju Fufu |
 | Pinhoo, Paninu, Penhu | Pan Yinhu |
@@ -227,5 +227,34 @@ agent list before you use it. Examples from canna's Remielle guide:
 | Clara, Clarent | Claret |
 | Caddy Luck | Catty Luck |
 | Thorn Rose | Thorned Rose |
+
+Names from the videos on Enigma of the Labyrinth, the extraction mode:
+
+| Caption | Name |
+| --- | --- |
+| Beagle, Bago, Biegel, Ba'al, Big Go | Bagel (Operation Bagel) |
+| Pyros, Pyrous, Pyro, Pero, Parvati | Pyrois |
+| Uli Dem, Ulidem, Old Dim, Oledim, Eulalia, yulidim, Eulogy | Ulidim (the Hound) |
+| Eos | Eous |
+| Joyce | Joyous |
+| Faith into | Phaethon |
+| Janice, Jana Solution | Janus (Illusion) |
+| Popcorn Hollow | Papago Hollow |
+| Omon, Oman | Omond (Research Station) |
+| Port May hub, Porceley Hub, Porceloy hub, porcelain hub | Porcelloy Hub |
+| Bougie | Boojee |
+| Boo Rigid, Boo Rigite | Boorigitte |
+| Diada, D Ada | D. Ata |
+| Doppelganger Bob | Doppelganger - Starlight - Billy |
+| golden bamboo, golden Bane Boot, golden bangles | Golden Bangboo |
+| ban bamboo | Bangboo |
+| Thrakian | Thracian (Break) |
+| Reaver vessel, river vessel | Reverb Vessel |
+| ear coins | Gear Coins |
+| Sissia | Cissia |
+| Bitcoins | Bid Coins |
+| Last Voyage | Lost Void |
+| Zen rack | Z-rank |
+| Wengen | W-Engine |
 
 The `SOURCES.md` section of each guide lists more names from its videos.

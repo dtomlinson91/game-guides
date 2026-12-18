@@ -525,7 +525,40 @@ All but canna's video have auto-captions. They write Bagel as "Beagle",
 Dem" or "Old Dim", Eous as "Eos", Janus as "Janice", the Porcelloy Hub as
 "Port May hub" or "porcelain hub", Lost Void as "Last Voyage", Golden Bangboo
 as "golden bamboo", Bid Coins as "Bitcoins", and Kel Zero (the map maker) as
-"Hell Zero".
+"Hell Zero". The skill's caption-name table in
+`.agents/skills/zzz-character-guide/references/research.md` lists all of the
+names from these videos.
+
+**Second pass, 2026-12-17.** Seven more videos were read for four open
+points: the durability cost for each difficulty, Hematite Shards with no
+investment, the Darkwater kidnap room, and the Rally Scouting unlock. Three
+subagents read the transcripts in full, and each key quote was checked
+against the transcript:
+
+- <https://www.youtube.com/watch?v=8cL9jSxUo6E> — AstralDebris, "Hollow ZERO
+  to Hollow HERO!", part 1, 2026-10-10. The Porcelloy Hub first, and the
+  3-slot rule is for High-Risk only
+- <https://www.youtube.com/watch?v=z-RlO9sZLNU> — AstralDebris, the same
+  series, 2026-10-14. Inventory expansions last one season
+- <https://www.youtube.com/watch?v=uryMKYgBpL0> — AstralDebris, "Manipulate
+  the Hound!", 2026-11-17. The best source on Hound spawns, Nightfall and
+  stashing. Older than Darkwater
+- <https://www.youtube.com/watch?v=G3J7ZLyd8h4> — K-Kunnnn~, 3.1 tips,
+  2026-08-04. A failed run lost about 25% of the items for good
+- <https://www.youtube.com/watch?v=iz_63wjZ7i0> — JadeNova147, Darkwater
+  pathing tips, 2026-12-06. The only source that says the kidnap room needs
+  the Hound driven off too
+- <https://www.youtube.com/watch?v=jD2znQj_4ZU> — Deep Fox, loot guide,
+  2026-11-16. The bet does not change Valuable rarity. Says 12 Etheric
+  Phantoms, before 3.4
+- <https://www.youtube.com/watch?v=M8kZctnEeUQ> — Deep Fox, Auction Tycoon
+  test of 50 matches, 2026-12-02
+
+These videos add more caption errors: Ulidim as "Eulalia", "yulidim" or
+"Eulogy", Thracian as "Thrakian", Reverb Vessel as "Reaver vessel", Golden
+Bangboo as "golden Bane Boot" or "golden bangles", Cissia as "Sissia", Gear
+Coins as "ear coins", and Ye Shunguang probably as "Ye Xinglong" or "Ya Shen
+Wang" (not confirmed).
 
 **AstralDebris is the Reddit user `u/astraldebri`,** the author of the
 Reddit guide below. Do not count the videos and the Reddit guide as two
@@ -544,7 +577,16 @@ Reddit:
 - <https://www.reddit.com/r/ZenlessZoneZero/comments/1wxvme7/i_cannot_motivate_myself_to_get_into_operation/>
   — 13 comments. Beginner advice
 - <https://www.reddit.com/r/ZenlessZoneZero/comments/1ww8hdg/operation_bagel_loot_drop_locations_difficulty/>
-  — a Valuables list by map and difficulty, updated for 3.4
+  — a Valuables list by map and difficulty, updated for 3.4. Its Rally
+  unlock ("play Darkwater once on High-Risk") is wrong
+- <https://www.reddit.com/r/EnigmaLabyrinthZZZ/comments/1xon2i4/noob_question/>
+  — durability: 1 on Easy and Standard, 2 on Hard, 3 on High-Risk
+- <https://www.reddit.com/r/EnigmaLabyrinthZZZ/comments/1yignyq/is_there_a_guide_to_farm_hematite_shards_do_i/>
+  — 18 comments. Hematite Shards and the investment
+- <https://www.reddit.com/r/EnigmaLabyrinthZZZ/comments/1ybq4m9/how_to_unlock_rally_modetwo_map_mode/>
+  and
+  <https://www.reddit.com/r/EnigmaLabyrinthZZZ/comments/1ydf4dn/uuh_how_to_unlock_this_rally_mode/>
+  — the Rally unlock: the story, then one 6,000,000 extraction on any map
 
 Sources that failed or were not used:
 
@@ -560,11 +602,13 @@ Sources that failed or were not used:
   that "Safe Stations" secure loot, which no other source says. Not used.
 - A Game8 search found no page for the mode. The GenshinBuilds pages were
   thin. Neither was used.
-- Videos found but not read: AstralDebris's "Hollow ZERO to Hollow HERO"
-  series (44 and 32 minutes) and his Hound guide (`uryMKYgBpL0`), K-Kunnnn's
-  3.1 tips (`G3J7ZLyd8h4`), JadeNova147's Darkwater pathing tips
-  (`iz_63wjZ7i0`), Deep Fox's loot guide (`jD2znQj_4ZU`) and Auction Tycoon
-  guide (`M8kZctnEeUQ`). Start here for an update.
-- No source after the 3.1 beta gives the durability cost for each
-  difficulty. No source tested whether High-Risk with no investment drops
-  Hematite Shards; two creators disagree.
+- Still open after the second pass:
+  - Whether High-Risk with no investment drops Hematite Shards. Two
+    creators say yes, from boxes, but neither shows one. One creator and a
+    player say no.
+  - How the kidnap room opens. Three sources disagree. Reddit searches for
+    "kidnap", "hijack" and "hound room enemies" found no answer.
+- Found but not read: the Reddit post "Maze archive stats" (`1ym51mf`), with
+  an archive life of 140 hours and up to 460 Data Credits a season, Deep
+  Fox's Darkwater routing post (`1yit4lv`), and a HoYoLAB chart of Shards by
+  investment (post 46719989). Start here for an update.
